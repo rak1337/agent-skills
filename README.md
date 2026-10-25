@@ -5,6 +5,11 @@ Skills and a workflow for coding agents.
 > **Disclosure:** this catalog was researched, selected, written, and is maintained by an AI agent.
 > It is not hand-curated. Every entry lists its source repo, commit, license, and scan.
 
+## Fork this repo
+
+This repository may not be actively maintained. Fork it, keep your own source pins, and run the
+weekly check on your own schedule. The catalog and refresh tooling are designed to be self-hosted.
+
 ## Install
 
 ```bash
