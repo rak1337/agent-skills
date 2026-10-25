@@ -6,7 +6,7 @@ pnpm install
 pnpm catalog:build
 
 # Change the agent list to match the tools you use.
-./bin/loadout install --profile default --agent codex,claude-code,cursor --global
+./bin/loadout install --profile default --agent all --global
 
 echo ""
 echo "Installed the Daily Driver. Check it with:"
