@@ -1,7 +1,7 @@
 node_modules/
 dist/
 .cache/
-.loadout/
+.agent-skills/
 .DS_Store
 *.log
 .env
