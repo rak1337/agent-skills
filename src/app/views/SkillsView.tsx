@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { Search, X } from "lucide-react";
 import { catalog, categories, searchSkills, skills } from "../lib/catalog";
-import { SkillRow } from "../components/SkillRow";
+import { SkillCard } from "../components/SkillCard";
 import { InstallCommand } from "../components/InstallCommand";
 import { cn } from "../lib/cn";
 
@@ -35,7 +35,7 @@ export function SkillsView() {
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <div className="mono text-[var(--muted)]">Open skill library</div>
-            <h1 className="display mt-2 text-4xl sm:text-5xl">Skills</h1>
+            <h1 className="display mt-2 text-5xl sm:text-6xl">Skills</h1>
           </div>
           <div className="text-[0.78rem] text-[var(--muted)]">
             {catalog.stats.total} skills · {catalog.stats.sourceCount} sources
@@ -54,7 +54,7 @@ export function SkillsView() {
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             placeholder="Search skills, sources, or tags..."
-            className="input pl-8 text-[0.82rem]"
+            className="input pl-9 text-[1rem]"
             aria-label="Search skills"
           />
           {query && (
@@ -71,7 +71,7 @@ export function SkillsView() {
         <select
           value={tier}
           onChange={(event) => setTier(event.target.value)}
-          className="input h-10 min-h-10 w-full text-[0.8rem] sm:w-36"
+          className="input h-[46px] min-h-[46px] w-full text-[0.95rem] sm:w-40"
           aria-label="Filter by tier"
         >
           <option value="all">All tiers</option>
@@ -82,7 +82,7 @@ export function SkillsView() {
         </select>
       </div>
 
-      <div className="flex gap-1.5 overflow-x-auto py-3">
+      <div className="flex gap-2 overflow-x-auto py-4">
         <button type="button" onClick={() => setCategory("all")} className={cn("chip", category === "all" && "chip-active")}>
           All
         </button>
@@ -103,7 +103,7 @@ export function SkillsView() {
           <span className="text-[var(--ink)]">Default pack</span> · {catalog.stats.defaultCount} skills for everyday work
         </div>
         <div className="flex w-full items-center gap-2 sm:w-auto">
-          <InstallCommand command="./bin/agent-skills install --global" className="min-w-0 sm:w-80" />
+          <InstallCommand command="./scripts/bootstrap.sh" className="min-w-0 sm:w-[340px]" />
         </div>
       </div>
 
@@ -112,9 +112,9 @@ export function SkillsView() {
           <span>{filtered.length} of {skills.length} skills</span>
           <Link to="/about" className="hover:text-[var(--ink)]">How selection works</Link>
         </div>
-        <div>
+        <div className="mt-1 grid gap-3 sm:grid-cols-2">
           {filtered.map((skill) => (
-            <SkillRow key={skill.id} skill={skill} />
+            <SkillCard key={skill.id} skill={skill} />
           ))}
         </div>
         {filtered.length === 0 && (

@@ -36,7 +36,7 @@ function ScrollToTop() {
 function Footer() {
   return (
     <footer className="mt-12 border-t border-[var(--line)]">
-      <div className="mx-auto flex max-w-5xl flex-col gap-3 px-4 py-6 text-[0.72rem] text-[var(--muted)] sm:flex-row sm:items-center sm:justify-between sm:px-6">
+      <div className="mx-auto flex max-w-5xl flex-col gap-3 px-4 py-7 text-[0.84rem] text-[var(--muted)] sm:flex-row sm:items-center sm:justify-between sm:px-6">
         <span>agent-skills</span>
         <span>
           {catalog.stats.total} skills · {catalog.stats.sourceCount} sources · Apache-2.0

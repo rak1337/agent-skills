@@ -7,20 +7,20 @@ export function PacksView() {
     <div>
       <header className="border-b border-[var(--line)] pb-7 pt-8">
         <div className="mono text-[var(--muted)]">Install sets</div>
-        <h1 className="display mt-2 text-4xl sm:text-5xl">Packs</h1>
+        <h1 className="display mt-2 text-5xl sm:text-6xl">Packs</h1>
         <p className="mt-3 max-w-2xl text-[0.9rem] leading-relaxed text-[var(--muted)]">
           A pack is a named subset of the catalog. It installs the same plain skills, with dependencies
           resolved. The default pack is always installed unless you choose another.
         </p>
       </header>
 
-      <div>
-        {profiles.map((profile) => {
+      <div className="mt-3 grid gap-4 md:grid-cols-2">
+        {profiles.map((profile, index) => {
           const list = skillsForProfile(profile.id);
           return (
-            <section key={profile.id} className="border-b border-[var(--line)] py-6">
+            <section key={profile.id} className={`rounded-lg border border-[var(--line)] bg-[var(--card)] p-5 ${index < 2 ? "md:col-span-2" : ""}`}>
               <div className="flex flex-wrap items-baseline justify-between gap-2">
-                <h2 className="text-[1.05rem] font-semibold tracking-[-0.01em]">{profile.name}</h2>
+                <h2 className="text-[1.3rem] font-semibold tracking-[-0.02em]">{profile.name}</h2>
                 <span className="text-[0.72rem] text-[var(--muted)]">{list.length} skills</span>
               </div>
               <p className="mt-1 max-w-3xl text-[0.84rem] leading-relaxed text-[var(--muted)]">
@@ -34,8 +34,8 @@ export function PacksView() {
                 ))}
               </div>
               <InstallCommand
-                command={`./bin/agent-skills install --profile ${profile.id} --global`}
-                className="mt-3 max-w-xl"
+                command={`./bin/agent-skills install -p ${profile.id} -g`}
+                className="mt-4 w-full"
               />
             </section>
           );

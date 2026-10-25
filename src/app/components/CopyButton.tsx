@@ -24,8 +24,8 @@ export function CopyButton({
       type="button"
       onClick={() => copy(value, id ?? value)}
       className={cn(
-        "inline-flex shrink-0 items-center gap-1.5 rounded-lg text-xs font-medium transition-colors",
-        variant === "ghost" && "border border-[var(--line-strong)] px-2.5 py-1.5 hover:border-[var(--ink)]",
+        "inline-flex shrink-0 items-center gap-1.5 rounded-lg text-[0.82rem] font-medium transition-colors",
+        variant === "ghost" && "border border-[var(--line-strong)] px-3 py-1.5 hover:border-[var(--ink)]",
         variant === "ink" && "bg-[var(--ink)] px-3 py-2 text-[color:var(--paper)] hover:bg-[var(--cobalt)] hover:text-white",
         variant === "bare" && "px-1.5 py-1 text-[color:var(--muted)] hover:text-[color:var(--ink)]",
         className,

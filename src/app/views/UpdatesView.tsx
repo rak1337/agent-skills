@@ -10,14 +10,14 @@ export function UpdatesView() {
     <div>
       <header className="border-b border-[var(--line)] pb-7 pt-8">
         <div className="mono text-[var(--muted)]">Weekly maintenance</div>
-        <h1 className="display mt-2 text-4xl sm:text-5xl">Updates</h1>
+        <h1 className="display mt-2 text-5xl sm:text-6xl">Updates</h1>
         <p className="mt-3 max-w-2xl text-[0.9rem] leading-relaxed text-[var(--muted)]">
           Upstream sources are checked against pinned commits, diffed, scanned, and reported. Applying
           a change is a reviewed decision. The check itself is automated.
         </p>
       </header>
 
-      <section className="flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-[var(--line)] py-4 text-[0.82rem]">
+      <section className="flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-[var(--line)] py-4 text-[0.95rem]">
         <span className="inline-flex items-center gap-2">
           <span className="h-1.5 w-1.5 rounded-full" style={{ background: report.summary.errors ? "var(--vermillion)" : "var(--moss)" }} />
           <span>{report.summary.errors ? "Needs attention" : "All sources current"}</span>
@@ -30,7 +30,7 @@ export function UpdatesView() {
 
       <section className="py-6">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <h2 className="text-[1rem] font-semibold">Run the weekly loop</h2>
+          <h2 className="text-[1.2rem] font-semibold">Run the weekly loop</h2>
           <span className="text-[0.72rem] text-[var(--muted)]">Never auto-applies, never pushes</span>
         </div>
         <div className="mt-3 space-y-2">
@@ -46,7 +46,7 @@ export function UpdatesView() {
 
       <section className="border-t border-[var(--line)]">
         <div className="flex items-baseline justify-between py-4">
-          <h2 className="text-[1rem] font-semibold">Sources</h2>
+          <h2 className="text-[1.2rem] font-semibold">Sources</h2>
           <span className="text-[0.72rem] text-[var(--muted)]">{catalog.stats.sourceCount} remotes</span>
         </div>
         <div className="grid grid-cols-[1fr_auto] gap-3 border-b border-[var(--line)] py-2 text-[0.68rem] text-[var(--muted)] sm:grid-cols-[1.6fr_0.6fr_0.6fr_0.5fr]">
@@ -70,14 +70,14 @@ export function UpdatesView() {
               href={`${source.url}/tree/${source.commit}`}
               target="_blank"
               rel="noreferrer"
-              className="grid grid-cols-[1fr_auto] gap-3 border-b border-[var(--line)] py-3 text-[0.8rem] hover:bg-[color-mix(in_srgb,var(--ink)_2.5%,transparent)] sm:grid-cols-[1.6fr_0.6fr_0.6fr_0.5fr] sm:items-center"
+              className="grid grid-cols-[1fr_auto] gap-3 border-b border-[var(--line)] py-3 text-[0.92rem] hover:bg-[color-mix(in_srgb,var(--ink)_2.5%,transparent)] sm:grid-cols-[1.6fr_0.6fr_0.6fr_0.5fr] sm:items-center"
             >
               <span className="min-w-0">
                 <span className="block truncate font-medium">{source.repo}</span>
               </span>
               <span className="mono-lc hidden text-[0.7rem] text-[var(--muted)] sm:block">{source.commit}</span>
               <span className="hidden text-[0.7rem] text-[var(--muted)] sm:block">{source.license}</span>
-              <span className="inline-flex items-center gap-1.5 text-[0.7rem]" style={{ color }}>
+              <span className="inline-flex items-center gap-1.5 text-[0.82rem]" style={{ color }}>
                 <span className="h-1.5 w-1.5 rounded-full" style={{ background: color }} />
                 {state}
               </span>
@@ -86,7 +86,7 @@ export function UpdatesView() {
         })}
       </section>
 
-      <section className="grid gap-5 border-b border-[var(--line)] py-6 text-[0.82rem] leading-relaxed sm:grid-cols-3">
+      <section className="grid gap-5 border-b border-[var(--line)] py-6 text-[0.95rem] leading-relaxed sm:grid-cols-3">
         <div>
           <h3 className="font-medium">Check</h3>
           <p className="mt-1 text-[var(--muted)]">Compare each pin with upstream and diff every selected folder.</p>

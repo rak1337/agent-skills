@@ -89,7 +89,7 @@ export function CommandPalette({
               }
             }}
             placeholder="Search skills, categories, sources..."
-            className="h-[58px] w-full bg-transparent text-[0.95rem] outline-none placeholder:text-[color:var(--muted)]"
+            className="h-[58px] w-full bg-transparent text-[1rem] outline-none placeholder:text-[color:var(--muted)]"
           />
           <button type="button" onClick={onClose} className="kbd">
             esc
@@ -116,7 +116,7 @@ export function CommandPalette({
                   >
                     <Icon className="h-4 w-4 text-[color:var(--muted)]" />
                     <span className="text-sm">{page.label}</span>
-                    <span className="ml-auto text-[0.7rem] text-[color:var(--muted)]">{page.hint}</span>
+                    <span className="ml-auto text-[0.82rem] text-[color:var(--muted)]">{page.hint}</span>
                   </button>
                 );
               })}
@@ -146,7 +146,7 @@ export function CommandPalette({
                     />
                     <span className="min-w-0">
                       <span className="block truncate text-sm">{skill.name}</span>
-                      <span className="block truncate text-[0.7rem] text-[color:var(--muted)]">
+                      <span className="block truncate text-[0.82rem] text-[color:var(--muted)]">
                         {skill.summary}
                       </span>
                     </span>
@@ -167,7 +167,7 @@ export function CommandPalette({
           )}
         </div>
 
-        <div className="flex items-center justify-between border-t border-[var(--line)] px-4 py-2.5 text-[0.68rem] text-[color:var(--muted)]">
+        <div className="flex items-center justify-between border-t border-[var(--line)] px-4 py-2.5 text-[0.78rem] text-[color:var(--muted)]">
           <span className="flex items-center gap-2">
             <span className="kbd">↑</span>
             <span className="kbd">↓</span>

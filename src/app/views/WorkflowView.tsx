@@ -41,7 +41,7 @@ export function WorkflowView() {
     <div>
       <header className="border-b border-[var(--line)] pb-7 pt-8">
         <div className="mono text-[var(--muted)]">A loop, not a framework</div>
-        <h1 className="display mt-2 text-4xl sm:text-5xl">Workflow</h1>
+        <h1 className="display mt-2 text-5xl sm:text-6xl">Workflow</h1>
         <p className="mt-3 max-w-2xl text-[0.9rem] leading-relaxed text-[var(--muted)]">
           A lightweight engineering loop that routes work through the installed skills. It is
           maintained by an AI agent, not a human, and it works the same in Claude Code, Codex,
@@ -53,7 +53,7 @@ export function WorkflowView() {
         <span className="text-[0.82rem] text-[var(--muted)]">
           Install the workflow pack, including every skill below.
         </span>
-        <InstallCommand command="./bin/agent-skills install --profile workflow --global" className="w-full sm:w-auto" />
+        <InstallCommand command="./bin/agent-skills install -p workflow -g" className="w-full sm:w-auto" />
       </div>
 
       <div className="grid gap-x-10 md:grid-cols-2">
@@ -61,7 +61,7 @@ export function WorkflowView() {
           <section key={phase.name} className="border-b border-[var(--line)] py-6">
             <div className="flex items-baseline gap-3">
               <span className="mono text-[0.65rem] text-[var(--muted)]">{String(index + 1).padStart(2, "0")}</span>
-              <h2 className="text-[1rem] font-semibold">{phase.name}</h2>
+              <h2 className="text-[1.2rem] font-semibold">{phase.name}</h2>
             </div>
             <p className="mt-1.5 text-[0.84rem] leading-relaxed text-[var(--muted)]">{phase.body}</p>
             <div className="mt-2.5 flex flex-wrap gap-1.5">
@@ -81,7 +81,7 @@ export function WorkflowView() {
 
       <section className="grid gap-6 border-b border-[var(--line)] py-7 md:grid-cols-2">
         <div>
-          <h2 className="text-[1rem] font-semibold">Run it in an agent</h2>
+          <h2 className="text-[1.2rem] font-semibold">Run it in an agent</h2>
           <p className="mt-2 text-[0.84rem] leading-relaxed text-[var(--muted)]">
             The workflow is also a local skill in this repository. Load it by name, or paste the
             prompt below. It tells the agent which skill to use at each phase and when to stop.

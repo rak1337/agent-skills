@@ -15,7 +15,7 @@ export function InstallCommand({
         className,
       )}
     >
-      <code className="mono-lc min-w-0 flex-1 whitespace-pre-wrap break-words text-[0.7rem] leading-relaxed text-[color:var(--ink-2)]">
+      <code className="mono-lc min-w-0 flex-1 whitespace-pre-wrap break-words text-[0.78rem] leading-relaxed text-[color:var(--ink-2)]">
         {command}
       </code>
       <CopyButton

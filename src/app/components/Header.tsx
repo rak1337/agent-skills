@@ -22,9 +22,9 @@ export function Header({ onSearch }: { onSearch: () => void }) {
 
   return (
     <header className="sticky top-0 z-30 border-b border-[var(--line)] bg-[color-mix(in_srgb,var(--paper)_92%,transparent)] backdrop-blur-md">
-      <div className="mx-auto flex h-14 max-w-5xl items-center gap-6 px-4 sm:px-6">
+      <div className="mx-auto flex h-16 max-w-5xl items-center gap-7 px-4 sm:px-6">
         <Logo />
-        <nav className="hidden items-center gap-5 text-[0.82rem] md:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-6 text-[0.95rem] md:flex" aria-label="Primary">
           {NAV.map((item) => (
             <NavLink
               key={item.to}
@@ -43,7 +43,7 @@ export function Header({ onSearch }: { onSearch: () => void }) {
           <button
             type="button"
             onClick={onSearch}
-            className="flex h-8 items-center gap-2 rounded-md border border-[var(--line)] px-2.5 text-[0.78rem] text-[var(--muted)] transition-colors hover:border-[var(--line-strong)] hover:text-[var(--ink)]"
+            className="flex h-9 items-center gap-2 rounded-md border border-[var(--line)] px-3 text-[0.9rem] text-[var(--muted)] transition-colors hover:border-[var(--line-strong)] hover:text-[var(--ink)]"
             aria-label="Open search"
           >
             <Search className="h-3.5 w-3.5" />
@@ -57,7 +57,7 @@ export function Header({ onSearch }: { onSearch: () => void }) {
             href="https://github.com/rak1337/agent-skills"
             target="_blank"
             rel="noreferrer"
-            className="grid h-8 w-8 place-items-center rounded-md border border-[var(--line)] text-[var(--muted)] transition-colors hover:border-[var(--line-strong)] hover:text-[var(--ink)]"
+            className="grid h-9 w-9 place-items-center rounded-md border border-[var(--line)] text-[var(--muted)] transition-colors hover:border-[var(--line-strong)] hover:text-[var(--ink)]"
             aria-label="agent-skills on GitHub"
           >
             <Github className="h-4 w-4" />
@@ -65,7 +65,7 @@ export function Header({ onSearch }: { onSearch: () => void }) {
         </div>
       </div>
       <nav
-        className="flex gap-4 overflow-x-auto border-t border-[var(--line)] px-4 py-2 text-[0.78rem] md:hidden"
+        className="flex gap-5 overflow-x-auto border-t border-[var(--line)] px-4 py-2.5 text-[0.9rem] md:hidden"
         aria-label="Primary mobile"
       >
         {NAV.map((item) => (
