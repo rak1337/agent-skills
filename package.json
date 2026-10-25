@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "A curated, versioned skill library for coding agents, with a local installer, refresh pipeline, and browseable atlas.",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "engines": {
     "node": ">=22.20"
   },
@@ -53,5 +53,10 @@
     "vite": "^7.1.9",
     "vitest": "^3.2.4"
   },
-  "packageManager": "pnpm@12.5.1"
+  "packageManager": "pnpm@12.5.1",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/rak1337/agent-skills.git"
+  },
+  "homepage": "https://github.com/rak1337/agent-skills"
 }

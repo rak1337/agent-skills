@@ -5,6 +5,8 @@ loop, and a deliberate answer to the question every skill list avoids: _why is t
 
 ![Loadout atlas](docs/screenshots/atlas-desktop.png)
 
+Repository: [github.com/rak1337/agent-skills](https://github.com/rak1337/agent-skills)
+
 Works with Claude Code, Codex, Cursor, OpenCode, and DeepSeek Harness. Skills are plain
 [Agent Skills](https://agentskills.io): a folder with a `SKILL.md`, optional scripts, and optional
 references. No runtime, no daemon, no lock-in.
@@ -214,6 +216,6 @@ Report a problem with the scan or the catalog in `SECURITY.md`.
 
 ## License
 
-Loadout's own code and metadata are MIT. Each vendored skill keeps its upstream license.
+Loadout's own code and metadata are Apache-2.0. Each vendored skill keeps its upstream license.
 See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) and the `LICENSE` file in each
 `vendor/<source>/` directory.
