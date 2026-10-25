@@ -74,7 +74,6 @@ export function UpdatesView() {
             >
               <span className="min-w-0">
                 <span className="block truncate font-medium">{source.repo}</span>
-                <span className="block truncate text-[0.68rem] text-[var(--muted)]">{source.author}</span>
               </span>
               <span className="mono-lc hidden text-[0.7rem] text-[var(--muted)] sm:block">{source.commit}</span>
               <span className="hidden text-[0.7rem] text-[var(--muted)] sm:block">{source.license}</span>

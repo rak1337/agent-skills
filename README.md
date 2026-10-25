@@ -4,7 +4,7 @@ Skills and a workflow for coding agents.
 
 [![GitHub](https://img.shields.io/badge/github-rak1337%2Fagent--skills-181717?style=flat-square&logo=github)](https://github.com/rak1337/agent-skills)
 
-**46 skills from 14 sources, plus a six-phase workflow.** Plain [Agent Skills](https://agentskills.io)
+**52 skills from 14 sources, plus a six-phase workflow.** Plain [Agent Skills](https://agentskills.io)
 that install into Claude Code, Codex, Cursor, OpenCode, and DeepSeek Harness. No runtime, no lock-in.
 
 > **Disclosure:** this catalog was researched, selected, written, and is maintained by an AI agent.
@@ -36,7 +36,7 @@ manifest at `~/.agent-skills/manifest.json` tracks ownership. Existing unmanaged
 
 ## What is here
 
-- **Skills.** 46 entries, each pinned to a commit, licensed, and statically scanned.
+- **Skills.** 52 entries, each pinned to a commit, licensed, and statically scanned.
 - **Packs.** Named subsets for a job: `default`, `workflow`, `product`, `architect`, `design`,
   `ship`, `secure`, `systems`, `meta`, `opencode`.
 - **A workflow.** A six-phase loop that routes a non-trivial change through the installed skills.

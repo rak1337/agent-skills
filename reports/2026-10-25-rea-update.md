@@ -1,4 +1,4 @@
-# 2026-10-25 · REA reference update
+# 2026-10-25 · morluto/rea reference update
 
 **Source:** `morluto/rea` from `447907f` to `ff6d96b`.
 

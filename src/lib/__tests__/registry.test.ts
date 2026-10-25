@@ -5,7 +5,7 @@ const catalog = buildCatalog();
 
 describe("catalog", () => {
   it("contains the selected set and no duplicates", () => {
-    expect(catalog.skills.length).toBe(46);
+    expect(catalog.skills.length).toBe(52);
     const ids = catalog.skills.map((skill) => skill.id);
     expect(new Set(ids).size).toBe(ids.length);
   });

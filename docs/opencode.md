@@ -34,7 +34,7 @@ Or use the shared path:
 | `archify` | Validated diagrams as standalone HTML. |
 | `find-skills` | Discover a missing capability instead of hand-rolling it. |
 
-The 67-skill `opencode-skills` pack and the broad language packs are not defaulted. They duplicate
+The 67-skill [`farmage/opencode-skills`](https://github.com/farmage/opencode-skills) pack and the broad language packs are not defaulted. They duplicate
 the skills already here, add a large trigger surface, and are mostly generic language references.
 Use them as a source of candidates, not as a second catalog.
 

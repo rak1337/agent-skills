@@ -75,7 +75,7 @@
         "guardrails",
         "verification"
       ],
-      "signal": "Part of Addy Osmani's 110K-star lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -114,7 +114,7 @@
         "prd",
         "scope"
       ],
-      "signal": "Part of Addy Osmani's lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -153,7 +153,7 @@
         "tasks",
         "dependencies"
       ],
-      "signal": "Part of Addy Osmani's lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -231,7 +231,7 @@
         "rollback",
         "delivery"
       ],
-      "signal": "Part of Addy Osmani's lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -270,7 +270,7 @@
         "feedback-loop",
         "root-cause"
       ],
-      "signal": "Part of Matt Pocock's top-installed pack",
+      "signal": "Part of mattpocock/skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -309,7 +309,7 @@
         "risk",
         "fresh-context"
       ],
-      "signal": "Part of Addy Osmani's lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -420,7 +420,7 @@
         "contracts",
         "boundaries"
       ],
-      "signal": "Part of Addy Osmani's lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -497,7 +497,7 @@
         "standards",
         "spec"
       ],
-      "signal": "Part of Matt Pocock's top-installed pack",
+      "signal": "Part of mattpocock/skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -535,7 +535,7 @@
         "refactor",
         "complexity"
       ],
-      "signal": "Part of Addy Osmani's lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -575,7 +575,7 @@
         "auth",
         "secrets"
       ],
-      "signal": "Part of Addy Osmani's lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -612,7 +612,7 @@
         "core-web-vitals",
         "profiling"
       ],
-      "signal": "Part of Addy Osmani's lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -621,7 +621,7 @@
       "id": "web-design-guidelines",
       "name": "Web Design Guidelines",
       "summary": "A compact review checklist for accessibility, interaction, layout, and interface quality.",
-      "why": "Vercel's Web Interface Guidelines turn UI review into a finite checklist. It is fast to run on a diff and catches the accessibility and interaction issues that visual taste alone misses.",
+      "why": "The `vercel-labs/agent-skills` Web Interface Guidelines turn UI review into a finite checklist. It is fast to run on a diff and catches the accessibility and interaction issues that visual taste alone misses.",
       "useWhen": [
         "Reviewing UI code or auditing a page for accessibility and interaction quality.",
         "A design looks fine but has not been checked against keyboard, focus, or reduced-motion behavior.",
@@ -649,7 +649,7 @@
         "ux",
         "review"
       ],
-      "signal": "First-party Vercel guideline set",
+      "signal": "Part of vercel-labs/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -657,8 +657,8 @@
     {
       "id": "emil-design-eng",
       "name": "Design Engineering",
-      "summary": "Emil Kowalski's philosophy of interface polish, component design, and the invisible details that make software feel good.",
-      "why": "Agents do not have taste, but they can follow specific rules about easing, spacing, borders, hit targets, and state changes. This skill encodes the details from years of work at Vercel and Linear.",
+      "summary": "A design-engineering philosophy of interface polish, component design, and the invisible details that make software feel good.",
+      "why": "Agents do not have taste, but they can follow specific rules about easing, spacing, borders, hit targets, and state changes. This skill encodes the details from years of design-engineering practice.",
       "useWhen": [
         "Building or refining a UI where feel matters.",
         "A component works but feels generic, jumpy, or unpolished.",
@@ -686,7 +686,7 @@
         "ui",
         "polish"
       ],
-      "signal": "From the designer behind Sonner and Vaul",
+      "signal": "Part of emilkowalski/skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -721,7 +721,7 @@
         "motion",
         "easing"
       ],
-      "signal": "From Emil Kowalski's design-engineering pack",
+      "signal": "Part of emilkowalski/skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -759,7 +759,7 @@
         "review",
         "craft"
       ],
-      "signal": "From Emil Kowalski's design-engineering pack",
+      "signal": "Part of emilkowalski/skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -796,7 +796,7 @@
         "css",
         "native-feel"
       ],
-      "signal": "From Emil Kowalski's design-engineering pack",
+      "signal": "Part of emilkowalski/skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -835,7 +835,7 @@
         "ui-testing",
         "resilience"
       ],
-      "signal": "From Emil Kowalski's design-engineering pack",
+      "signal": "Part of emilkowalski/skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -879,7 +879,7 @@
     {
       "id": "react-best-practices",
       "name": "React Best Practices",
-      "summary": "Vercel Engineering's performance rules for React and Next.js, from waterfalls to bundle size.",
+      "summary": "Performance rules from `vercel-labs/agent-skills` for React and Next.js, from waterfalls to bundle size.",
       "why": "Most React performance problems are structural, not micro. This skill checks data fetching, server/client boundaries, rendering, and bundles in the order that actually moves the metric.",
       "useWhen": [
         "Writing, reviewing, or refactoring React or Next.js code.",
@@ -907,7 +907,7 @@
         "nextjs",
         "performance"
       ],
-      "signal": "First-party Vercel guidance",
+      "signal": "Part of vercel-labs/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -947,7 +947,7 @@
         "editing",
         "anti-slop"
       ],
-      "signal": "From Lauren Tan's pstack",
+      "signal": "Part of backnotprop/pstack",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -985,7 +985,7 @@
         "explanation",
         "onboarding"
       ],
-      "signal": "From Lauren Tan, standalone and portable",
+      "signal": "Part of poteto/how",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -1024,7 +1024,7 @@
         "audit",
         "autonomy"
       ],
-      "signal": "From Lauren Tan's pstack",
+      "signal": "Part of backnotprop/pstack",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -1100,7 +1100,7 @@
         "adr",
         "decisions"
       ],
-      "signal": "Part of Addy Osmani's lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -1173,7 +1173,7 @@
         "commits",
         "branching"
       ],
-      "signal": "Part of Addy Osmani's lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -1210,7 +1210,7 @@
         "review",
         "writing"
       ],
-      "signal": "From Theo Browne's daily tstack",
+      "signal": "Part of t3dotgg/tstack",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -1249,7 +1249,7 @@
         "review",
         "pr"
       ],
-      "signal": "From Theo Browne's daily tstack",
+      "signal": "Part of t3dotgg/tstack",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -1284,7 +1284,7 @@
         "review",
         "format"
       ],
-      "signal": "From Theo Browne's daily tstack",
+      "signal": "Part of t3dotgg/tstack",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -1321,7 +1321,7 @@
         "consensus"
       ],
       "setup": "Needs a harness that can run subagents on three providers.",
-      "signal": "From Theo Browne's tstack",
+      "signal": "Part of t3dotgg/tstack",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -1440,7 +1440,7 @@
         "tools",
         "protocol"
       ],
-      "signal": "First-party Anthropic guidance",
+      "signal": "Part of anthropics/skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -1448,7 +1448,7 @@
     {
       "id": "security-audit",
       "name": "Security Audit",
-      "summary": "Cloudflare's deep review guide for codebases, APIs, services, CLIs, libraries, and daemons.",
+      "summary": "A deep review guide from `cloudflare/security-audit-skill` for codebases, APIs, services, CLIs, libraries, and daemons.",
       "why": "This is an audit methodology, not a checklist of headers. It covers threat modeling, trust boundaries, secrets, auth, injection, dependency risk, and how to report findings with evidence.",
       "useWhen": [
         "Auditing a service, API, CLI, or library before release.",
@@ -1478,16 +1478,16 @@
         "audit",
         "threat-model"
       ],
-      "signal": "First-party Cloudflare security guidance",
+      "signal": "Part of cloudflare/security-audit-skill",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
     },
     {
       "id": "rea",
-      "name": "REA: Reverse Engineer Anything",
+      "name": "Reverse Engineer Anything",
       "summary": "An evidence-first MCP for inspecting binaries, Electron apps, .NET assemblies, Android APKs, and runtime behavior.",
-      "why": "REA returns pseudocode, assembly, strings, symbols, IPC paths, and the limitations behind each conclusion. It is built for understanding how a feature works, not for blind extraction.",
+      "why": "The `morluto/rea` MCP returns pseudocode, assembly, strings, symbols, IPC paths, and the limitations behind each conclusion. It is built for understanding how a feature works, not for blind extraction.",
       "useWhen": [
         "You need to understand a compiled app, binary, or packaged runtime.",
         "A feature exists only in a shipped artifact and you need evidence.",
@@ -1515,7 +1515,7 @@
         "mcp"
       ],
       "setup": "Run `npx rea-agents setup` to register the MCP server and refresh the matching instructions.",
-      "signal": "300K+ GitHub stars on the REA repository",
+      "signal": "Part of morluto/rea",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -1562,7 +1562,7 @@
       "id": "skill-creator",
       "name": "Skill Creator",
       "summary": "Creates, edits, evaluates, and benchmarks skills with evidence instead of prompt intuition.",
-      "why": "Anthropic's skill-authoring toolkit includes scripts for initialization, packaging, and evaluation. It treats a skill as a testable artifact and measures whether a change actually improves behavior.",
+      "why": "The `anthropics/skills` skill-authoring toolkit includes scripts for initialization, packaging, and evaluation. It treats a skill as a testable artifact and measures whether a change actually improves behavior.",
       "useWhen": [
         "You are creating a new skill or substantially editing one.",
         "A skill triggers at the wrong time or produces inconsistent results.",
@@ -1591,7 +1591,7 @@
         "evals",
         "authoring"
       ],
-      "signal": "First-party Anthropic skill tooling",
+      "signal": "Part of anthropics/skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -1627,7 +1627,7 @@
         "transcripts",
         "improvement"
       ],
-      "signal": "From Lauren Tan's pstack",
+      "signal": "Part of backnotprop/pstack",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -1703,7 +1703,7 @@
         "subagents",
         "fan-out"
       ],
-      "signal": "From the OpenCode-first H190K pack",
+      "signal": "Part of H190K/agent-skills-hub",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
@@ -1741,7 +1741,231 @@
         "graphs"
       ],
       "setup": "Register trace-mcp as a stdio MCP server. The skill documents the presets and the load-tools-then-batch call order.",
-      "signal": "From the OpenCode-first H190K pack",
+      "signal": "Part of H190K/agent-skills-hub",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "grill-with-docs",
+      "name": "Grill with Docs",
+      "summary": "A grilling session that also builds the project glossary and records the decisions as ADRs.",
+      "why": "It runs the same design-tree interview as grilling, then writes the shared language and the decision records while the context is still fresh. The docs are a side effect of alignment, not a separate documentation chore.",
+      "useWhen": [
+        "A design or plan needs a hard interview and durable docs.",
+        "New domain terms keep getting re-litigated.",
+        "You want a glossary and ADRs to come out of the conversation."
+      ],
+      "notFor": "A quick bug fix or a project that already has a current glossary and decision log.",
+      "category": "think",
+      "tier": "recommended",
+      "source": {
+        "id": "mattpocock",
+        "path": "skills/engineering/grill-with-docs"
+      },
+      "requires": [
+        "grilling",
+        "domain-modeling"
+      ],
+      "pairsWith": [
+        "grilling",
+        "domain-modeling",
+        "documentation-and-adrs"
+      ],
+      "profiles": [
+        "workflow",
+        "architect"
+      ],
+      "tags": [
+        "grilling",
+        "glossary",
+        "adr"
+      ],
+      "signal": "Part of mattpocock/skills",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "prototype",
+      "name": "Prototype",
+      "summary": "Builds a throwaway prototype to answer one design question before committing to code.",
+      "why": "A prototype is only useful when it answers a named question. This skill picks the branch, keeps the code disposable, and asks for a verdict instead of letting a sketch quietly become production.",
+      "useWhen": [
+        "A state model, interaction, or UI direction needs a cheap test.",
+        "The team cannot decide between two designs from description alone.",
+        "You want to settle an empirical fork before implementation."
+      ],
+      "notFor": "Production work, or a question that can be answered by reading the existing code.",
+      "category": "craft",
+      "tier": "recommended",
+      "source": {
+        "id": "mattpocock",
+        "path": "skills/engineering/prototype"
+      },
+      "requires": [],
+      "pairsWith": [
+        "frontend-design",
+        "break-ui",
+        "tdd"
+      ],
+      "profiles": [
+        "design",
+        "product"
+      ],
+      "tags": [
+        "prototype",
+        "design-question",
+        "throwaway"
+      ],
+      "signal": "Part of mattpocock/skills",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "writing-guidelines",
+      "name": "Writing Guidelines",
+      "summary": "Reviews docs and prose for voice, tone, sentence craft, and consistency against a published writing guide.",
+      "why": "Unslop removes AI tells. This skill reviews the document as a document: structure, voice, terminology, and the small style choices that make a docs section feel authored rather than generated.",
+      "useWhen": [
+        "A docs page or long-form piece needs a style review.",
+        "Voice and terminology drift across a documentation set.",
+        "You want a second pass aimed at readers, not just at AI patterns."
+      ],
+      "notFor": "A rough draft with no audience or structure yet, or a code comment that only needs to be precise.",
+      "category": "communicate",
+      "tier": "recommended",
+      "source": {
+        "id": "vercel-labs",
+        "path": "skills/writing-guidelines"
+      },
+      "requires": [],
+      "pairsWith": [
+        "unslop",
+        "documentation-and-adrs",
+        "writing-for-agents"
+      ],
+      "profiles": [
+        "product",
+        "meta"
+      ],
+      "tags": [
+        "writing",
+        "docs",
+        "voice"
+      ],
+      "signal": "Part of vercel-labs/agent-skills",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "composition-patterns",
+      "name": "Composition Patterns",
+      "summary": "React composition patterns for flexible component APIs, compound components, and avoiding boolean-prop sprawl.",
+      "why": "A component API that grows by boolean is a design failure, not a styling problem. This skill gives the concrete patterns and the React 19 changes that keep a component library composable instead of conditional.",
+      "useWhen": [
+        "A component has too many boolean props or mode flags.",
+        "You are designing a reusable component library.",
+        "A React API needs compound components, render props, or context."
+      ],
+      "notFor": "A one-off component that will not be reused, or a performance-only change.",
+      "category": "craft",
+      "tier": "recommended",
+      "source": {
+        "id": "vercel-labs",
+        "path": "skills/composition-patterns"
+      },
+      "requires": [],
+      "pairsWith": [
+        "react-best-practices",
+        "api-and-interface-design",
+        "frontend-design"
+      ],
+      "profiles": [
+        "design",
+        "product"
+      ],
+      "tags": [
+        "react",
+        "composition",
+        "api-design"
+      ],
+      "signal": "Part of vercel-labs/agent-skills",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active",
+      "upstreamName": "vercel-composition-patterns"
+    },
+    {
+      "id": "react-view-transitions",
+      "name": "React View Transitions",
+      "summary": "Uses the native View Transition API for route, shared-element, and list animations in React and Next.js.",
+      "why": "This is the browser-native path for page and shared-element transitions, with a graceful skip when support is missing. It is a better default than a third-party animation library for navigation-level motion.",
+      "useWhen": [
+        "A page, route, or shared element should animate between states.",
+        "You want native transitions without an animation dependency.",
+        "A list reorder or directional navigation needs a smooth handoff."
+      ],
+      "notFor": "Component-level micro-interactions, which belong to animate, or a browser matrix with no View Transition support.",
+      "category": "craft",
+      "tier": "recommended",
+      "source": {
+        "id": "vercel-labs",
+        "path": "skills/react-view-transitions"
+      },
+      "requires": [],
+      "pairsWith": [
+        "animate",
+        "react-best-practices",
+        "web-design-guidelines"
+      ],
+      "profiles": [
+        "design"
+      ],
+      "tags": [
+        "react",
+        "view-transitions",
+        "motion"
+      ],
+      "signal": "Part of vercel-labs/agent-skills",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active",
+      "upstreamName": "vercel-react-view-transitions"
+    },
+    {
+      "id": "canvas-design",
+      "name": "Canvas Design",
+      "summary": "Creates original posters, static visual art, and design pieces as PNG or PDF from a written design philosophy.",
+      "why": "It separates the design philosophy from the rendering, so the output has a point of view rather than a template. Useful when the deliverable is a static artifact, not a web page.",
+      "useWhen": [
+        "You need a poster, cover, or static visual artifact.",
+        "A visual direction needs to be explored before implementation.",
+        "The output is a PNG or PDF, not interactive UI."
+      ],
+      "notFor": "Web interface design, motion, or a quick diagram; those have their own skills.",
+      "category": "craft",
+      "tier": "specialist",
+      "source": {
+        "id": "anthropic",
+        "path": "skills/canvas-design"
+      },
+      "requires": [],
+      "pairsWith": [
+        "frontend-design",
+        "archify"
+      ],
+      "profiles": [
+        "design"
+      ],
+      "tags": [
+        "design",
+        "poster",
+        "pdf"
+      ],
+      "signal": "Part of anthropics/skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"

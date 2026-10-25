@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-25T18:17:05.359Z",
+  "generatedAt": "2026-10-25T18:22:03.545Z",
   "sources": [
     {
       "id": "mattpocock",
@@ -499,6 +499,60 @@
       "treeHash": "da8e9b4484d1665fe6a1cd6ade2f2d264aebcf2d134be9a06df8a092801dba61",
       "bytes": 14140,
       "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "grill-with-docs",
+      "source": "mattpocock",
+      "path": "skills/engineering/grill-with-docs",
+      "treeHash": "2dff19547f0f72000f8b88868e21b7d76c27cf5c7ececc6edf4042bbe06157ac",
+      "bytes": 392,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "prototype",
+      "source": "mattpocock",
+      "path": "skills/engineering/prototype",
+      "treeHash": "c4efd5e0f1c302b6225be83e8e42abdb05e13fde900484e4e2240e90b4e83eb6",
+      "bytes": 15980,
+      "files": 4,
+      "safety": "review"
+    },
+    {
+      "id": "writing-guidelines",
+      "source": "vercel-labs",
+      "path": "skills/writing-guidelines",
+      "treeHash": "25aa3a33a97bddbcb1847ce4a6169106ec25e5b19b15b99c66e75ab383866ef2",
+      "bytes": 1233,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "composition-patterns",
+      "source": "vercel-labs",
+      "path": "skills/composition-patterns",
+      "treeHash": "646f870906914c3787efa7403ec4716dfddf78fc17a12ec1f0556caf2143ac66",
+      "bytes": 50339,
+      "files": 14,
+      "safety": "low"
+    },
+    {
+      "id": "react-view-transitions",
+      "source": "vercel-labs",
+      "path": "skills/react-view-transitions",
+      "treeHash": "4a17116903578657ae3d472e79cfe2785cd0cc84eb440af153f1dcfc6a999b49",
+      "bytes": 121681,
+      "files": 9,
+      "safety": "low"
+    },
+    {
+      "id": "canvas-design",
+      "source": "anthropic",
+      "path": "skills/canvas-design",
+      "treeHash": "b958beb4e89a524215b7a5b5f2aa3e0d8b49ba516b74b5fcd704b1d48addad67",
+      "bytes": 5554003,
+      "files": 83,
       "safety": "low"
     }
   ]

@@ -51,15 +51,15 @@ The catalog deliberately does not install whole frameworks by default.
 
 | Source | Layer | Decision |
 | --- | --- | --- |
-| Superpowers | Complete methodology with auto-triggering | Not a default. Use its ideas through smaller skills. |
+| `obra/superpowers` | Complete methodology with auto-triggering | Not a default. Use its ideas through smaller skills. |
 | pstack / `poteto-mode` | Cursor-first rigorous stack, multi-model routing | Use standalone `unslop`, `show-me-your-work`, `reflect`. |
-| Matt Pocock | Small composable planning, TDD, debugging, review | Primary for those jobs. |
-| Addy Osmani | Production lifecycle and quality gates | Primary for constraints, specs, API, security, performance, docs. |
-| Emil Kowalski | Design engineering | Primary for motion, mobile, and UI polish. |
-| Anthropic `frontend-design` | Aesthetic direction and anti-template discipline | Complements Emil; it does not replace the craft rules. |
+| `mattpocock/skills` | Small composable planning, TDD, debugging, review | Primary for those jobs. |
+| `addyosmani/agent-skills` | Production lifecycle and quality gates | Primary for constraints, specs, API, security, performance, docs. |
+| `emilkowalski/skills` | Design engineering | Primary for motion, mobile, and UI polish. |
+| `anthropics/skills` `frontend-design` | Aesthetic direction and anti-template discipline | Complements the design-engineering rules; it does not replace them. |
 | tstack | PR operations | Primary for PR writing, CI babysitting, council review. |
 | H190K | OpenCode-native orchestration | Primary for background workers, parallel dispatch, and Trace MCP. |
-| Archify | Diagram compiler | Primary for diagrams. It is not a Mermaid theme. |
+| `tt-a1i/archify` | Diagram compiler | Primary for diagrams. It is not a Mermaid theme. |
 | `agent-browser` | Browser automation | Primary for browser work. `webapp-testing` is not also installed. |
 
 When two skills solve the same job, keep one in the default and put the other in a named pack
@@ -90,14 +90,13 @@ from the installer, and link the replacement.
 
 Prefer, in order:
 
-1. The team that builds the technology (Anthropic, Vercel, Cloudflare, Neon, Expo).
-2. A practitioner with a public body of work and a maintained repository (Matt Pocock, Addy Osmani,
-   Emil Kowalski, Lauren Tan, Theo Browne, Jesse Vincent).
-3. A well-maintained community project with tests and a license (Archify, REA).
+1. The team that builds the technology (`anthropics/skills`, `vercel-labs/agent-skills`, `cloudflare/security-audit-skill`, `neondatabase/agent-skills`, `expo/skills`).
+2. A practitioner with a public body of work and a maintained repository.
+3. A well-maintained community project with tests and a license (`tt-a1i/archify`, `morluto/rea`).
 
 Be skeptical of:
 
-- Repositories with copied READMEs, no license, or no commit history.
+- Repositories with copied `README` files, no license, or no commit history.
 - Skills that ask for broad filesystem access without a named need.
 - Skills that install or execute a remote payload in the first step.
 - "Awesome" lists that have not read the skill they are listing.

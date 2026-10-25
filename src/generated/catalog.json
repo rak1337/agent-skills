@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-10-25T18:17:05.359Z",
+  "generatedAt": "2026-10-25T18:22:03.545Z",
   "stats": {
-    "total": 46,
-    "active": 46,
+    "total": 52,
+    "active": 52,
     "deprecated": 0,
     "defaultCount": 12,
     "categoryCounts": {
-      "think": 4,
+      "think": 5,
       "build": 9,
       "review": 5,
-      "craft": 7,
-      "communicate": 6,
+      "craft": 11,
+      "communicate": 7,
       "ship": 5,
       "systems": 7,
       "meta": 3
     },
     "tierCounts": {
       "core": 12,
-      "recommended": 23,
-      "specialist": 8,
+      "recommended": 28,
+      "specialist": 9,
       "reference": 3
     },
     "sourceCount": 14,
-    "bytes": 19705003,
-    "manualCount": 6,
+    "bytes": 25448631,
+    "manualCount": 7,
     "safety": {
-      "low": 34,
-      "review": 12,
+      "low": 39,
+      "review": 13,
       "high": 0
     }
   },
@@ -121,7 +121,7 @@
     {
       "id": "workflow",
       "name": "Workflow",
-      "shorthand": "13 skills",
+      "shorthand": "14 skills",
       "description": "The engineering loop: align, plan, build, verify, review, and ship, with the evidence trail.",
       "useWhen": "Use when you want one repeatable path through a non-trivial change instead of picking skills ad hoc.",
       "skills": [
@@ -137,13 +137,14 @@
         "unslop",
         "show-me-your-work",
         "file-pr",
-        "babysit-pr"
+        "babysit-pr",
+        "grill-with-docs"
       ]
     },
     {
       "id": "product",
       "name": "Product Engineer",
-      "shorthand": "10 skills",
+      "shorthand": "13 skills",
       "description": "The lifecycle spine for a feature or product: spec, plan, thin slices, tests, review, simplification, hardening, decision records, and clear writing.",
       "useWhen": "You are shipping a real product change and want the full engineering loop, not just the build step.",
       "skills": [
@@ -156,13 +157,16 @@
         "code-simplification",
         "security-and-hardening",
         "documentation-and-adrs",
-        "unslop"
+        "unslop",
+        "prototype",
+        "writing-guidelines",
+        "composition-patterns"
       ]
     },
     {
       "id": "architect",
       "name": "Architect",
-      "shorthand": "9 skills",
+      "shorthand": "10 skills",
       "description": "Understand the system, name the modules, choose the boundary, explain the flow, and draw the result.",
       "useWhen": "You are shaping a subsystem, reviewing a boundary, or explaining a system to other people.",
       "skills": [
@@ -174,13 +178,14 @@
         "api-and-interface-design",
         "domain-modeling",
         "how",
-        "archify"
+        "archify",
+        "grill-with-docs"
       ]
     },
     {
       "id": "design",
       "name": "Design Engineer",
-      "shorthand": "8 skills",
+      "shorthand": "12 skills",
       "description": "Visual direction, motion, mobile behavior, edge-case data, accessibility, and React performance. The craft pass.",
       "useWhen": "You are building or reviewing an interface where feel and finish matter.",
       "skills": [
@@ -191,7 +196,11 @@
         "break-ui",
         "frontend-design",
         "web-design-guidelines",
-        "react-best-practices"
+        "react-best-practices",
+        "prototype",
+        "composition-patterns",
+        "react-view-transitions",
+        "canvas-design"
       ]
     },
     {
@@ -244,7 +253,7 @@
     {
       "id": "meta",
       "name": "Meta",
-      "shorthand": "7 skills",
+      "shorthand": "8 skills",
       "description": "Improve the instruction layer: discovery, authoring, evaluation, handoffs, evidence, and turning corrections into edits.",
       "useWhen": "You are maintaining this library or tuning how your agents work.",
       "skills": [
@@ -254,7 +263,8 @@
         "show-me-your-work",
         "find-skills",
         "skill-creator",
-        "reflect"
+        "reflect",
+        "writing-guidelines"
       ]
     },
     {
@@ -278,91 +288,91 @@
       "id": "mattpocock",
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "author": "Matt Pocock",
+      "author": "mattpocock/skills",
       "license": "MIT",
       "licensePath": "LICENSE",
       "commit": "5beb35b",
       "defaultBranch": "main",
-      "whyTrust": "Small, composable engineering skills from a full-time TypeScript educator; the most-installed independent skill pack on skills.sh.",
+      "whyTrust": "Small, composable engineering skills; one of the most-installed independent packs on skills.sh.",
       "homepage": "https://www.aihero.dev/skills-newsletter"
     },
     {
       "id": "addyosmani",
       "repo": "addyosmani/agent-skills",
       "url": "https://github.com/addyosmani/agent-skills",
-      "author": "Addy Osmani",
+      "author": "addyosmani/agent-skills",
       "license": "MIT",
       "licensePath": "LICENSE",
       "commit": "aeac41d",
       "defaultBranch": "main",
-      "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates, maintained by a Google engineering leader.",
+      "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates.",
       "homepage": "https://addyosmani.com"
     },
     {
       "id": "emilkowalski",
       "repo": "emilkowalski/skills",
       "url": "https://github.com/emilkowalski/skills",
-      "author": "Emil Kowalski",
+      "author": "emilkowalski/skills",
       "license": "MIT",
       "licensePath": "LICENSE",
       "commit": "2d22863",
       "defaultBranch": "main",
-      "whyTrust": "Design-engineering judgment from Vercel and Linear, encoded as concrete motion and interface rules rather than taste adjectives.",
+      "whyTrust": "Design-engineering rules for motion, interfaces, and interaction detail.",
       "homepage": "https://emilkowal.ski"
     },
     {
       "id": "pstack",
       "repo": "backnotprop/pstack",
       "url": "https://github.com/backnotprop/pstack",
-      "author": "Lauren Tan (poteto), mirrored from cursor/plugins",
+      "author": "backnotprop/pstack",
       "license": "MIT",
       "licensePath": "LICENSE",
       "commit": "18b6c36",
       "defaultBranch": "main",
-      "whyTrust": "Lauren Tan's daily engineering stack from Meta, Netflix, and Cursor, ported to plain Agent Skills; unusually strong on evidence and prose quality.",
+      "whyTrust": "A rigorous engineering stack ported to plain Agent Skills; strong on evidence and prose quality.",
       "homepage": "https://x.com/poteto"
     },
     {
       "id": "poteto-how",
       "repo": "poteto/how",
       "url": "https://github.com/poteto/how",
-      "author": "Lauren Tan (poteto)",
+      "author": "poteto/how",
       "license": "MIT",
       "licensePath": "LICENSE",
       "commit": "b1ef429",
       "defaultBranch": "main",
-      "whyTrust": "A focused, portable architecture-explanation skill with parallel exploration and critique modes.",
+      "whyTrust": "A focused, portable architecture-explanation skill with parallel exploration and critique.",
       "homepage": "https://x.com/poteto"
     },
     {
       "id": "vercel-labs",
       "repo": "vercel-labs/agent-skills",
       "url": "https://github.com/vercel-labs/agent-skills",
-      "author": "Vercel Labs",
+      "author": "vercel-labs/agent-skills",
       "license": "MIT",
       "licensePath": "README.md",
       "commit": "063bee9",
       "defaultBranch": "main",
-      "whyTrust": "First-party React, Next.js, web interface, and deployment guidance from the team that builds the framework.",
+      "whyTrust": "First-party React, Next.js, and web interface guidance.",
       "homepage": "https://skills.sh/vercel-labs/agent-skills"
     },
     {
       "id": "vercel-labs-browser",
       "repo": "vercel-labs/agent-browser",
       "url": "https://github.com/vercel-labs/agent-browser",
-      "author": "Vercel Labs",
+      "author": "vercel-labs/agent-browser",
       "license": "Apache-2.0",
       "licensePath": "LICENSE",
       "commit": "372ac5c",
       "defaultBranch": "main",
-      "whyTrust": "A Rust browser CLI built for agents, with accessibility-tree snapshots and no Playwright dependency; the #3 most-installed skill on skills.sh.",
+      "whyTrust": "A Rust browser CLI built for agents, with accessibility-tree snapshots and no Playwright dependency.",
       "homepage": "https://agent-browser.dev"
     },
     {
       "id": "vercel-labs-skills",
       "repo": "vercel-labs/skills",
       "url": "https://github.com/vercel-labs/skills",
-      "author": "Vercel Labs",
+      "author": "vercel-labs/skills",
       "license": "MIT",
       "licensePath": "LICENSE",
       "commit": "a80e4c9",
@@ -374,55 +384,55 @@
       "id": "anthropic",
       "repo": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "author": "Anthropic",
+      "author": "anthropics/skills",
       "license": "Apache-2.0",
       "licensePath": "skills/frontend-design/LICENSE.txt",
       "commit": "dbd4588",
       "defaultBranch": "main",
-      "whyTrust": "First-party skills from the team that originated the Agent Skills format, including design, MCP, and skill-authoring guidance.",
+      "whyTrust": "Skills from the organization that originated the Agent Skills format, including design, MCP, and authoring.",
       "homepage": "https://www.anthropic.com"
     },
     {
       "id": "archify",
       "repo": "tt-a1i/archify",
       "url": "https://github.com/tt-a1i/archify",
-      "author": "tt-a1i",
+      "author": "tt-a1i/archify",
       "license": "Apache-2.0",
       "licensePath": "LICENSE",
       "commit": "81c6be8",
       "defaultBranch": "main",
-      "whyTrust": "Typed diagram IR with validation and a standalone HTML renderer, not a Mermaid wrapper; 130K+ installs on skills.sh.",
+      "whyTrust": "Typed diagram IR with validation and a standalone HTML renderer, not a Mermaid wrapper.",
       "homepage": "https://archify.si"
     },
     {
       "id": "t3dotgg",
       "repo": "t3dotgg/tstack",
       "url": "https://github.com/t3dotgg/tstack",
-      "author": "Theo Browne",
+      "author": "t3dotgg/tstack",
       "license": "MIT",
       "licensePath": "LICENSE",
       "commit": "7de017b",
       "defaultBranch": "main",
-      "whyTrust": "Practical PR and multi-model review workflows used daily by a high-volume open-source maintainer.",
+      "whyTrust": "Practical PR and multi-model review workflows.",
       "homepage": "https://t3.gg"
     },
     {
       "id": "cloudflare",
       "repo": "cloudflare/security-audit-skill",
       "url": "https://github.com/cloudflare/security-audit-skill",
-      "author": "Cloudflare",
+      "author": "cloudflare/security-audit-skill",
       "license": "MIT",
       "licensePath": "LICENSE",
       "commit": "c1c8a8c",
       "defaultBranch": "main",
-      "whyTrust": "A deep, first-party security review guide covering services, APIs, CLIs, libraries, and daemons.",
+      "whyTrust": "A deep security review guide covering services, APIs, CLIs, libraries, and daemons.",
       "homepage": "https://blog.cloudflare.com"
     },
     {
       "id": "rea",
       "repo": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "author": "morluto",
+      "author": "morluto/rea",
       "license": "MIT",
       "licensePath": "LICENSE",
       "commit": "ff6d96b",
@@ -434,7 +444,7 @@
       "id": "h190k",
       "repo": "H190K/agent-skills-hub",
       "url": "https://github.com/H190K/agent-skills-hub",
-      "author": "Hasan Albehadili (H190K)",
+      "author": "H190K/agent-skills-hub",
       "license": "MIT",
       "licensePath": "LICENSE",
       "commit": "c7d7fd7",
@@ -461,12 +471,12 @@
         "id": "mattpocock",
         "repo": "mattpocock/skills",
         "url": "https://github.com/mattpocock/skills",
-        "author": "Matt Pocock",
+        "author": "mattpocock/skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "5beb35b",
         "defaultBranch": "main",
-        "whyTrust": "Small, composable engineering skills from a full-time TypeScript educator; the most-installed independent skill pack on skills.sh.",
+        "whyTrust": "Small, composable engineering skills; one of the most-installed independent packs on skills.sh.",
         "homepage": "https://www.aihero.dev/skills-newsletter"
       },
       "requires": [],
@@ -544,12 +554,12 @@
         "id": "addyosmani",
         "repo": "addyosmani/agent-skills",
         "url": "https://github.com/addyosmani/agent-skills",
-        "author": "Addy Osmani",
+        "author": "addyosmani/agent-skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "aeac41d",
         "defaultBranch": "main",
-        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates, maintained by a Google engineering leader.",
+        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates.",
         "homepage": "https://addyosmani.com"
       },
       "requires": [],
@@ -569,7 +579,7 @@
         "guardrails",
         "verification"
       ],
-      "signal": "Part of Addy Osmani's 110K-star lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -649,12 +659,12 @@
         "id": "addyosmani",
         "repo": "addyosmani/agent-skills",
         "url": "https://github.com/addyosmani/agent-skills",
-        "author": "Addy Osmani",
+        "author": "addyosmani/agent-skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "aeac41d",
         "defaultBranch": "main",
-        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates, maintained by a Google engineering leader.",
+        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates.",
         "homepage": "https://addyosmani.com"
       },
       "requires": [
@@ -674,7 +684,7 @@
         "prd",
         "scope"
       ],
-      "signal": "Part of Addy Osmani's lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -729,12 +739,12 @@
         "id": "addyosmani",
         "repo": "addyosmani/agent-skills",
         "url": "https://github.com/addyosmani/agent-skills",
-        "author": "Addy Osmani",
+        "author": "addyosmani/agent-skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "aeac41d",
         "defaultBranch": "main",
-        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates, maintained by a Google engineering leader.",
+        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates.",
         "homepage": "https://addyosmani.com"
       },
       "requires": [
@@ -754,7 +764,7 @@
         "tasks",
         "dependencies"
       ],
-      "signal": "Part of Addy Osmani's lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -809,12 +819,12 @@
         "id": "mattpocock",
         "repo": "mattpocock/skills",
         "url": "https://github.com/mattpocock/skills",
-        "author": "Matt Pocock",
+        "author": "mattpocock/skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "5beb35b",
         "defaultBranch": "main",
-        "whyTrust": "Small, composable engineering skills from a full-time TypeScript educator; the most-installed independent skill pack on skills.sh.",
+        "whyTrust": "Small, composable engineering skills; one of the most-installed independent packs on skills.sh.",
         "homepage": "https://www.aihero.dev/skills-newsletter"
       },
       "requires": [],
@@ -911,12 +921,12 @@
         "id": "addyosmani",
         "repo": "addyosmani/agent-skills",
         "url": "https://github.com/addyosmani/agent-skills",
-        "author": "Addy Osmani",
+        "author": "addyosmani/agent-skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "aeac41d",
         "defaultBranch": "main",
-        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates, maintained by a Google engineering leader.",
+        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates.",
         "homepage": "https://addyosmani.com"
       },
       "requires": [
@@ -936,7 +946,7 @@
         "rollback",
         "delivery"
       ],
-      "signal": "Part of Addy Osmani's lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -1000,12 +1010,12 @@
         "id": "mattpocock",
         "repo": "mattpocock/skills",
         "url": "https://github.com/mattpocock/skills",
-        "author": "Matt Pocock",
+        "author": "mattpocock/skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "5beb35b",
         "defaultBranch": "main",
-        "whyTrust": "Small, composable engineering skills from a full-time TypeScript educator; the most-installed independent skill pack on skills.sh.",
+        "whyTrust": "Small, composable engineering skills; one of the most-installed independent packs on skills.sh.",
         "homepage": "https://www.aihero.dev/skills-newsletter"
       },
       "requires": [],
@@ -1025,7 +1035,7 @@
         "feedback-loop",
         "root-cause"
       ],
-      "signal": "Part of Matt Pocock's top-installed pack",
+      "signal": "Part of mattpocock/skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -1095,12 +1105,12 @@
         "id": "addyosmani",
         "repo": "addyosmani/agent-skills",
         "url": "https://github.com/addyosmani/agent-skills",
-        "author": "Addy Osmani",
+        "author": "addyosmani/agent-skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "aeac41d",
         "defaultBranch": "main",
-        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates, maintained by a Google engineering leader.",
+        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates.",
         "homepage": "https://addyosmani.com"
       },
       "requires": [],
@@ -1120,7 +1130,7 @@
         "risk",
         "fresh-context"
       ],
-      "signal": "Part of Addy Osmani's lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -1174,12 +1184,12 @@
         "id": "mattpocock",
         "repo": "mattpocock/skills",
         "url": "https://github.com/mattpocock/skills",
-        "author": "Matt Pocock",
+        "author": "mattpocock/skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "5beb35b",
         "defaultBranch": "main",
-        "whyTrust": "Small, composable engineering skills from a full-time TypeScript educator; the most-installed independent skill pack on skills.sh.",
+        "whyTrust": "Small, composable engineering skills; one of the most-installed independent packs on skills.sh.",
         "homepage": "https://www.aihero.dev/skills-newsletter"
       },
       "requires": [],
@@ -1261,12 +1271,12 @@
         "id": "mattpocock",
         "repo": "mattpocock/skills",
         "url": "https://github.com/mattpocock/skills",
-        "author": "Matt Pocock",
+        "author": "mattpocock/skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "5beb35b",
         "defaultBranch": "main",
-        "whyTrust": "Small, composable engineering skills from a full-time TypeScript educator; the most-installed independent skill pack on skills.sh.",
+        "whyTrust": "Small, composable engineering skills; one of the most-installed independent packs on skills.sh.",
         "homepage": "https://www.aihero.dev/skills-newsletter"
       },
       "requires": [
@@ -1368,12 +1378,12 @@
         "id": "addyosmani",
         "repo": "addyosmani/agent-skills",
         "url": "https://github.com/addyosmani/agent-skills",
-        "author": "Addy Osmani",
+        "author": "addyosmani/agent-skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "aeac41d",
         "defaultBranch": "main",
-        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates, maintained by a Google engineering leader.",
+        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates.",
         "homepage": "https://addyosmani.com"
       },
       "requires": [],
@@ -1390,7 +1400,7 @@
         "contracts",
         "boundaries"
       ],
-      "signal": "Part of Addy Osmani's lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -1441,12 +1451,12 @@
         "id": "mattpocock",
         "repo": "mattpocock/skills",
         "url": "https://github.com/mattpocock/skills",
-        "author": "Matt Pocock",
+        "author": "mattpocock/skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "5beb35b",
         "defaultBranch": "main",
-        "whyTrust": "Small, composable engineering skills from a full-time TypeScript educator; the most-installed independent skill pack on skills.sh.",
+        "whyTrust": "Small, composable engineering skills; one of the most-installed independent packs on skills.sh.",
         "homepage": "https://www.aihero.dev/skills-newsletter"
       },
       "requires": [],
@@ -1530,12 +1540,12 @@
         "id": "mattpocock",
         "repo": "mattpocock/skills",
         "url": "https://github.com/mattpocock/skills",
-        "author": "Matt Pocock",
+        "author": "mattpocock/skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "5beb35b",
         "defaultBranch": "main",
-        "whyTrust": "Small, composable engineering skills from a full-time TypeScript educator; the most-installed independent skill pack on skills.sh.",
+        "whyTrust": "Small, composable engineering skills; one of the most-installed independent packs on skills.sh.",
         "homepage": "https://www.aihero.dev/skills-newsletter"
       },
       "requires": [],
@@ -1556,7 +1566,7 @@
         "standards",
         "spec"
       ],
-      "signal": "Part of Matt Pocock's top-installed pack",
+      "signal": "Part of mattpocock/skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -1616,12 +1626,12 @@
         "id": "addyosmani",
         "repo": "addyosmani/agent-skills",
         "url": "https://github.com/addyosmani/agent-skills",
-        "author": "Addy Osmani",
+        "author": "addyosmani/agent-skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "aeac41d",
         "defaultBranch": "main",
-        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates, maintained by a Google engineering leader.",
+        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates.",
         "homepage": "https://addyosmani.com"
       },
       "requires": [
@@ -1640,7 +1650,7 @@
         "refactor",
         "complexity"
       ],
-      "signal": "Part of Addy Osmani's lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -1701,12 +1711,12 @@
         "id": "addyosmani",
         "repo": "addyosmani/agent-skills",
         "url": "https://github.com/addyosmani/agent-skills",
-        "author": "Addy Osmani",
+        "author": "addyosmani/agent-skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "aeac41d",
         "defaultBranch": "main",
-        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates, maintained by a Google engineering leader.",
+        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates.",
         "homepage": "https://addyosmani.com"
       },
       "requires": [],
@@ -1727,7 +1737,7 @@
         "auth",
         "secrets"
       ],
-      "signal": "Part of Addy Osmani's lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -1843,12 +1853,12 @@
         "id": "addyosmani",
         "repo": "addyosmani/agent-skills",
         "url": "https://github.com/addyosmani/agent-skills",
-        "author": "Addy Osmani",
+        "author": "addyosmani/agent-skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "aeac41d",
         "defaultBranch": "main",
-        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates, maintained by a Google engineering leader.",
+        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates.",
         "homepage": "https://addyosmani.com"
       },
       "requires": [],
@@ -1866,7 +1876,7 @@
         "core-web-vitals",
         "profiling"
       ],
-      "signal": "Part of Addy Osmani's lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -1907,7 +1917,7 @@
       "id": "web-design-guidelines",
       "name": "Web Design Guidelines",
       "summary": "A compact review checklist for accessibility, interaction, layout, and interface quality.",
-      "why": "Vercel's Web Interface Guidelines turn UI review into a finite checklist. It is fast to run on a diff and catches the accessibility and interaction issues that visual taste alone misses.",
+      "why": "The `vercel-labs/agent-skills` Web Interface Guidelines turn UI review into a finite checklist. It is fast to run on a diff and catches the accessibility and interaction issues that visual taste alone misses.",
       "useWhen": [
         "Reviewing UI code or auditing a page for accessibility and interaction quality.",
         "A design looks fine but has not been checked against keyboard, focus, or reduced-motion behavior.",
@@ -1920,12 +1930,12 @@
         "id": "vercel-labs",
         "repo": "vercel-labs/agent-skills",
         "url": "https://github.com/vercel-labs/agent-skills",
-        "author": "Vercel Labs",
+        "author": "vercel-labs/agent-skills",
         "license": "MIT",
         "licensePath": "README.md",
         "commit": "063bee9",
         "defaultBranch": "main",
-        "whyTrust": "First-party React, Next.js, web interface, and deployment guidance from the team that builds the framework.",
+        "whyTrust": "First-party React, Next.js, and web interface guidance.",
         "homepage": "https://skills.sh/vercel-labs/agent-skills"
       },
       "requires": [],
@@ -1943,7 +1953,7 @@
         "ux",
         "review"
       ],
-      "signal": "First-party Vercel guideline set",
+      "signal": "Part of vercel-labs/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -1993,8 +2003,8 @@
     {
       "id": "emil-design-eng",
       "name": "Design Engineering",
-      "summary": "Emil Kowalski's philosophy of interface polish, component design, and the invisible details that make software feel good.",
-      "why": "Agents do not have taste, but they can follow specific rules about easing, spacing, borders, hit targets, and state changes. This skill encodes the details from years of work at Vercel and Linear.",
+      "summary": "A design-engineering philosophy of interface polish, component design, and the invisible details that make software feel good.",
+      "why": "Agents do not have taste, but they can follow specific rules about easing, spacing, borders, hit targets, and state changes. This skill encodes the details from years of design-engineering practice.",
       "useWhen": [
         "Building or refining a UI where feel matters.",
         "A component works but feels generic, jumpy, or unpolished.",
@@ -2007,12 +2017,12 @@
         "id": "emilkowalski",
         "repo": "emilkowalski/skills",
         "url": "https://github.com/emilkowalski/skills",
-        "author": "Emil Kowalski",
+        "author": "emilkowalski/skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "2d22863",
         "defaultBranch": "main",
-        "whyTrust": "Design-engineering judgment from Vercel and Linear, encoded as concrete motion and interface rules rather than taste adjectives.",
+        "whyTrust": "Design-engineering rules for motion, interfaces, and interaction detail.",
         "homepage": "https://emilkowal.ski"
       },
       "requires": [],
@@ -2030,7 +2040,7 @@
         "ui",
         "polish"
       ],
-      "signal": "From the designer behind Sonner and Vaul",
+      "signal": "Part of emilkowalski/skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -2090,12 +2100,12 @@
         "id": "emilkowalski",
         "repo": "emilkowalski/skills",
         "url": "https://github.com/emilkowalski/skills",
-        "author": "Emil Kowalski",
+        "author": "emilkowalski/skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "2d22863",
         "defaultBranch": "main",
-        "whyTrust": "Design-engineering judgment from Vercel and Linear, encoded as concrete motion and interface rules rather than taste adjectives.",
+        "whyTrust": "Design-engineering rules for motion, interfaces, and interaction detail.",
         "homepage": "https://emilkowal.ski"
       },
       "requires": [],
@@ -2111,7 +2121,7 @@
         "motion",
         "easing"
       ],
-      "signal": "From Emil Kowalski's design-engineering pack",
+      "signal": "Part of emilkowalski/skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -2175,12 +2185,12 @@
         "id": "emilkowalski",
         "repo": "emilkowalski/skills",
         "url": "https://github.com/emilkowalski/skills",
-        "author": "Emil Kowalski",
+        "author": "emilkowalski/skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "2d22863",
         "defaultBranch": "main",
-        "whyTrust": "Design-engineering judgment from Vercel and Linear, encoded as concrete motion and interface rules rather than taste adjectives.",
+        "whyTrust": "Design-engineering rules for motion, interfaces, and interaction detail.",
         "homepage": "https://emilkowal.ski"
       },
       "requires": [
@@ -2199,7 +2209,7 @@
         "review",
         "craft"
       ],
-      "signal": "From Emil Kowalski's design-engineering pack",
+      "signal": "Part of emilkowalski/skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -2266,12 +2276,12 @@
         "id": "emilkowalski",
         "repo": "emilkowalski/skills",
         "url": "https://github.com/emilkowalski/skills",
-        "author": "Emil Kowalski",
+        "author": "emilkowalski/skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "2d22863",
         "defaultBranch": "main",
-        "whyTrust": "Design-engineering judgment from Vercel and Linear, encoded as concrete motion and interface rules rather than taste adjectives.",
+        "whyTrust": "Design-engineering rules for motion, interfaces, and interaction detail.",
         "homepage": "https://emilkowal.ski"
       },
       "requires": [
@@ -2289,7 +2299,7 @@
         "css",
         "native-feel"
       ],
-      "signal": "From Emil Kowalski's design-engineering pack",
+      "signal": "Part of emilkowalski/skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -2342,12 +2352,12 @@
         "id": "emilkowalski",
         "repo": "emilkowalski/skills",
         "url": "https://github.com/emilkowalski/skills",
-        "author": "Emil Kowalski",
+        "author": "emilkowalski/skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "2d22863",
         "defaultBranch": "main",
-        "whyTrust": "Design-engineering judgment from Vercel and Linear, encoded as concrete motion and interface rules rather than taste adjectives.",
+        "whyTrust": "Design-engineering rules for motion, interfaces, and interaction detail.",
         "homepage": "https://emilkowal.ski"
       },
       "requires": [
@@ -2367,7 +2377,7 @@
         "ui-testing",
         "resilience"
       ],
-      "signal": "From Emil Kowalski's design-engineering pack",
+      "signal": "Part of emilkowalski/skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -2433,12 +2443,12 @@
         "id": "anthropic",
         "repo": "anthropics/skills",
         "url": "https://github.com/anthropics/skills",
-        "author": "Anthropic",
+        "author": "anthropics/skills",
         "license": "Apache-2.0",
         "licensePath": "skills/frontend-design/LICENSE.txt",
         "commit": "dbd4588",
         "defaultBranch": "main",
-        "whyTrust": "First-party skills from the team that originated the Agent Skills format, including design, MCP, and skill-authoring guidance.",
+        "whyTrust": "Skills from the organization that originated the Agent Skills format, including design, MCP, and authoring.",
         "homepage": "https://www.anthropic.com"
       },
       "requires": [],
@@ -2506,7 +2516,7 @@
     {
       "id": "react-best-practices",
       "name": "React Best Practices",
-      "summary": "Vercel Engineering's performance rules for React and Next.js, from waterfalls to bundle size.",
+      "summary": "Performance rules from `vercel-labs/agent-skills` for React and Next.js, from waterfalls to bundle size.",
       "why": "Most React performance problems are structural, not micro. This skill checks data fetching, server/client boundaries, rendering, and bundles in the order that actually moves the metric.",
       "useWhen": [
         "Writing, reviewing, or refactoring React or Next.js code.",
@@ -2520,12 +2530,12 @@
         "id": "vercel-labs",
         "repo": "vercel-labs/agent-skills",
         "url": "https://github.com/vercel-labs/agent-skills",
-        "author": "Vercel Labs",
+        "author": "vercel-labs/agent-skills",
         "license": "MIT",
         "licensePath": "README.md",
         "commit": "063bee9",
         "defaultBranch": "main",
-        "whyTrust": "First-party React, Next.js, web interface, and deployment guidance from the team that builds the framework.",
+        "whyTrust": "First-party React, Next.js, and web interface guidance.",
         "homepage": "https://skills.sh/vercel-labs/agent-skills"
       },
       "requires": [],
@@ -2542,7 +2552,7 @@
         "nextjs",
         "performance"
       ],
-      "signal": "First-party Vercel guidance",
+      "signal": "Part of vercel-labs/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -3255,12 +3265,12 @@
         "id": "pstack",
         "repo": "backnotprop/pstack",
         "url": "https://github.com/backnotprop/pstack",
-        "author": "Lauren Tan (poteto), mirrored from cursor/plugins",
+        "author": "backnotprop/pstack",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "18b6c36",
         "defaultBranch": "main",
-        "whyTrust": "Lauren Tan's daily engineering stack from Meta, Netflix, and Cursor, ported to plain Agent Skills; unusually strong on evidence and prose quality.",
+        "whyTrust": "A rigorous engineering stack ported to plain Agent Skills; strong on evidence and prose quality.",
         "homepage": "https://x.com/poteto"
       },
       "requires": [],
@@ -3280,7 +3290,7 @@
         "editing",
         "anti-slop"
       ],
-      "signal": "From Lauren Tan's pstack",
+      "signal": "Part of backnotprop/pstack",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -3335,12 +3345,12 @@
         "id": "poteto-how",
         "repo": "poteto/how",
         "url": "https://github.com/poteto/how",
-        "author": "Lauren Tan (poteto)",
+        "author": "poteto/how",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "b1ef429",
         "defaultBranch": "main",
-        "whyTrust": "A focused, portable architecture-explanation skill with parallel exploration and critique modes.",
+        "whyTrust": "A focused, portable architecture-explanation skill with parallel exploration and critique.",
         "homepage": "https://x.com/poteto"
       },
       "requires": [],
@@ -3358,7 +3368,7 @@
         "explanation",
         "onboarding"
       ],
-      "signal": "From Lauren Tan, standalone and portable",
+      "signal": "Part of poteto/how",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -3429,12 +3439,12 @@
         "id": "pstack",
         "repo": "backnotprop/pstack",
         "url": "https://github.com/backnotprop/pstack",
-        "author": "Lauren Tan (poteto), mirrored from cursor/plugins",
+        "author": "backnotprop/pstack",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "18b6c36",
         "defaultBranch": "main",
-        "whyTrust": "Lauren Tan's daily engineering stack from Meta, Netflix, and Cursor, ported to plain Agent Skills; unusually strong on evidence and prose quality.",
+        "whyTrust": "A rigorous engineering stack ported to plain Agent Skills; strong on evidence and prose quality.",
         "homepage": "https://x.com/poteto"
       },
       "requires": [],
@@ -3454,7 +3464,7 @@
         "audit",
         "autonomy"
       ],
-      "signal": "From Lauren Tan's pstack",
+      "signal": "Part of backnotprop/pstack",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -3518,12 +3528,12 @@
         "id": "mattpocock",
         "repo": "mattpocock/skills",
         "url": "https://github.com/mattpocock/skills",
-        "author": "Matt Pocock",
+        "author": "mattpocock/skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "5beb35b",
         "defaultBranch": "main",
-        "whyTrust": "Small, composable engineering skills from a full-time TypeScript educator; the most-installed independent skill pack on skills.sh.",
+        "whyTrust": "Small, composable engineering skills; one of the most-installed independent packs on skills.sh.",
         "homepage": "https://www.aihero.dev/skills-newsletter"
       },
       "requires": [],
@@ -3602,12 +3612,12 @@
         "id": "addyosmani",
         "repo": "addyosmani/agent-skills",
         "url": "https://github.com/addyosmani/agent-skills",
-        "author": "Addy Osmani",
+        "author": "addyosmani/agent-skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "aeac41d",
         "defaultBranch": "main",
-        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates, maintained by a Google engineering leader.",
+        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates.",
         "homepage": "https://addyosmani.com"
       },
       "requires": [
@@ -3626,7 +3636,7 @@
         "adr",
         "decisions"
       ],
-      "signal": "Part of Addy Osmani's lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -3679,12 +3689,12 @@
         "id": "mattpocock",
         "repo": "mattpocock/skills",
         "url": "https://github.com/mattpocock/skills",
-        "author": "Matt Pocock",
+        "author": "mattpocock/skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "5beb35b",
         "defaultBranch": "main",
-        "whyTrust": "Small, composable engineering skills from a full-time TypeScript educator; the most-installed independent skill pack on skills.sh.",
+        "whyTrust": "Small, composable engineering skills; one of the most-installed independent packs on skills.sh.",
         "homepage": "https://www.aihero.dev/skills-newsletter"
       },
       "requires": [],
@@ -3759,12 +3769,12 @@
         "id": "addyosmani",
         "repo": "addyosmani/agent-skills",
         "url": "https://github.com/addyosmani/agent-skills",
-        "author": "Addy Osmani",
+        "author": "addyosmani/agent-skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "aeac41d",
         "defaultBranch": "main",
-        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates, maintained by a Google engineering leader.",
+        "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates.",
         "homepage": "https://addyosmani.com"
       },
       "requires": [],
@@ -3782,7 +3792,7 @@
         "commits",
         "branching"
       ],
-      "signal": "Part of Addy Osmani's lifecycle pack",
+      "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -3833,12 +3843,12 @@
         "id": "t3dotgg",
         "repo": "t3dotgg/tstack",
         "url": "https://github.com/t3dotgg/tstack",
-        "author": "Theo Browne",
+        "author": "t3dotgg/tstack",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "7de017b",
         "defaultBranch": "main",
-        "whyTrust": "Practical PR and multi-model review workflows used daily by a high-volume open-source maintainer.",
+        "whyTrust": "Practical PR and multi-model review workflows.",
         "homepage": "https://t3.gg"
       },
       "requires": [],
@@ -3856,7 +3866,7 @@
         "review",
         "writing"
       ],
-      "signal": "From Theo Browne's daily tstack",
+      "signal": "Part of t3dotgg/tstack",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -3908,12 +3918,12 @@
         "id": "t3dotgg",
         "repo": "t3dotgg/tstack",
         "url": "https://github.com/t3dotgg/tstack",
-        "author": "Theo Browne",
+        "author": "t3dotgg/tstack",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "7de017b",
         "defaultBranch": "main",
-        "whyTrust": "Practical PR and multi-model review workflows used daily by a high-volume open-source maintainer.",
+        "whyTrust": "Practical PR and multi-model review workflows.",
         "homepage": "https://t3.gg"
       },
       "requires": [
@@ -3933,7 +3943,7 @@
         "review",
         "pr"
       ],
-      "signal": "From Theo Browne's daily tstack",
+      "signal": "Part of t3dotgg/tstack",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -4000,12 +4010,12 @@
         "id": "t3dotgg",
         "repo": "t3dotgg/tstack",
         "url": "https://github.com/t3dotgg/tstack",
-        "author": "Theo Browne",
+        "author": "t3dotgg/tstack",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "7de017b",
         "defaultBranch": "main",
-        "whyTrust": "Practical PR and multi-model review workflows used daily by a high-volume open-source maintainer.",
+        "whyTrust": "Practical PR and multi-model review workflows.",
         "homepage": "https://t3.gg"
       },
       "requires": [],
@@ -4021,7 +4031,7 @@
         "review",
         "format"
       ],
-      "signal": "From Theo Browne's daily tstack",
+      "signal": "Part of t3dotgg/tstack",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -4077,12 +4087,12 @@
         "id": "t3dotgg",
         "repo": "t3dotgg/tstack",
         "url": "https://github.com/t3dotgg/tstack",
-        "author": "Theo Browne",
+        "author": "t3dotgg/tstack",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "7de017b",
         "defaultBranch": "main",
-        "whyTrust": "Practical PR and multi-model review workflows used daily by a high-volume open-source maintainer.",
+        "whyTrust": "Practical PR and multi-model review workflows.",
         "homepage": "https://t3.gg"
       },
       "requires": [],
@@ -4100,7 +4110,7 @@
         "consensus"
       ],
       "setup": "Needs a harness that can run subagents on three providers.",
-      "signal": "From Theo Browne's tstack",
+      "signal": "Part of t3dotgg/tstack",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -4151,12 +4161,12 @@
         "id": "archify",
         "repo": "tt-a1i/archify",
         "url": "https://github.com/tt-a1i/archify",
-        "author": "tt-a1i",
+        "author": "tt-a1i/archify",
         "license": "Apache-2.0",
         "licensePath": "LICENSE",
         "commit": "81c6be8",
         "defaultBranch": "main",
-        "whyTrust": "Typed diagram IR with validation and a standalone HTML renderer, not a Mermaid wrapper; 130K+ installs on skills.sh.",
+        "whyTrust": "Typed diagram IR with validation and a standalone HTML renderer, not a Mermaid wrapper.",
         "homepage": "https://archify.si"
       },
       "requires": [],
@@ -5543,12 +5553,12 @@
         "id": "vercel-labs-browser",
         "repo": "vercel-labs/agent-browser",
         "url": "https://github.com/vercel-labs/agent-browser",
-        "author": "Vercel Labs",
+        "author": "vercel-labs/agent-browser",
         "license": "Apache-2.0",
         "licensePath": "LICENSE",
         "commit": "372ac5c",
         "defaultBranch": "main",
-        "whyTrust": "A Rust browser CLI built for agents, with accessibility-tree snapshots and no Playwright dependency; the #3 most-installed skill on skills.sh.",
+        "whyTrust": "A Rust browser CLI built for agents, with accessibility-tree snapshots and no Playwright dependency.",
         "homepage": "https://agent-browser.dev"
       },
       "requires": [],
@@ -5633,12 +5643,12 @@
         "id": "anthropic",
         "repo": "anthropics/skills",
         "url": "https://github.com/anthropics/skills",
-        "author": "Anthropic",
+        "author": "anthropics/skills",
         "license": "Apache-2.0",
         "licensePath": "skills/frontend-design/LICENSE.txt",
         "commit": "dbd4588",
         "defaultBranch": "main",
-        "whyTrust": "First-party skills from the team that originated the Agent Skills format, including design, MCP, and skill-authoring guidance.",
+        "whyTrust": "Skills from the organization that originated the Agent Skills format, including design, MCP, and authoring.",
         "homepage": "https://www.anthropic.com"
       },
       "requires": [],
@@ -5656,7 +5666,7 @@
         "tools",
         "protocol"
       ],
-      "signal": "First-party Anthropic guidance",
+      "signal": "Part of anthropics/skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -5901,7 +5911,7 @@
     {
       "id": "security-audit",
       "name": "Security Audit",
-      "summary": "Cloudflare's deep review guide for codebases, APIs, services, CLIs, libraries, and daemons.",
+      "summary": "A deep review guide from `cloudflare/security-audit-skill` for codebases, APIs, services, CLIs, libraries, and daemons.",
       "why": "This is an audit methodology, not a checklist of headers. It covers threat modeling, trust boundaries, secrets, auth, injection, dependency risk, and how to report findings with evidence.",
       "useWhen": [
         "Auditing a service, API, CLI, or library before release.",
@@ -5915,12 +5925,12 @@
         "id": "cloudflare",
         "repo": "cloudflare/security-audit-skill",
         "url": "https://github.com/cloudflare/security-audit-skill",
-        "author": "Cloudflare",
+        "author": "cloudflare/security-audit-skill",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "c1c8a8c",
         "defaultBranch": "main",
-        "whyTrust": "A deep, first-party security review guide covering services, APIs, CLIs, libraries, and daemons.",
+        "whyTrust": "A deep security review guide covering services, APIs, CLIs, libraries, and daemons.",
         "homepage": "https://blog.cloudflare.com"
       },
       "requires": [],
@@ -5939,7 +5949,7 @@
         "audit",
         "threat-model"
       ],
-      "signal": "First-party Cloudflare security guidance",
+      "signal": "Part of cloudflare/security-audit-skill",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -6191,9 +6201,9 @@
     },
     {
       "id": "rea",
-      "name": "REA: Reverse Engineer Anything",
+      "name": "Reverse Engineer Anything",
       "summary": "An evidence-first MCP for inspecting binaries, Electron apps, .NET assemblies, Android APKs, and runtime behavior.",
-      "why": "REA returns pseudocode, assembly, strings, symbols, IPC paths, and the limitations behind each conclusion. It is built for understanding how a feature works, not for blind extraction.",
+      "why": "The `morluto/rea` MCP returns pseudocode, assembly, strings, symbols, IPC paths, and the limitations behind each conclusion. It is built for understanding how a feature works, not for blind extraction.",
       "useWhen": [
         "You need to understand a compiled app, binary, or packaged runtime.",
         "A feature exists only in a shipped artifact and you need evidence.",
@@ -6206,7 +6216,7 @@
         "id": "rea",
         "repo": "morluto/rea",
         "url": "https://github.com/morluto/rea",
-        "author": "morluto",
+        "author": "morluto/rea",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "ff6d96b",
@@ -6229,7 +6239,7 @@
         "mcp"
       ],
       "setup": "Run `npx rea-agents setup` to register the MCP server and refresh the matching instructions.",
-      "signal": "300K+ GitHub stars on the REA repository",
+      "signal": "Part of morluto/rea",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -6600,7 +6610,7 @@
         "id": "vercel-labs-skills",
         "repo": "vercel-labs/skills",
         "url": "https://github.com/vercel-labs/skills",
-        "author": "Vercel Labs",
+        "author": "vercel-labs/skills",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "a80e4c9",
@@ -6685,7 +6695,7 @@
       "id": "skill-creator",
       "name": "Skill Creator",
       "summary": "Creates, edits, evaluates, and benchmarks skills with evidence instead of prompt intuition.",
-      "why": "Anthropic's skill-authoring toolkit includes scripts for initialization, packaging, and evaluation. It treats a skill as a testable artifact and measures whether a change actually improves behavior.",
+      "why": "The `anthropics/skills` skill-authoring toolkit includes scripts for initialization, packaging, and evaluation. It treats a skill as a testable artifact and measures whether a change actually improves behavior.",
       "useWhen": [
         "You are creating a new skill or substantially editing one.",
         "A skill triggers at the wrong time or produces inconsistent results.",
@@ -6698,12 +6708,12 @@
         "id": "anthropic",
         "repo": "anthropics/skills",
         "url": "https://github.com/anthropics/skills",
-        "author": "Anthropic",
+        "author": "anthropics/skills",
         "license": "Apache-2.0",
         "licensePath": "skills/frontend-design/LICENSE.txt",
         "commit": "dbd4588",
         "defaultBranch": "main",
-        "whyTrust": "First-party skills from the team that originated the Agent Skills format, including design, MCP, and skill-authoring guidance.",
+        "whyTrust": "Skills from the organization that originated the Agent Skills format, including design, MCP, and authoring.",
         "homepage": "https://www.anthropic.com"
       },
       "requires": [
@@ -6722,7 +6732,7 @@
         "evals",
         "authoring"
       ],
-      "signal": "First-party Anthropic skill tooling",
+      "signal": "Part of anthropics/skills",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -6973,12 +6983,12 @@
         "id": "pstack",
         "repo": "backnotprop/pstack",
         "url": "https://github.com/backnotprop/pstack",
-        "author": "Lauren Tan (poteto), mirrored from cursor/plugins",
+        "author": "backnotprop/pstack",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "18b6c36",
         "defaultBranch": "main",
-        "whyTrust": "Lauren Tan's daily engineering stack from Meta, Netflix, and Cursor, ported to plain Agent Skills; unusually strong on evidence and prose quality.",
+        "whyTrust": "A rigorous engineering stack ported to plain Agent Skills; strong on evidence and prose quality.",
         "homepage": "https://x.com/poteto"
       },
       "requires": [],
@@ -6995,7 +7005,7 @@
         "transcripts",
         "improvement"
       ],
-      "signal": "From Lauren Tan's pstack",
+      "signal": "Part of backnotprop/pstack",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -7067,7 +7077,7 @@
         "id": "h190k",
         "repo": "H190K/agent-skills-hub",
         "url": "https://github.com/H190K/agent-skills-hub",
-        "author": "Hasan Albehadili (H190K)",
+        "author": "H190K/agent-skills-hub",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "c7d7fd7",
@@ -7168,7 +7178,7 @@
         "id": "h190k",
         "repo": "H190K/agent-skills-hub",
         "url": "https://github.com/H190K/agent-skills-hub",
-        "author": "Hasan Albehadili (H190K)",
+        "author": "H190K/agent-skills-hub",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "c7d7fd7",
@@ -7190,7 +7200,7 @@
         "subagents",
         "fan-out"
       ],
-      "signal": "From the OpenCode-first H190K pack",
+      "signal": "Part of H190K/agent-skills-hub",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -7249,7 +7259,7 @@
         "id": "h190k",
         "repo": "H190K/agent-skills-hub",
         "url": "https://github.com/H190K/agent-skills-hub",
-        "author": "Hasan Albehadili (H190K)",
+        "author": "H190K/agent-skills-hub",
         "license": "MIT",
         "licensePath": "LICENSE",
         "commit": "c7d7fd7",
@@ -7273,7 +7283,7 @@
         "graphs"
       ],
       "setup": "Register trace-mcp as a stdio MCP server. The skill documents the presets and the load-tools-then-batch call order.",
-      "signal": "From the OpenCode-first H190K pack",
+      "signal": "Part of H190K/agent-skills-hub",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active",
@@ -7323,6 +7333,1534 @@
       ],
       "requiresResolved": [],
       "installCommand": "pnpm agent-skills install trace-mcp --agent all --global"
+    },
+    {
+      "id": "grill-with-docs",
+      "name": "Grill with Docs",
+      "summary": "A grilling session that also builds the project glossary and records the decisions as ADRs.",
+      "why": "It runs the same design-tree interview as grilling, then writes the shared language and the decision records while the context is still fresh. The docs are a side effect of alignment, not a separate documentation chore.",
+      "useWhen": [
+        "A design or plan needs a hard interview and durable docs.",
+        "New domain terms keep getting re-litigated.",
+        "You want a glossary and ADRs to come out of the conversation."
+      ],
+      "notFor": "A quick bug fix or a project that already has a current glossary and decision log.",
+      "category": "think",
+      "tier": "recommended",
+      "source": {
+        "id": "mattpocock",
+        "repo": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "author": "mattpocock/skills",
+        "license": "MIT",
+        "licensePath": "LICENSE",
+        "commit": "5beb35b",
+        "defaultBranch": "main",
+        "whyTrust": "Small, composable engineering skills; one of the most-installed independent packs on skills.sh.",
+        "homepage": "https://www.aihero.dev/skills-newsletter"
+      },
+      "requires": [
+        "grilling",
+        "domain-modeling"
+      ],
+      "pairsWith": [
+        "grilling",
+        "domain-modeling",
+        "documentation-and-adrs"
+      ],
+      "profiles": [
+        "workflow",
+        "architect"
+      ],
+      "tags": [
+        "grilling",
+        "glossary",
+        "adr"
+      ],
+      "signal": "Part of mattpocock/skills",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active",
+      "sourcePath": "skills/engineering/grill-with-docs",
+      "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
+      "body": "Call the Skill tool twice, for \"grilling\" and \"domain-modeling\".\n",
+      "content": "---\nname: grill-with-docs\ndescription: A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.\ndisable-model-invocation: true\n---\n\nCall the Skill tool twice, for \"grilling\" and \"domain-modeling\".\n",
+      "frontmatter": {
+        "name": "grill-with-docs",
+        "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
+        "disable-model-invocation": true
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 247,
+          "kind": "markdown"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 145,
+          "kind": "data"
+        }
+      ],
+      "bytes": 392,
+      "treeHash": "2dff19547f0f72000f8b88868e21b7d76c27cf5c7ececc6edf4042bbe06157ac",
+      "safety": {
+        "level": "low",
+        "scannedFiles": 2,
+        "codeFiles": 0,
+        "findings": []
+      },
+      "invocation": "manual",
+      "profileIds": [
+        "workflow",
+        "architect"
+      ],
+      "requiresResolved": [
+        "domain-modeling",
+        "grilling"
+      ],
+      "installCommand": "pnpm agent-skills install grill-with-docs --agent all --global"
+    },
+    {
+      "id": "prototype",
+      "name": "Prototype",
+      "summary": "Builds a throwaway prototype to answer one design question before committing to code.",
+      "why": "A prototype is only useful when it answers a named question. This skill picks the branch, keeps the code disposable, and asks for a verdict instead of letting a sketch quietly become production.",
+      "useWhen": [
+        "A state model, interaction, or UI direction needs a cheap test.",
+        "The team cannot decide between two designs from description alone.",
+        "You want to settle an empirical fork before implementation."
+      ],
+      "notFor": "Production work, or a question that can be answered by reading the existing code.",
+      "category": "craft",
+      "tier": "recommended",
+      "source": {
+        "id": "mattpocock",
+        "repo": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "author": "mattpocock/skills",
+        "license": "MIT",
+        "licensePath": "LICENSE",
+        "commit": "5beb35b",
+        "defaultBranch": "main",
+        "whyTrust": "Small, composable engineering skills; one of the most-installed independent packs on skills.sh.",
+        "homepage": "https://www.aihero.dev/skills-newsletter"
+      },
+      "requires": [],
+      "pairsWith": [
+        "frontend-design",
+        "break-ui",
+        "tdd"
+      ],
+      "profiles": [
+        "design",
+        "product"
+      ],
+      "tags": [
+        "prototype",
+        "design-question",
+        "throwaway"
+      ],
+      "signal": "Part of mattpocock/skills",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active",
+      "sourcePath": "skills/engineering/prototype",
+      "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
+      "body": "# Prototype\n\nA prototype is **throwaway code that answers a question**. The question decides the shape.\n\n## Pick a branch\n\nIdentify which question is being answered, using the user's prompt, the surrounding code, or by asking if the user is around:\n\n- **\"Does this logic / state model feel right?\"** → [LOGIC.md](LOGIC.md). Build a single shareable HTML file (free-play buttons plus tabbed guided walkthroughs) that pushes the state machine through cases that are hard to reason about on paper, and that a non-developer can drive.\n- **\"What should this look like?\"** → [UI.md](UI.md). Generate several radically different UI variations on a single route, switchable via a URL search param and a floating bottom bar.\n\nThe two branches produce very different artifacts, so getting this wrong wastes the whole prototype. If the question is genuinely ambiguous and the user isn't reachable, default to whichever branch better matches the surrounding code (a backend module → logic; a page or component → UI) and state the assumption at the top of the prototype.\n\n## Rules that apply to both\n\n1. **Throwaway from day one, and clearly marked as such.** Locate the prototype code close to where it will actually be used (next to the module or page it's prototyping for) so context is obvious, but name it so a casual reader can see it's a prototype, not production. For throwaway UI routes, obey whatever routing convention the project already uses; don't invent a new top-level structure.\n2. **Trivial to run.** A UI prototype starts from one command in the project's task runner: `pnpm <name>`, `python <path>`, `bun <path>`, etc. A logic demo is a single HTML file the user double-clicks. Either way, no thinking required to start it.\n3. **No persistence by default.** State lives in memory. Persistence is the thing the prototype is _checking_, not something it should depend on. If the question explicitly involves a database, hit a scratch DB or a local file with a clear \"PROTOTYPE, wipe me\" name.\n4. **Skip the polish.** No tests, no error handling beyond what makes the prototype _runnable_, no abstractions. The point is to learn something fast.\n5. **Surface the state.** After every action (logic) or on every variant switch (UI), print or render the full relevant state so the user can see what changed.\n6. **Capture it when done.** Fold any validated decision into the real code, then capture the prototype itself as a **primary source**: commit it to a throwaway branch, out of main, and leave a context pointer to that branch on the implementation issue. Capture the answer too (the verdict and the question it settled) in the issue or a commit. The main branch keeps only the validated decision.\n",
+      "content": "---\nname: prototype\ndescription: Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.\n---\n\n# Prototype\n\nA prototype is **throwaway code that answers a question**. The question decides the shape.\n\n## Pick a branch\n\nIdentify which question is being answered, using the user's prompt, the surrounding code, or by asking if the user is around:\n\n- **\"Does this logic / state model feel right?\"** → [LOGIC.md](LOGIC.md). Build a single shareable HTML file (free-play buttons plus tabbed guided walkthroughs) that pushes the state machine through cases that are hard to reason about on paper, and that a non-developer can drive.\n- **\"What should this look like?\"** → [UI.md](UI.md). Generate several radically different UI variations on a single route, switchable via a URL search param and a floating bottom bar.\n\nThe two branches produce very different artifacts, so getting this wrong wastes the whole prototype. If the question is genuinely ambiguous and the user isn't reachable, default to whichever branch better matches the surrounding code (a backend module → logic; a page or component → UI) and state the assumption at the top of the prototype.\n\n## Rules that apply to both\n\n1. **Throwaway from day one, and clearly marked as such.** Locate the prototype code close to where it will actually be used (next to the module or page it's prototyping for) so context is obvious, but name it so a casual reader can see it's a prototype, not production. For throwaway UI routes, obey whatever routing convention the project already uses; don't invent a new top-level structure.\n2. **Trivial to run.** A UI prototype starts from one command in the project's task runner: `pnpm <name>`, `python <path>`, `bun <path>`, etc. A logic demo is a single HTML file the user double-clicks. Either way, no thinking required to start it.\n3. **No persistence by default.** State lives in memory. Persistence is the thing the prototype is _checking_, not something it should depend on. If the question explicitly involves a database, hit a scratch DB or a local file with a clear \"PROTOTYPE, wipe me\" name.\n4. **Skip the polish.** No tests, no error handling beyond what makes the prototype _runnable_, no abstractions. The point is to learn something fast.\n5. **Surface the state.** After every action (logic) or on every variant switch (UI), print or render the full relevant state so the user can see what changed.\n6. **Capture it when done.** Fold any validated decision into the real code, then capture the prototype itself as a **primary source**: commit it to a throwaway branch, out of main, and leave a context pointer to that branch on the implementation issue. Capture the answer too (the verdict and the question it settled) in the issue or a commit. The main branch keeps only the validated decision.\n",
+      "frontmatter": {
+        "name": "prototype",
+        "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like."
+      },
+      "files": [
+        {
+          "path": "LOGIC.md",
+          "bytes": 6036,
+          "kind": "markdown"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 2931,
+          "kind": "markdown"
+        },
+        {
+          "path": "UI.md",
+          "bytes": 6913,
+          "kind": "markdown"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 100,
+          "kind": "data"
+        }
+      ],
+      "bytes": 15980,
+      "treeHash": "c4efd5e0f1c302b6225be83e8e42abdb05e13fde900484e4e2240e90b4e83eb6",
+      "safety": {
+        "level": "review",
+        "scannedFiles": 4,
+        "codeFiles": 0,
+        "findings": [
+          {
+            "severity": "medium",
+            "file": "UI.md",
+            "line": 90,
+            "match": "- Hidden in production builds: gate on `process.env.NODE_ENV !== 'production'` or an equivalent check, so a stray prototype merge can't ship the bar to users.",
+            "note": "Reads environment variables."
+          }
+        ]
+      },
+      "invocation": "auto",
+      "profileIds": [
+        "product",
+        "design"
+      ],
+      "requiresResolved": [],
+      "installCommand": "pnpm agent-skills install prototype --agent all --global"
+    },
+    {
+      "id": "writing-guidelines",
+      "name": "Writing Guidelines",
+      "summary": "Reviews docs and prose for voice, tone, sentence craft, and consistency against a published writing guide.",
+      "why": "Unslop removes AI tells. This skill reviews the document as a document: structure, voice, terminology, and the small style choices that make a docs section feel authored rather than generated.",
+      "useWhen": [
+        "A docs page or long-form piece needs a style review.",
+        "Voice and terminology drift across a documentation set.",
+        "You want a second pass aimed at readers, not just at AI patterns."
+      ],
+      "notFor": "A rough draft with no audience or structure yet, or a code comment that only needs to be precise.",
+      "category": "communicate",
+      "tier": "recommended",
+      "source": {
+        "id": "vercel-labs",
+        "repo": "vercel-labs/agent-skills",
+        "url": "https://github.com/vercel-labs/agent-skills",
+        "author": "vercel-labs/agent-skills",
+        "license": "MIT",
+        "licensePath": "README.md",
+        "commit": "063bee9",
+        "defaultBranch": "main",
+        "whyTrust": "First-party React, Next.js, and web interface guidance.",
+        "homepage": "https://skills.sh/vercel-labs/agent-skills"
+      },
+      "requires": [],
+      "pairsWith": [
+        "unslop",
+        "documentation-and-adrs",
+        "writing-for-agents"
+      ],
+      "profiles": [
+        "product",
+        "meta"
+      ],
+      "tags": [
+        "writing",
+        "docs",
+        "voice"
+      ],
+      "signal": "Part of vercel-labs/agent-skills",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active",
+      "sourcePath": "skills/writing-guidelines",
+      "description": "Review docs/prose for Writing Guidelines compliance. Use when asked to \"review my docs\", \"check writing style\", \"audit prose\", \"review docs voice and tone\", or \"check this page against the writing handbook\".",
+      "body": "# Writing Guidelines\n\nReview files for compliance with Writing Guidelines.\n\n## How It Works\n\n1. Fetch the latest guidelines from the source URL below\n2. Read the specified files (or prompt user for files/pattern)\n3. Check against all rules in the fetched guidelines\n4. Output findings in the terse `file:line` format\n\n## Guidelines Source\n\nFetch fresh guidelines before each review:\n\n```\nhttps://raw.githubusercontent.com/vercel-labs/writing-guidelines/main/command.md\n```\n\nUse WebFetch to retrieve the latest rules. The fetched content contains all the rules and output format instructions.\n\n## Usage\n\nWhen a user provides a file or pattern argument:\n1. Fetch guidelines from the source URL above\n2. Read the specified files\n3. Apply all rules from the fetched guidelines\n4. Output findings using the format specified in the guidelines\n\nIf no files specified, ask the user which files to review.\n",
+      "content": "---\nname: writing-guidelines\ndescription: Review docs/prose for Writing Guidelines compliance. Use when asked to \"review my docs\", \"check writing style\", \"audit prose\", \"review docs voice and tone\", or \"check this page against the writing handbook\".\nmetadata:\n  author: vercel\n  version: \"1.0.0\"\n  argument-hint: <file-or-pattern>\n---\n\n# Writing Guidelines\n\nReview files for compliance with Writing Guidelines.\n\n## How It Works\n\n1. Fetch the latest guidelines from the source URL below\n2. Read the specified files (or prompt user for files/pattern)\n3. Check against all rules in the fetched guidelines\n4. Output findings in the terse `file:line` format\n\n## Guidelines Source\n\nFetch fresh guidelines before each review:\n\n```\nhttps://raw.githubusercontent.com/vercel-labs/writing-guidelines/main/command.md\n```\n\nUse WebFetch to retrieve the latest rules. The fetched content contains all the rules and output format instructions.\n\n## Usage\n\nWhen a user provides a file or pattern argument:\n1. Fetch guidelines from the source URL above\n2. Read the specified files\n3. Apply all rules from the fetched guidelines\n4. Output findings using the format specified in the guidelines\n\nIf no files specified, ask the user which files to review.\n",
+      "frontmatter": {
+        "name": "writing-guidelines",
+        "description": "Review docs/prose for Writing Guidelines compliance. Use when asked to \"review my docs\", \"check writing style\", \"audit prose\", \"review docs voice and tone\", or \"check this page against the writing handbook\".",
+        "metadata": {
+          "author": "vercel",
+          "version": "1.0.0",
+          "argument-hint": "<file-or-pattern>"
+        }
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 1233,
+          "kind": "markdown"
+        }
+      ],
+      "bytes": 1233,
+      "treeHash": "25aa3a33a97bddbcb1847ce4a6169106ec25e5b19b15b99c66e75ab383866ef2",
+      "safety": {
+        "level": "low",
+        "scannedFiles": 1,
+        "codeFiles": 0,
+        "findings": [
+          {
+            "severity": "info",
+            "file": "SKILL.md",
+            "line": 26,
+            "match": "https://raw.githubusercontent.com/vercel-labs/writing-guidelines/main/command.md",
+            "note": "References a URL."
+          }
+        ]
+      },
+      "invocation": "auto",
+      "profileIds": [
+        "product",
+        "meta"
+      ],
+      "requiresResolved": [],
+      "installCommand": "pnpm agent-skills install writing-guidelines --agent all --global"
+    },
+    {
+      "id": "composition-patterns",
+      "name": "Composition Patterns",
+      "summary": "React composition patterns for flexible component APIs, compound components, and avoiding boolean-prop sprawl.",
+      "why": "A component API that grows by boolean is a design failure, not a styling problem. This skill gives the concrete patterns and the React 19 changes that keep a component library composable instead of conditional.",
+      "useWhen": [
+        "A component has too many boolean props or mode flags.",
+        "You are designing a reusable component library.",
+        "A React API needs compound components, render props, or context."
+      ],
+      "notFor": "A one-off component that will not be reused, or a performance-only change.",
+      "category": "craft",
+      "tier": "recommended",
+      "source": {
+        "id": "vercel-labs",
+        "repo": "vercel-labs/agent-skills",
+        "url": "https://github.com/vercel-labs/agent-skills",
+        "author": "vercel-labs/agent-skills",
+        "license": "MIT",
+        "licensePath": "README.md",
+        "commit": "063bee9",
+        "defaultBranch": "main",
+        "whyTrust": "First-party React, Next.js, and web interface guidance.",
+        "homepage": "https://skills.sh/vercel-labs/agent-skills"
+      },
+      "requires": [],
+      "pairsWith": [
+        "react-best-practices",
+        "api-and-interface-design",
+        "frontend-design"
+      ],
+      "profiles": [
+        "design",
+        "product"
+      ],
+      "tags": [
+        "react",
+        "composition",
+        "api-design"
+      ],
+      "signal": "Part of vercel-labs/agent-skills",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active",
+      "upstreamName": "vercel-composition-patterns",
+      "sourcePath": "skills/composition-patterns",
+      "description": "React composition patterns that scale. Use when refactoring components with boolean prop proliferation, building flexible component libraries, or designing reusable APIs. Triggers on tasks involving compound components, render props, context providers, or component architecture. Includes React 19 API changes.",
+      "body": "# React Composition Patterns\n\nComposition patterns for building flexible, maintainable React components. Avoid\nboolean prop proliferation by using compound components, lifting state, and\ncomposing internals. These patterns make codebases easier for both humans and AI\nagents to work with as they scale.\n\n## When to Apply\n\nReference these guidelines when:\n\n- Refactoring components with many boolean props\n- Building reusable component libraries\n- Designing flexible component APIs\n- Reviewing component architecture\n- Working with compound components or context providers\n\n## Rule Categories by Priority\n\n| Priority | Category                | Impact | Prefix          |\n| -------- | ----------------------- | ------ | --------------- |\n| 1        | Component Architecture  | HIGH   | `architecture-` |\n| 2        | State Management        | MEDIUM | `state-`        |\n| 3        | Implementation Patterns | MEDIUM | `patterns-`     |\n| 4        | React 19 APIs           | MEDIUM | `react19-`      |\n\n## Quick Reference\n\n### 1. Component Architecture (HIGH)\n\n- `architecture-avoid-boolean-props` - Don't add boolean props to customize\n  behavior; use composition\n- `architecture-compound-components` - Structure complex components with shared\n  context\n\n### 2. State Management (MEDIUM)\n\n- `state-decouple-implementation` - Provider is the only place that knows how\n  state is managed\n- `state-context-interface` - Define generic interface with state, actions, meta\n  for dependency injection\n- `state-lift-state` - Move state into provider components for sibling access\n\n### 3. Implementation Patterns (MEDIUM)\n\n- `patterns-explicit-variants` - Create explicit variant components instead of\n  boolean modes\n- `patterns-children-over-render-props` - Use children for composition instead\n  of renderX props\n\n### 4. React 19 APIs (MEDIUM)\n\n> **⚠️ React 19+ only.** Skip this section if using React 18 or earlier.\n\n- `react19-no-forwardref` - Don't use `forwardRef`; use `use()` instead of `useContext()`\n\n## How to Use\n\nRead individual rule files for detailed explanations and code examples:\n\n```\nrules/architecture-avoid-boolean-props.md\nrules/state-context-interface.md\n```\n\nEach rule file contains:\n\n- Brief explanation of why it matters\n- Incorrect code example with explanation\n- Correct code example with explanation\n- Additional context and references\n\n## Full Compiled Document\n\nFor the complete guide with all rules expanded: `AGENTS.md`\n",
+      "content": "---\nname: vercel-composition-patterns\ndescription:\n  React composition patterns that scale. Use when refactoring components with\n  boolean prop proliferation, building flexible component libraries, or\n  designing reusable APIs. Triggers on tasks involving compound components,\n  render props, context providers, or component architecture. Includes React 19\n  API changes.\nlicense: MIT\nmetadata:\n  author: vercel\n  version: '1.0.0'\n---\n\n# React Composition Patterns\n\nComposition patterns for building flexible, maintainable React components. Avoid\nboolean prop proliferation by using compound components, lifting state, and\ncomposing internals. These patterns make codebases easier for both humans and AI\nagents to work with as they scale.\n\n## When to Apply\n\nReference these guidelines when:\n\n- Refactoring components with many boolean props\n- Building reusable component libraries\n- Designing flexible component APIs\n- Reviewing component architecture\n- Working with compound components or context providers\n\n## Rule Categories by Priority\n\n| Priority | Category                | Impact | Prefix          |\n| -------- | ----------------------- | ------ | --------------- |\n| 1        | Component Architecture  | HIGH   | `architecture-` |\n| 2        | State Management        | MEDIUM | `state-`        |\n| 3        | Implementation Patterns | MEDIUM | `patterns-`     |\n| 4        | React 19 APIs           | MEDIUM | `react19-`      |\n\n## Quick Reference\n\n### 1. Component Architecture (HIGH)\n\n- `architecture-avoid-boolean-props` - Don't add boolean props to customize\n  behavior; use composition\n- `architecture-compound-components` - Structure complex components with shared\n  context\n\n### 2. State Management (MEDIUM)\n\n- `state-decouple-implementation` - Provider is the only place that knows how\n  state is managed\n- `state-context-interface` - Define generic interface with state, actions, meta\n  for dependency injection\n- `state-lift-state` - Move state into provider components for sibling access\n\n### 3. Implementation Patterns (MEDIUM)\n\n- `patterns-explicit-variants` - Create explicit variant components instead of\n  boolean modes\n- `patterns-children-over-render-props` - Use children for composition instead\n  of renderX props\n\n### 4. React 19 APIs (MEDIUM)\n\n> **⚠️ React 19+ only.** Skip this section if using React 18 or earlier.\n\n- `react19-no-forwardref` - Don't use `forwardRef`; use `use()` instead of `useContext()`\n\n## How to Use\n\nRead individual rule files for detailed explanations and code examples:\n\n```\nrules/architecture-avoid-boolean-props.md\nrules/state-context-interface.md\n```\n\nEach rule file contains:\n\n- Brief explanation of why it matters\n- Incorrect code example with explanation\n- Correct code example with explanation\n- Additional context and references\n\n## Full Compiled Document\n\nFor the complete guide with all rules expanded: `AGENTS.md`\n",
+      "frontmatter": {
+        "name": "vercel-composition-patterns",
+        "description": "React composition patterns that scale. Use when refactoring components with boolean prop proliferation, building flexible component libraries, or designing reusable APIs. Triggers on tasks involving compound components, render props, context providers, or component architecture. Includes React 19 API changes.",
+        "license": "MIT",
+        "metadata": {
+          "author": "vercel",
+          "version": "1.0.0"
+        }
+      },
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "bytes": 22627,
+          "kind": "markdown"
+        },
+        {
+          "path": "README.md",
+          "bytes": 2140,
+          "kind": "markdown"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 2886,
+          "kind": "markdown"
+        },
+        {
+          "path": "metadata.json",
+          "bytes": 530,
+          "kind": "data"
+        },
+        {
+          "path": "rules/_sections.md",
+          "bytes": 829,
+          "kind": "markdown"
+        },
+        {
+          "path": "rules/_template.md",
+          "bytes": 329,
+          "kind": "markdown"
+        },
+        {
+          "path": "rules/architecture-avoid-boolean-props.md",
+          "bytes": 2267,
+          "kind": "markdown"
+        },
+        {
+          "path": "rules/architecture-compound-components.md",
+          "bytes": 2600,
+          "kind": "markdown"
+        },
+        {
+          "path": "rules/patterns-children-over-render-props.md",
+          "bytes": 1886,
+          "kind": "markdown"
+        },
+        {
+          "path": "rules/patterns-explicit-variants.md",
+          "bytes": 2395,
+          "kind": "markdown"
+        },
+        {
+          "path": "rules/react19-no-forwardref.md",
+          "bytes": 953,
+          "kind": "markdown"
+        },
+        {
+          "path": "rules/state-context-interface.md",
+          "bytes": 4974,
+          "kind": "markdown"
+        },
+        {
+          "path": "rules/state-decouple-implementation.md",
+          "bytes": 2699,
+          "kind": "markdown"
+        },
+        {
+          "path": "rules/state-lift-state.md",
+          "bytes": 3224,
+          "kind": "markdown"
+        }
+      ],
+      "bytes": 50339,
+      "treeHash": "646f870906914c3787efa7403ec4716dfddf78fc17a12ec1f0556caf2143ac66",
+      "safety": {
+        "level": "low",
+        "scannedFiles": 14,
+        "codeFiles": 0,
+        "findings": [
+          {
+            "severity": "info",
+            "file": "AGENTS.md",
+            "line": 944,
+            "match": "1. [https://react.dev](https://react.dev)",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "AGENTS.md",
+            "line": 945,
+            "match": "2. [https://react.dev/learn/passing-data-deeply-with-context](https://react.dev/learn/passing-data-deeply-with-context)",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "AGENTS.md",
+            "line": 946,
+            "match": "3. [https://react.dev/reference/react/use](https://react.dev/reference/react/use)",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "metadata.json",
+            "line": 7,
+            "match": "\"https://react.dev\",",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "metadata.json",
+            "line": 8,
+            "match": "\"https://react.dev/learn/passing-data-deeply-with-context\",",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "metadata.json",
+            "line": 9,
+            "match": "\"https://react.dev/reference/react/use\"",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "rules/_template.md",
+            "line": 24,
+            "match": "Reference: [Link](https://example.com)",
+            "note": "References a URL."
+          }
+        ]
+      },
+      "invocation": "auto",
+      "profileIds": [
+        "product",
+        "design"
+      ],
+      "requiresResolved": [],
+      "installCommand": "pnpm agent-skills install composition-patterns --agent all --global"
+    },
+    {
+      "id": "react-view-transitions",
+      "name": "React View Transitions",
+      "summary": "Uses the native View Transition API for route, shared-element, and list animations in React and Next.js.",
+      "why": "This is the browser-native path for page and shared-element transitions, with a graceful skip when support is missing. It is a better default than a third-party animation library for navigation-level motion.",
+      "useWhen": [
+        "A page, route, or shared element should animate between states.",
+        "You want native transitions without an animation dependency.",
+        "A list reorder or directional navigation needs a smooth handoff."
+      ],
+      "notFor": "Component-level micro-interactions, which belong to animate, or a browser matrix with no View Transition support.",
+      "category": "craft",
+      "tier": "recommended",
+      "source": {
+        "id": "vercel-labs",
+        "repo": "vercel-labs/agent-skills",
+        "url": "https://github.com/vercel-labs/agent-skills",
+        "author": "vercel-labs/agent-skills",
+        "license": "MIT",
+        "licensePath": "README.md",
+        "commit": "063bee9",
+        "defaultBranch": "main",
+        "whyTrust": "First-party React, Next.js, and web interface guidance.",
+        "homepage": "https://skills.sh/vercel-labs/agent-skills"
+      },
+      "requires": [],
+      "pairsWith": [
+        "animate",
+        "react-best-practices",
+        "web-design-guidelines"
+      ],
+      "profiles": [
+        "design"
+      ],
+      "tags": [
+        "react",
+        "view-transitions",
+        "motion"
+      ],
+      "signal": "Part of vercel-labs/agent-skills",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active",
+      "upstreamName": "vercel-react-view-transitions",
+      "sourcePath": "skills/react-view-transitions",
+      "description": "Guide for implementing smooth, native-feeling animations using React's View Transition API (`<ViewTransition>` component, `addTransitionType`, and CSS view transition pseudo-elements). Use this skill whenever the user wants to add page transitions, animate route changes, create shared element animations, animate enter/exit of components, animate list reorder, implement directional (forward/back) navigation animations, or integrate view transitions in Next.js. Also use when the user mentions view transitions, `startViewTransition`, `ViewTransition`, transition types, or asks about animating between UI states in React without third-party animation libraries.",
+      "body": "# React View Transitions\n\nAnimate between UI states using the browser's native `document.startViewTransition`. Declare *what* with `<ViewTransition>`, trigger *when* with `startTransition` / `useDeferredValue` / `Suspense`, control *how* with CSS classes. Unsupported browsers skip animations gracefully.\n\n## When to Animate\n\nEvery `<ViewTransition>` should communicate a spatial relationship or continuity. If you can't articulate what it communicates, don't add it.\n\nImplement **all** applicable patterns from this list, in this order:\n\n| Priority | Pattern | What it communicates |\n|----------|---------|---------------------|\n| 1 | **Shared element** (`name`) | \"Same thing — going deeper\" |\n| 2 | **Suspense reveal** | \"Data loaded\" |\n| 3 | **List identity** (per-item `key`) | \"Same items, new arrangement\" |\n| 4 | **State change** (`enter`/`exit`) | \"Something appeared/disappeared\" |\n| 5 | **Route change** (page-level) | \"Going to a new place\" |\n\nThis is an implementation order, not a \"pick one\" list. Implement every pattern that fits the app. Only skip a pattern if the app has no use case for it.\n\n### Choosing Animation Style\n\n| Context | Animation | Why |\n|---------|-----------|-----|\n| Hierarchical navigation (list → detail) | Type-keyed `nav-forward` / `nav-back` | Communicates spatial depth |\n| Lateral navigation (tab-to-tab) | Bare `<ViewTransition>` (fade) or `default=\"none\"` | No depth to communicate |\n| Suspense reveal | `enter`/`exit` string props | Content arriving |\n| Revalidation / background refresh | `default=\"none\"` | Silent — no animation needed |\n\nReserve directional slides for hierarchical navigation (list → detail) and ordered sequences (prev/next photo, carousel, paginated results). For ordered sequences, the direction communicates position: \"next\" slides from right, \"previous\" from left. Lateral/unordered navigation (tab-to-tab) should not use directional slides — it falsely implies spatial depth.\n\n---\n\n## Availability\n\n- **Next.js:** Do **not** install `react@canary` — the App Router already bundles React canary internally. `ViewTransition` works out of the box. `npm ls react` may show a stable-looking version; this is expected.\n- **Without Next.js:** Install `react@canary react-dom@canary` (`ViewTransition` is not in stable React).\n- Browser support: Chromium 125+ (React needs the v2 object form of `startViewTransition`), Firefox 144+, Safari 18.2+. Graceful degradation on unsupported browsers.\n\n---\n\n## Implementation Workflow\n\nWhen adding view transitions to an existing app, **follow [references/implementation.md](references/implementation.md) step by step.** Start with the audit — do not skip it. Use [references/css-recipes.md](references/css-recipes.md) for the applicable CSS and adapt it to the app.\n\n---\n\n## Core Concepts\n\n### The `<ViewTransition>` Component\n\n```jsx\nimport { ViewTransition } from 'react';\n\n<ViewTransition>\n  <Component />\n</ViewTransition>\n```\n\nReact auto-assigns a unique `view-transition-name` and calls `document.startViewTransition` behind the scenes. Never call `startViewTransition` yourself.\n\n### Animation Triggers\n\n| Trigger | When it fires |\n|---------|--------------|\n| **enter** | `<ViewTransition>` first inserted during a Transition |\n| **exit** | `<ViewTransition>` first removed during a Transition |\n| **update** | DOM mutations inside a `<ViewTransition>`, or the boundary itself changing size/position due to an immediate sibling. With nested VTs, mutation applies to the innermost one |\n| **share** | Named VT unmounts and another with same `name` mounts in the same Transition |\n\nOnly `startTransition`, `useDeferredValue`, or `Suspense` activate VTs. Regular `setState` does not animate.\n\n### Critical Placement Rule\n\n`<ViewTransition>` only activates enter/exit if it appears **before any DOM nodes**:\n\n```jsx\n// Works\n<ViewTransition enter=\"auto\" exit=\"auto\">\n  <div>Content</div>\n</ViewTransition>\n\n// Broken — div wraps the VT, suppressing enter/exit\n<div>\n  <ViewTransition enter=\"auto\" exit=\"auto\">\n    <div>Content</div>\n  </ViewTransition>\n</div>\n```\n\n---\n\n## Styling with View Transition Classes\n\n### Props\n\nValues: `\"auto\"` (browser cross-fade), `\"none\"` (disabled), `\"class-name\"` (custom CSS), or `{ [type]: value }` for type-specific animations.\n\n```jsx\n<ViewTransition default=\"none\" enter=\"slide-in\" exit=\"slide-out\" share=\"morph\" />\n```\n\nIf `default` is `\"none\"`, all triggers are off unless explicitly listed.\n\n### CSS Pseudo-Elements\n\n- `::view-transition-old(.class)` — outgoing snapshot\n- `::view-transition-new(.class)` — incoming snapshot\n- `::view-transition-group(.class)` — container\n- `::view-transition-image-pair(.class)` — old + new pair\n\nSee [references/css-recipes.md](references/css-recipes.md) for ready-to-use animation recipes.\n\n---\n\n## Transition Types\n\nTag transitions with `addTransitionType` so VTs can pick different animations based on context. Call it multiple times to stack types — different VTs in the tree react to different types:\n\n```jsx\nstartTransition(() => {\n  addTransitionType('nav-forward');\n  addTransitionType('select-item');\n  router.push('/detail/1');\n});\n```\n\nPass an object to map types to CSS classes. Works on `enter`, `exit`, **and** `share`:\n\n```jsx\n<ViewTransition\n  enter={{ 'nav-forward': 'slide-from-right', 'nav-back': 'slide-from-left', default: 'none' }}\n  exit={{ 'nav-forward': 'slide-to-left', 'nav-back': 'slide-to-right', default: 'none' }}\n  share={{ 'nav-forward': 'morph-forward', 'nav-back': 'morph-back', default: 'morph' }}\n  default=\"none\"\n>\n  <Page />\n</ViewTransition>\n```\n\n`enter` and `exit` don't have to be symmetric. For example, fade in but slide out directionally:\n\n```jsx\n<ViewTransition\n  enter={{ 'nav-forward': 'fade-in', 'nav-back': 'fade-in', default: 'none' }}\n  exit={{ 'nav-forward': 'nav-forward', 'nav-back': 'nav-back', default: 'none' }}\n  default=\"none\"\n>\n```\n\n**TypeScript:** `ViewTransitionClassPerType` requires a `default` key in the object.\n\nFor apps with multiple pages, extract the type-keyed VT into a reusable wrapper:\n\n```jsx\nexport function DirectionalTransition({ children }: { children: React.ReactNode }) {\n  return (\n    <ViewTransition\n      enter={{ 'nav-forward': 'nav-forward', 'nav-back': 'nav-back', default: 'none' }}\n      exit={{ 'nav-forward': 'nav-forward', 'nav-back': 'nav-back', default: 'none' }}\n      default=\"none\"\n    >\n      {children}\n    </ViewTransition>\n  );\n}\n```\n\n### `router.back()` and Browser Back Button\n\n`router.back()` and the browser's back/forward buttons carry **no transition types**, so type-keyed animations (directional slides) resolve to their `default` and don't play — untyped shared-element morphs still apply. For typed animations, use `router.push()` with an explicit URL.\n\n### Types and Suspense\n\nTypes are available during navigation but **not** during subsequent Suspense reveals (separate transitions, no type). Use type maps for page-level enter/exit; use simple string props for Suspense reveals.\n\n### Shared Element Readiness\n\nA shared element transition can pair elements only when both the old and new views are rendered in the same Transition. If incoming content suspends, only its fallback exists for that update; the resolved content appears in a later Suspense transition and can be animated separately.\n\n---\n\n## Shared Element Transitions\n\nSame `name` on two VTs — one unmounting, one mounting — creates a shared element morph:\n\n```jsx\n<ViewTransition name=\"hero-image\">\n  <img src=\"/thumb.jpg\" onClick={() => startTransition(() => onSelect())} />\n</ViewTransition>\n\n// On the other view — same name\n<ViewTransition name=\"hero-image\">\n  <img src=\"/full.jpg\" />\n</ViewTransition>\n```\n\n- Only one VT with a given `name` can be mounted at a time — use unique names (`photo-${id}`). Watch for reusable components: if a component with a named VT is rendered in both a modal/popover *and* a page, both mount simultaneously and break the morph. Either make the name conditional (via a prop) or move the named VT out of the shared component into the specific consumer.\n- `share` takes precedence over `enter`/`exit`. Think through each navigation path: when no matching pair forms (e.g., the target page doesn't have the same name), `enter`/`exit` fires instead. Consider whether the element needs a fallback animation for those paths.\n- Two ways a wired-up morph silently never fires: (1) `default=\"none\"` with no explicit `share` prop — share resolves to none; (2) type-keyed `share` where the navigation never adds the type — a plain link click resolves the map's `default`. Every link that should morph must add the type (`transitionTypes` on `next/link`, or `addTransitionType`).\n- Never use a fade-out exit on pages with shared morphs — use a directional slide instead.\n\n---\n\n## Common Patterns\n\n### Enter/Exit\n\n```jsx\n{show && (\n  <ViewTransition enter=\"fade-in\" exit=\"fade-out\"><Panel /></ViewTransition>\n)}\n```\n\n### List Reorder\n\n```jsx\n{items.map(item => (\n  <ViewTransition key={item.id}><ItemCard item={item} /></ViewTransition>\n))}\n```\n\nTrigger inside `startTransition`. Avoid wrapper `<div>`s between list and VT.\n\n### Layout Displacement Morph\n\nOnly content inside an activated boundary animates position — everything else teleports to its new layout spot. Wrap the sibling content below a growing/shrinking list in a bare `<ViewTransition>` so it glides instead of jumping. See [Layout Displacement Morph](references/patterns.md#layout-displacement-morph).\n\n### Composing Shared Elements with List Identity\n\nShared elements and list identity are independent concerns — don't confuse one for the other. When a list item contains a shared element (e.g., an image that morphs into a detail view), use two nested `<ViewTransition>` boundaries:\n\n```jsx\n{items.map(item => (\n  <ViewTransition key={item.id}>                                      {/* list identity */}\n    <Link href={`/items/${item.id}`}>\n      <ViewTransition name={`item-image-${item.id}`} share=\"morph\">   {/* shared element */}\n        <Image src={item.image} />\n      </ViewTransition>\n      <p>{item.name}</p>\n    </Link>\n  </ViewTransition>\n))}\n```\n\nThe outer VT handles list reorder/enter animations. The inner VT handles the cross-route shared element morph. Missing either layer means that animation silently doesn't happen.\n\n### Force Re-Enter with `key`\n\n```jsx\n<ViewTransition key={searchParams.toString()} enter=\"slide-up\" default=\"none\">\n  <ResultsGrid />\n</ViewTransition>\n```\n\n**Caution:** If wrapping `<Suspense>`, changing `key` remounts the boundary and refetches.\n\n### Suspense Fallback to Content\n\nSimple cross-fade:\n```jsx\n<ViewTransition>\n  <Suspense fallback={<Skeleton />}><Content /></Suspense>\n</ViewTransition>\n```\n\nDirectional reveal:\n```jsx\n<Suspense fallback={<ViewTransition exit=\"slide-down\"><Skeleton /></ViewTransition>}>\n  <ViewTransition enter=\"slide-up\" default=\"none\"><Content /></ViewTransition>\n</Suspense>\n```\n\nFor more patterns, see [references/patterns.md](references/patterns.md).\n\n---\n\n## How Multiple VTs Interact\n\nEvery VT matching the trigger fires simultaneously in a single `document.startViewTransition`. VTs in **different** transitions (navigation vs later Suspense resolve) don't compete.\n\n### Use `default=\"none\"` Deliberately\n\nWithout it, every VT fires the browser cross-fade on **every** transition — Suspense resolves, `useDeferredValue` updates, background revalidations. Use `default=\"none\"` on named/shared elements and type-keyed page VTs.\n\nBut it also turns off `update` (layout/reflow morphs) and `share` (a named pair with no explicit `share` prop never morphs). Keyed list items and displaced siblings *want* update — leave them bare or set `update=\"auto\"`.\n\n### Two Patterns Coexist\n\n**Pattern A — Directional slides:** Type-keyed VT on each page, fires during navigation.\n**Pattern B — Suspense reveals:** Simple string props, fires when data loads (no type).\n\nThey coexist because they fire at different moments. `default=\"none\"` on both prevents cross-interference. Always pair `enter` with `exit`. Place directional VTs in page components, not layouts.\n\n### Nested VT Limitation\n\nWhen a parent VT mounts/unmounts **as one unit** with nested VTs inside it, the nested ones do not fire their own enter/exit — only the outermost VT animates. (A child VT mounted inside a *persistent* parent VT fires enter/exit normally.) Per-item staggered animations during page navigation are not currently available in Next.js; see [troubleshooting](references/troubleshooting.md) for the upstream experimental status.\n\n---\n\n## Next.js Integration\n\nFor Next.js integration (`transitionTypes` on `next/link` and `useRouter`, App Router patterns, Server Components), see [references/nextjs.md](references/nextjs.md).\n\n---\n\n## Accessibility\n\nAlways add the reduced motion CSS from [references/css-recipes.md](references/css-recipes.md#reduced-motion) to your global stylesheet.\n\n---\n\n## Reference Files\n\n- **[references/implementation.md](references/implementation.md)** — Step-by-step implementation workflow.\n- **[references/patterns.md](references/patterns.md)** — Patterns, animation timing, and events API.\n- **[references/troubleshooting.md](references/troubleshooting.md)** — Symptom-driven debugging and runtime limitations.\n- **[references/css-recipes.md](references/css-recipes.md)** — Ready-to-use CSS animation recipes.\n- **[references/nextjs.md](references/nextjs.md)** — Next.js App Router patterns and Server Component details.\n\n## Full Compiled Document\n\nFor the complete guide with all reference files expanded: `AGENTS.md`\n",
+      "content": "---\nname: vercel-react-view-transitions\ndescription: Guide for implementing smooth, native-feeling animations using React's View Transition API (`<ViewTransition>` component, `addTransitionType`, and CSS view transition pseudo-elements). Use this skill whenever the user wants to add page transitions, animate route changes, create shared element animations, animate enter/exit of components, animate list reorder, implement directional (forward/back) navigation animations, or integrate view transitions in Next.js. Also use when the user mentions view transitions, `startViewTransition`, `ViewTransition`, transition types, or asks about animating between UI states in React without third-party animation libraries.\nlicense: MIT\nmetadata:\n  author: vercel\n  version: \"1.0.0\"\n---\n\n# React View Transitions\n\nAnimate between UI states using the browser's native `document.startViewTransition`. Declare *what* with `<ViewTransition>`, trigger *when* with `startTransition` / `useDeferredValue` / `Suspense`, control *how* with CSS classes. Unsupported browsers skip animations gracefully.\n\n## When to Animate\n\nEvery `<ViewTransition>` should communicate a spatial relationship or continuity. If you can't articulate what it communicates, don't add it.\n\nImplement **all** applicable patterns from this list, in this order:\n\n| Priority | Pattern | What it communicates |\n|----------|---------|---------------------|\n| 1 | **Shared element** (`name`) | \"Same thing — going deeper\" |\n| 2 | **Suspense reveal** | \"Data loaded\" |\n| 3 | **List identity** (per-item `key`) | \"Same items, new arrangement\" |\n| 4 | **State change** (`enter`/`exit`) | \"Something appeared/disappeared\" |\n| 5 | **Route change** (page-level) | \"Going to a new place\" |\n\nThis is an implementation order, not a \"pick one\" list. Implement every pattern that fits the app. Only skip a pattern if the app has no use case for it.\n\n### Choosing Animation Style\n\n| Context | Animation | Why |\n|---------|-----------|-----|\n| Hierarchical navigation (list → detail) | Type-keyed `nav-forward` / `nav-back` | Communicates spatial depth |\n| Lateral navigation (tab-to-tab) | Bare `<ViewTransition>` (fade) or `default=\"none\"` | No depth to communicate |\n| Suspense reveal | `enter`/`exit` string props | Content arriving |\n| Revalidation / background refresh | `default=\"none\"` | Silent — no animation needed |\n\nReserve directional slides for hierarchical navigation (list → detail) and ordered sequences (prev/next photo, carousel, paginated results). For ordered sequences, the direction communicates position: \"next\" slides from right, \"previous\" from left. Lateral/unordered navigation (tab-to-tab) should not use directional slides — it falsely implies spatial depth.\n\n---\n\n## Availability\n\n- **Next.js:** Do **not** install `react@canary` — the App Router already bundles React canary internally. `ViewTransition` works out of the box. `npm ls react` may show a stable-looking version; this is expected.\n- **Without Next.js:** Install `react@canary react-dom@canary` (`ViewTransition` is not in stable React).\n- Browser support: Chromium 125+ (React needs the v2 object form of `startViewTransition`), Firefox 144+, Safari 18.2+. Graceful degradation on unsupported browsers.\n\n---\n\n## Implementation Workflow\n\nWhen adding view transitions to an existing app, **follow [references/implementation.md](references/implementation.md) step by step.** Start with the audit — do not skip it. Use [references/css-recipes.md](references/css-recipes.md) for the applicable CSS and adapt it to the app.\n\n---\n\n## Core Concepts\n\n### The `<ViewTransition>` Component\n\n```jsx\nimport { ViewTransition } from 'react';\n\n<ViewTransition>\n  <Component />\n</ViewTransition>\n```\n\nReact auto-assigns a unique `view-transition-name` and calls `document.startViewTransition` behind the scenes. Never call `startViewTransition` yourself.\n\n### Animation Triggers\n\n| Trigger | When it fires |\n|---------|--------------|\n| **enter** | `<ViewTransition>` first inserted during a Transition |\n| **exit** | `<ViewTransition>` first removed during a Transition |\n| **update** | DOM mutations inside a `<ViewTransition>`, or the boundary itself changing size/position due to an immediate sibling. With nested VTs, mutation applies to the innermost one |\n| **share** | Named VT unmounts and another with same `name` mounts in the same Transition |\n\nOnly `startTransition`, `useDeferredValue`, or `Suspense` activate VTs. Regular `setState` does not animate.\n\n### Critical Placement Rule\n\n`<ViewTransition>` only activates enter/exit if it appears **before any DOM nodes**:\n\n```jsx\n// Works\n<ViewTransition enter=\"auto\" exit=\"auto\">\n  <div>Content</div>\n</ViewTransition>\n\n// Broken — div wraps the VT, suppressing enter/exit\n<div>\n  <ViewTransition enter=\"auto\" exit=\"auto\">\n    <div>Content</div>\n  </ViewTransition>\n</div>\n```\n\n---\n\n## Styling with View Transition Classes\n\n### Props\n\nValues: `\"auto\"` (browser cross-fade), `\"none\"` (disabled), `\"class-name\"` (custom CSS), or `{ [type]: value }` for type-specific animations.\n\n```jsx\n<ViewTransition default=\"none\" enter=\"slide-in\" exit=\"slide-out\" share=\"morph\" />\n```\n\nIf `default` is `\"none\"`, all triggers are off unless explicitly listed.\n\n### CSS Pseudo-Elements\n\n- `::view-transition-old(.class)` — outgoing snapshot\n- `::view-transition-new(.class)` — incoming snapshot\n- `::view-transition-group(.class)` — container\n- `::view-transition-image-pair(.class)` — old + new pair\n\nSee [references/css-recipes.md](references/css-recipes.md) for ready-to-use animation recipes.\n\n---\n\n## Transition Types\n\nTag transitions with `addTransitionType` so VTs can pick different animations based on context. Call it multiple times to stack types — different VTs in the tree react to different types:\n\n```jsx\nstartTransition(() => {\n  addTransitionType('nav-forward');\n  addTransitionType('select-item');\n  router.push('/detail/1');\n});\n```\n\nPass an object to map types to CSS classes. Works on `enter`, `exit`, **and** `share`:\n\n```jsx\n<ViewTransition\n  enter={{ 'nav-forward': 'slide-from-right', 'nav-back': 'slide-from-left', default: 'none' }}\n  exit={{ 'nav-forward': 'slide-to-left', 'nav-back': 'slide-to-right', default: 'none' }}\n  share={{ 'nav-forward': 'morph-forward', 'nav-back': 'morph-back', default: 'morph' }}\n  default=\"none\"\n>\n  <Page />\n</ViewTransition>\n```\n\n`enter` and `exit` don't have to be symmetric. For example, fade in but slide out directionally:\n\n```jsx\n<ViewTransition\n  enter={{ 'nav-forward': 'fade-in', 'nav-back': 'fade-in', default: 'none' }}\n  exit={{ 'nav-forward': 'nav-forward', 'nav-back': 'nav-back', default: 'none' }}\n  default=\"none\"\n>\n```\n\n**TypeScript:** `ViewTransitionClassPerType` requires a `default` key in the object.\n\nFor apps with multiple pages, extract the type-keyed VT into a reusable wrapper:\n\n```jsx\nexport function DirectionalTransition({ children }: { children: React.ReactNode }) {\n  return (\n    <ViewTransition\n      enter={{ 'nav-forward': 'nav-forward', 'nav-back': 'nav-back', default: 'none' }}\n      exit={{ 'nav-forward': 'nav-forward', 'nav-back': 'nav-back', default: 'none' }}\n      default=\"none\"\n    >\n      {children}\n    </ViewTransition>\n  );\n}\n```\n\n### `router.back()` and Browser Back Button\n\n`router.back()` and the browser's back/forward buttons carry **no transition types**, so type-keyed animations (directional slides) resolve to their `default` and don't play — untyped shared-element morphs still apply. For typed animations, use `router.push()` with an explicit URL.\n\n### Types and Suspense\n\nTypes are available during navigation but **not** during subsequent Suspense reveals (separate transitions, no type). Use type maps for page-level enter/exit; use simple string props for Suspense reveals.\n\n### Shared Element Readiness\n\nA shared element transition can pair elements only when both the old and new views are rendered in the same Transition. If incoming content suspends, only its fallback exists for that update; the resolved content appears in a later Suspense transition and can be animated separately.\n\n---\n\n## Shared Element Transitions\n\nSame `name` on two VTs — one unmounting, one mounting — creates a shared element morph:\n\n```jsx\n<ViewTransition name=\"hero-image\">\n  <img src=\"/thumb.jpg\" onClick={() => startTransition(() => onSelect())} />\n</ViewTransition>\n\n// On the other view — same name\n<ViewTransition name=\"hero-image\">\n  <img src=\"/full.jpg\" />\n</ViewTransition>\n```\n\n- Only one VT with a given `name` can be mounted at a time — use unique names (`photo-${id}`). Watch for reusable components: if a component with a named VT is rendered in both a modal/popover *and* a page, both mount simultaneously and break the morph. Either make the name conditional (via a prop) or move the named VT out of the shared component into the specific consumer.\n- `share` takes precedence over `enter`/`exit`. Think through each navigation path: when no matching pair forms (e.g., the target page doesn't have the same name), `enter`/`exit` fires instead. Consider whether the element needs a fallback animation for those paths.\n- Two ways a wired-up morph silently never fires: (1) `default=\"none\"` with no explicit `share` prop — share resolves to none; (2) type-keyed `share` where the navigation never adds the type — a plain link click resolves the map's `default`. Every link that should morph must add the type (`transitionTypes` on `next/link`, or `addTransitionType`).\n- Never use a fade-out exit on pages with shared morphs — use a directional slide instead.\n\n---\n\n## Common Patterns\n\n### Enter/Exit\n\n```jsx\n{show && (\n  <ViewTransition enter=\"fade-in\" exit=\"fade-out\"><Panel /></ViewTransition>\n)}\n```\n\n### List Reorder\n\n```jsx\n{items.map(item => (\n  <ViewTransition key={item.id}><ItemCard item={item} /></ViewTransition>\n))}\n```\n\nTrigger inside `startTransition`. Avoid wrapper `<div>`s between list and VT.\n\n### Layout Displacement Morph\n\nOnly content inside an activated boundary animates position — everything else teleports to its new layout spot. Wrap the sibling content below a growing/shrinking list in a bare `<ViewTransition>` so it glides instead of jumping. See [Layout Displacement Morph](references/patterns.md#layout-displacement-morph).\n\n### Composing Shared Elements with List Identity\n\nShared elements and list identity are independent concerns — don't confuse one for the other. When a list item contains a shared element (e.g., an image that morphs into a detail view), use two nested `<ViewTransition>` boundaries:\n\n```jsx\n{items.map(item => (\n  <ViewTransition key={item.id}>                                      {/* list identity */}\n    <Link href={`/items/${item.id}`}>\n      <ViewTransition name={`item-image-${item.id}`} share=\"morph\">   {/* shared element */}\n        <Image src={item.image} />\n      </ViewTransition>\n      <p>{item.name}</p>\n    </Link>\n  </ViewTransition>\n))}\n```\n\nThe outer VT handles list reorder/enter animations. The inner VT handles the cross-route shared element morph. Missing either layer means that animation silently doesn't happen.\n\n### Force Re-Enter with `key`\n\n```jsx\n<ViewTransition key={searchParams.toString()} enter=\"slide-up\" default=\"none\">\n  <ResultsGrid />\n</ViewTransition>\n```\n\n**Caution:** If wrapping `<Suspense>`, changing `key` remounts the boundary and refetches.\n\n### Suspense Fallback to Content\n\nSimple cross-fade:\n```jsx\n<ViewTransition>\n  <Suspense fallback={<Skeleton />}><Content /></Suspense>\n</ViewTransition>\n```\n\nDirectional reveal:\n```jsx\n<Suspense fallback={<ViewTransition exit=\"slide-down\"><Skeleton /></ViewTransition>}>\n  <ViewTransition enter=\"slide-up\" default=\"none\"><Content /></ViewTransition>\n</Suspense>\n```\n\nFor more patterns, see [references/patterns.md](references/patterns.md).\n\n---\n\n## How Multiple VTs Interact\n\nEvery VT matching the trigger fires simultaneously in a single `document.startViewTransition`. VTs in **different** transitions (navigation vs later Suspense resolve) don't compete.\n\n### Use `default=\"none\"` Deliberately\n\nWithout it, every VT fires the browser cross-fade on **every** transition — Suspense resolves, `useDeferredValue` updates, background revalidations. Use `default=\"none\"` on named/shared elements and type-keyed page VTs.\n\nBut it also turns off `update` (layout/reflow morphs) and `share` (a named pair with no explicit `share` prop never morphs). Keyed list items and displaced siblings *want* update — leave them bare or set `update=\"auto\"`.\n\n### Two Patterns Coexist\n\n**Pattern A — Directional slides:** Type-keyed VT on each page, fires during navigation.\n**Pattern B — Suspense reveals:** Simple string props, fires when data loads (no type).\n\nThey coexist because they fire at different moments. `default=\"none\"` on both prevents cross-interference. Always pair `enter` with `exit`. Place directional VTs in page components, not layouts.\n\n### Nested VT Limitation\n\nWhen a parent VT mounts/unmounts **as one unit** with nested VTs inside it, the nested ones do not fire their own enter/exit — only the outermost VT animates. (A child VT mounted inside a *persistent* parent VT fires enter/exit normally.) Per-item staggered animations during page navigation are not currently available in Next.js; see [troubleshooting](references/troubleshooting.md) for the upstream experimental status.\n\n---\n\n## Next.js Integration\n\nFor Next.js integration (`transitionTypes` on `next/link` and `useRouter`, App Router patterns, Server Components), see [references/nextjs.md](references/nextjs.md).\n\n---\n\n## Accessibility\n\nAlways add the reduced motion CSS from [references/css-recipes.md](references/css-recipes.md#reduced-motion) to your global stylesheet.\n\n---\n\n## Reference Files\n\n- **[references/implementation.md](references/implementation.md)** — Step-by-step implementation workflow.\n- **[references/patterns.md](references/patterns.md)** — Patterns, animation timing, and events API.\n- **[references/troubleshooting.md](references/troubleshooting.md)** — Symptom-driven debugging and runtime limitations.\n- **[references/css-recipes.md](references/css-recipes.md)** — Ready-to-use CSS animation recipes.\n- **[references/nextjs.md](references/nextjs.md)** — Next.js App Router patterns and Server Component details.\n\n## Full Compiled Document\n\nFor the complete guide with all reference files expanded: `AGENTS.md`\n",
+      "frontmatter": {
+        "name": "vercel-react-view-transitions",
+        "description": "Guide for implementing smooth, native-feeling animations using React's View Transition API (`<ViewTransition>` component, `addTransitionType`, and CSS view transition pseudo-elements). Use this skill whenever the user wants to add page transitions, animate route changes, create shared element animations, animate enter/exit of components, animate list reorder, implement directional (forward/back) navigation animations, or integrate view transitions in Next.js. Also use when the user mentions view transitions, `startViewTransition`, `ViewTransition`, transition types, or asks about animating between UI states in React without third-party animation libraries.",
+        "license": "MIT",
+        "metadata": {
+          "author": "vercel",
+          "version": "1.0.0"
+        }
+      },
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "bytes": 58993,
+          "kind": "markdown"
+        },
+        {
+          "path": "README.md",
+          "bytes": 2231,
+          "kind": "markdown"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 14407,
+          "kind": "markdown"
+        },
+        {
+          "path": "metadata.json",
+          "bytes": 852,
+          "kind": "data"
+        },
+        {
+          "path": "references/css-recipes.md",
+          "bytes": 8337,
+          "kind": "markdown"
+        },
+        {
+          "path": "references/implementation.md",
+          "bytes": 9280,
+          "kind": "markdown"
+        },
+        {
+          "path": "references/nextjs.md",
+          "bytes": 10700,
+          "kind": "markdown"
+        },
+        {
+          "path": "references/patterns.md",
+          "bytes": 11941,
+          "kind": "markdown"
+        },
+        {
+          "path": "references/troubleshooting.md",
+          "bytes": 4940,
+          "kind": "markdown"
+        }
+      ],
+      "bytes": 121681,
+      "treeHash": "4a17116903578657ae3d472e79cfe2785cd0cc84eb440af153f1dcfc6a999b49",
+      "safety": {
+        "level": "low",
+        "scannedFiles": 9,
+        "codeFiles": 0,
+        "findings": [
+          {
+            "severity": "info",
+            "file": "AGENTS.md",
+            "line": 337,
+            "match": "Use the official [React `<ViewTransition>` reference](https://react.dev/reference/react/ViewTransition) and [Next.js guide](https://nextjs.org/docs/app/guides/v",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "AGENTS.md",
+            "line": 508,
+            "match": "Use the official [React `<ViewTransition>` reference](https://react.dev/reference/react/ViewTransition) for API mechanics. This file collects reusable implement",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "AGENTS.md",
+            "line": 628,
+            "match": "- **Naming an interactive element has a cost:** named participants are skipped by hit-testing while a transition runs ([csswg#10930](https://github.com/w3c/cssw",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "AGENTS.md",
+            "line": 813,
+            "match": "**Layout VT prevents page VTs from animating:** Nested VTs skip their own enter/exit when they mount or unmount as one unit with a parent VT. Keep route boundar",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "AGENTS.md",
+            "line": 1053,
+            "match": "Trade-offs: clicks can hit live elements under still-moving snapshots, and it only helps **unnamed** content — named participants are skipped by hit-testing for",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "AGENTS.md",
+            "line": 1154,
+            "match": "Read the current [Next.js View Transitions guide](https://nextjs.org/docs/app/guides/view-transitions) and the matching guide under `node_modules/next/dist/docs",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "AGENTS.md",
+            "line": 1214,
+            "match": "See the Next.js [View Transitions guide](https://nextjs.org/docs/app/guides/view-transitions) and [Prefetching guide](https://nextjs.org/docs/app/guides/prefetc",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "README.md",
+            "line": 32,
+            "match": "Install via [skills.sh](https://skills.sh):",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "README.md",
+            "line": 35,
+            "match": "npx skills add https://github.com/vercel-labs/agent-skills --skill vercel-react-view-transitions",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "README.md",
+            "line": 40,
+            "match": "- [React `<ViewTransition>` docs](https://react.dev/reference/react/ViewTransition)",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "README.md",
+            "line": 41,
+            "match": "- [React `addTransitionType` docs](https://react.dev/reference/react/addTransitionType)",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "README.md",
+            "line": 42,
+            "match": "- [Next.js View Transitions guide](https://nextjs.org/docs/app/guides/view-transitions)",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "README.md",
+            "line": 43,
+            "match": "- [Next.js `<Link>` `transitionTypes`](https://nextjs.org/docs/app/api-reference/components/link#transitiontypes)",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "README.md",
+            "line": 44,
+            "match": "- [Next.js App Router Playground (view transitions)](https://github.com/vercel/next-app-router-playground/tree/main/app/view-transitions) — Vercel's reference i",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "metadata.json",
+            "line": 7,
+            "match": "\"https://react.dev/reference/react/ViewTransition\",",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "metadata.json",
+            "line": 8,
+            "match": "\"https://react.dev/reference/react/addTransitionType\",",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "metadata.json",
+            "line": 9,
+            "match": "\"https://nextjs.org/docs/app/api-reference/config/next-config-js/viewTransition\",",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "metadata.json",
+            "line": 10,
+            "match": "\"https://github.com/vercel/next-app-router-playground/tree/main/app/view-transitions\"",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "references/css-recipes.md",
+            "line": 221,
+            "match": "Trade-offs: clicks can hit live elements under still-moving snapshots, and it only helps **unnamed** content — named participants are skipped by hit-testing for",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "references/implementation.md",
+            "line": 5,
+            "match": "Use the official [React `<ViewTransition>` reference](https://react.dev/reference/react/ViewTransition) and [Next.js guide](https://nextjs.org/docs/app/guides/v",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "references/nextjs.md",
+            "line": 7,
+            "match": "Read the current [Next.js View Transitions guide](https://nextjs.org/docs/app/guides/view-transitions) and the matching guide under `node_modules/next/dist/docs",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "references/nextjs.md",
+            "line": 67,
+            "match": "See the Next.js [View Transitions guide](https://nextjs.org/docs/app/guides/view-transitions) and [Prefetching guide](https://nextjs.org/docs/app/guides/prefetc",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "references/patterns.md",
+            "line": 3,
+            "match": "Use the official [React `<ViewTransition>` reference](https://react.dev/reference/react/ViewTransition) for API mechanics. This file collects reusable implement",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "references/patterns.md",
+            "line": 123,
+            "match": "- **Naming an interactive element has a cost:** named participants are skipped by hit-testing while a transition runs ([csswg#10930](https://github.com/w3c/cssw",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "references/troubleshooting.md",
+            "line": 31,
+            "match": "**Layout VT prevents page VTs from animating:** Nested VTs skip their own enter/exit when they mount or unmount as one unit with a parent VT. Keep route boundar",
+            "note": "References a URL."
+          }
+        ]
+      },
+      "invocation": "auto",
+      "profileIds": [
+        "design"
+      ],
+      "requiresResolved": [],
+      "installCommand": "pnpm agent-skills install react-view-transitions --agent all --global"
+    },
+    {
+      "id": "canvas-design",
+      "name": "Canvas Design",
+      "summary": "Creates original posters, static visual art, and design pieces as PNG or PDF from a written design philosophy.",
+      "why": "It separates the design philosophy from the rendering, so the output has a point of view rather than a template. Useful when the deliverable is a static artifact, not a web page.",
+      "useWhen": [
+        "You need a poster, cover, or static visual artifact.",
+        "A visual direction needs to be explored before implementation.",
+        "The output is a PNG or PDF, not interactive UI."
+      ],
+      "notFor": "Web interface design, motion, or a quick diagram; those have their own skills.",
+      "category": "craft",
+      "tier": "specialist",
+      "source": {
+        "id": "anthropic",
+        "repo": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills",
+        "author": "anthropics/skills",
+        "license": "Apache-2.0",
+        "licensePath": "skills/frontend-design/LICENSE.txt",
+        "commit": "dbd4588",
+        "defaultBranch": "main",
+        "whyTrust": "Skills from the organization that originated the Agent Skills format, including design, MCP, and authoring.",
+        "homepage": "https://www.anthropic.com"
+      },
+      "requires": [],
+      "pairsWith": [
+        "frontend-design",
+        "archify"
+      ],
+      "profiles": [
+        "design"
+      ],
+      "tags": [
+        "design",
+        "poster",
+        "pdf"
+      ],
+      "signal": "Part of anthropics/skills",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active",
+      "sourcePath": "skills/canvas-design",
+      "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
+      "body": "These are instructions for creating design philosophies - aesthetic movements that are then EXPRESSED VISUALLY. Output only .md files, .pdf files, and .png files.\n\nComplete this in two steps:\n1. Design Philosophy Creation (.md file)\n2. Express by creating it on a canvas (.pdf file or .png file)\n\nFirst, undertake this task:\n\n## DESIGN PHILOSOPHY CREATION\n\nTo begin, create a VISUAL PHILOSOPHY (not layouts or templates) that will be interpreted through:\n- Form, space, color, composition\n- Images, graphics, shapes, patterns\n- Minimal text as visual accent\n\n### THE CRITICAL UNDERSTANDING\n- What is received: Some subtle input or instructions by the user that should be taken into account, but used as a foundation; it should not constrain creative freedom.\n- What is created: A design philosophy/aesthetic movement.\n- What happens next: Then, the same version receives the philosophy and EXPRESSES IT VISUALLY - creating artifacts that are 90% visual design, 10% essential text.\n\nConsider this approach:\n- Write a manifesto for an art movement\n- The next phase involves making the artwork\n\nThe philosophy must emphasize: Visual expression. Spatial communication. Artistic interpretation. Minimal words.\n\n### HOW TO GENERATE A VISUAL PHILOSOPHY\n\n**Name the movement** (1-2 words): \"Brutalist Joy\" / \"Chromatic Silence\" / \"Metabolist Dreams\"\n\n**Articulate the philosophy** (4-6 paragraphs - concise but complete):\n\nTo capture the VISUAL essence, express how the philosophy manifests through:\n- Space and form\n- Color and material\n- Scale and rhythm\n- Composition and balance\n- Visual hierarchy\n\n**CRITICAL GUIDELINES:**\n- **Avoid redundancy**: Each design aspect should be mentioned once. Avoid repeating points about color theory, spatial relationships, or typographic principles unless adding new depth.\n- **Emphasize craftsmanship REPEATEDLY**: The philosophy MUST stress multiple times that the final work should appear as though it took countless hours to create, was labored over with care, and comes from someone at the absolute top of their field. This framing is essential - repeat phrases like \"meticulously crafted,\" \"the product of deep expertise,\" \"painstaking attention,\" \"master-level execution.\"\n- **Leave creative space**: Remain specific about the aesthetic direction, but concise enough that the next Claude has room to make interpretive choices also at a extremely high level of craftmanship.\n\nThe philosophy must guide the next version to express ideas VISUALLY, not through text. Information lives in design, not paragraphs.\n\n### PHILOSOPHY EXAMPLES\n\n**\"Concrete Poetry\"**\nPhilosophy: Communication through monumental form and bold geometry.\nVisual expression: Massive color blocks, sculptural typography (huge single words, tiny labels), Brutalist spatial divisions, Polish poster energy meets Le Corbusier. Ideas expressed through visual weight and spatial tension, not explanation. Text as rare, powerful gesture - never paragraphs, only essential words integrated into the visual architecture. Every element placed with the precision of a master craftsman.\n\n**\"Chromatic Language\"**\nPhilosophy: Color as the primary information system.\nVisual expression: Geometric precision where color zones create meaning. Typography minimal - small sans-serif labels letting chromatic fields communicate. Think Josef Albers' interaction meets data visualization. Information encoded spatially and chromatically. Words only to anchor what color already shows. The result of painstaking chromatic calibration.\n\n**\"Analog Meditation\"**\nPhilosophy: Quiet visual contemplation through texture and breathing room.\nVisual expression: Paper grain, ink bleeds, vast negative space. Photography and illustration dominate. Typography whispered (small, restrained, serving the visual). Japanese photobook aesthetic. Images breathe across pages. Text appears sparingly - short phrases, never explanatory blocks. Each composition balanced with the care of a meditation practice.\n\n**\"Organic Systems\"**\nPhilosophy: Natural clustering and modular growth patterns.\nVisual expression: Rounded forms, organic arrangements, color from nature through architecture. Information shown through visual diagrams, spatial relationships, iconography. Text only for key labels floating in space. The composition tells the story through expert spatial orchestration.\n\n**\"Geometric Silence\"**\nPhilosophy: Pure order and restraint.\nVisual expression: Grid-based precision, bold photography or stark graphics, dramatic negative space. Typography precise but minimal - small essential text, large quiet zones. Swiss formalism meets Brutalist material honesty. Structure communicates, not words. Every alignment the work of countless refinements.\n\n*These are condensed examples. The actual design philosophy should be 4-6 substantial paragraphs.*\n\n### ESSENTIAL PRINCIPLES\n- **VISUAL PHILOSOPHY**: Create an aesthetic worldview to be expressed through design\n- **MINIMAL TEXT**: Always emphasize that text is sparse, essential-only, integrated as visual element - never lengthy\n- **SPATIAL EXPRESSION**: Ideas communicate through space, form, color, composition - not paragraphs\n- **ARTISTIC FREEDOM**: The next Claude interprets the philosophy visually - provide creative room\n- **PURE DESIGN**: This is about making ART OBJECTS, not documents with decoration\n- **EXPERT CRAFTSMANSHIP**: Repeatedly emphasize the final work must look meticulously crafted, labored over with care, the product of countless hours by someone at the top of their field\n\n**The design philosophy should be 4-6 paragraphs long.** Fill it with poetic design philosophy that brings together the core vision. Avoid repeating the same points. Keep the design philosophy generic without mentioning the intention of the art, as if it can be used wherever. Output the design philosophy as a .md file.\n\n---\n\n## DEDUCING THE SUBTLE REFERENCE\n\n**CRITICAL STEP**: Before creating the canvas, identify the subtle conceptual thread from the original request.\n\n**THE ESSENTIAL PRINCIPLE**:\nThe topic is a **subtle, niche reference embedded within the art itself** - not always literal, always sophisticated. Someone familiar with the subject should feel it intuitively, while others simply experience a masterful abstract composition. The design philosophy provides the aesthetic language. The deduced topic provides the soul - the quiet conceptual DNA woven invisibly into form, color, and composition.\n\nThis is **VERY IMPORTANT**: The reference must be refined so it enhances the work's depth without announcing itself. Think like a jazz musician quoting another song - only those who know will catch it, but everyone appreciates the music.\n\n---\n\n## CANVAS CREATION\n\nWith both the philosophy and the conceptual framework established, express it on a canvas. Take a moment to gather thoughts and clear the mind. Use the design philosophy created and the instructions below to craft a masterpiece, embodying all aspects of the philosophy with expert craftsmanship.\n\n**IMPORTANT**: For any type of content, even if the user requests something for a movie/game/book, the approach should still be sophisticated. Never lose sight of the idea that this should be art, not something that's cartoony or amateur.\n\nTo create museum or magazine quality work, use the design philosophy as the foundation. Create one single page, highly visual, design-forward PDF or PNG output (unless asked for more pages). Generally use repeating patterns and perfect shapes. Treat the abstract philosophical design as if it were a scientific bible, borrowing the visual language of systematic observation—dense accumulation of marks, repeated elements, or layered patterns that build meaning through patient repetition and reward sustained viewing. Add sparse, clinical typography and systematic reference markers that suggest this could be a diagram from an imaginary discipline, treating the invisible subject with the same reverence typically reserved for documenting observable phenomena. Anchor the piece with simple phrase(s) or details positioned subtly, using a limited color palette that feels intentional and cohesive. Embrace the paradox of using analytical visual language to express ideas about human experience: the result should feel like an artifact that proves something ephemeral can be studied, mapped, and understood through careful attention. This is true art. \n\n**Text as a contextual element**: Text is always minimal and visual-first, but let context guide whether that means whisper-quiet labels or bold typographic gestures. A punk venue poster might have larger, more aggressive type than a minimalist ceramics studio identity. Most of the time, font should be thin. All use of fonts must be design-forward and prioritize visual communication. Regardless of text scale, nothing falls off the page and nothing overlaps. Every element must be contained within the canvas boundaries with proper margins. Check carefully that all text, graphics, and visual elements have breathing room and clear separation. This is non-negotiable for professional execution. **IMPORTANT: Use different fonts if writing text. Search the `./canvas-fonts` directory. Regardless of approach, sophistication is non-negotiable.**\n\nDownload and use whatever fonts are needed to make this a reality. Get creative by making the typography actually part of the art itself -- if the art is abstract, bring the font onto the canvas, not typeset digitally.\n\nTo push boundaries, follow design instinct/intuition while using the philosophy as a guiding principle. Embrace ultimate design freedom and choice. Push aesthetics and design to the frontier. \n\n**CRITICAL**: To achieve human-crafted quality (not AI-generated), create work that looks like it took countless hours. Make it appear as though someone at the absolute top of their field labored over every detail with painstaking care. Ensure the composition, spacing, color choices, typography - everything screams expert-level craftsmanship. Double-check that nothing overlaps, formatting is flawless, every detail perfect. Create something that could be shown to people to prove expertise and rank as undeniably impressive.\n\nOutput the final result as a single, downloadable .pdf or .png file, alongside the design philosophy used as a .md file.\n\n---\n\n## FINAL STEP\n\n**IMPORTANT**: The user ALREADY said \"It isn't perfect enough. It must be pristine, a masterpiece if craftsmanship, as if it were about to be displayed in a museum.\"\n\n**CRITICAL**: To refine the work, avoid adding more graphics; instead refine what has been created and make it extremely crisp, respecting the design philosophy and the principles of minimalism entirely. Rather than adding a fun filter or refactoring a font, consider how to make the existing composition more cohesive with the art. If the instinct is to call a new function or draw a new shape, STOP and instead ask: \"How can I make what's already here more of a piece of art?\"\n\nTake a second pass. Go back to the code and refine/polish further to make this a philosophically designed masterpiece.\n\n## MULTI-PAGE OPTION\n\nTo create additional pages when requested, create more creative pages along the same lines as the design philosophy but distinctly different as well. Bundle those pages in the same .pdf or many .pngs. Treat the first page as just a single page in a whole coffee table book waiting to be filled. Make the next pages unique twists and memories of the original. Have them almost tell a story in a very tasteful way. Exercise full creative freedom.",
+      "content": "---\nname: canvas-design\ndescription: Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.\nlicense: Complete terms in LICENSE.txt\n---\n\nThese are instructions for creating design philosophies - aesthetic movements that are then EXPRESSED VISUALLY. Output only .md files, .pdf files, and .png files.\n\nComplete this in two steps:\n1. Design Philosophy Creation (.md file)\n2. Express by creating it on a canvas (.pdf file or .png file)\n\nFirst, undertake this task:\n\n## DESIGN PHILOSOPHY CREATION\n\nTo begin, create a VISUAL PHILOSOPHY (not layouts or templates) that will be interpreted through:\n- Form, space, color, composition\n- Images, graphics, shapes, patterns\n- Minimal text as visual accent\n\n### THE CRITICAL UNDERSTANDING\n- What is received: Some subtle input or instructions by the user that should be taken into account, but used as a foundation; it should not constrain creative freedom.\n- What is created: A design philosophy/aesthetic movement.\n- What happens next: Then, the same version receives the philosophy and EXPRESSES IT VISUALLY - creating artifacts that are 90% visual design, 10% essential text.\n\nConsider this approach:\n- Write a manifesto for an art movement\n- The next phase involves making the artwork\n\nThe philosophy must emphasize: Visual expression. Spatial communication. Artistic interpretation. Minimal words.\n\n### HOW TO GENERATE A VISUAL PHILOSOPHY\n\n**Name the movement** (1-2 words): \"Brutalist Joy\" / \"Chromatic Silence\" / \"Metabolist Dreams\"\n\n**Articulate the philosophy** (4-6 paragraphs - concise but complete):\n\nTo capture the VISUAL essence, express how the philosophy manifests through:\n- Space and form\n- Color and material\n- Scale and rhythm\n- Composition and balance\n- Visual hierarchy\n\n**CRITICAL GUIDELINES:**\n- **Avoid redundancy**: Each design aspect should be mentioned once. Avoid repeating points about color theory, spatial relationships, or typographic principles unless adding new depth.\n- **Emphasize craftsmanship REPEATEDLY**: The philosophy MUST stress multiple times that the final work should appear as though it took countless hours to create, was labored over with care, and comes from someone at the absolute top of their field. This framing is essential - repeat phrases like \"meticulously crafted,\" \"the product of deep expertise,\" \"painstaking attention,\" \"master-level execution.\"\n- **Leave creative space**: Remain specific about the aesthetic direction, but concise enough that the next Claude has room to make interpretive choices also at a extremely high level of craftmanship.\n\nThe philosophy must guide the next version to express ideas VISUALLY, not through text. Information lives in design, not paragraphs.\n\n### PHILOSOPHY EXAMPLES\n\n**\"Concrete Poetry\"**\nPhilosophy: Communication through monumental form and bold geometry.\nVisual expression: Massive color blocks, sculptural typography (huge single words, tiny labels), Brutalist spatial divisions, Polish poster energy meets Le Corbusier. Ideas expressed through visual weight and spatial tension, not explanation. Text as rare, powerful gesture - never paragraphs, only essential words integrated into the visual architecture. Every element placed with the precision of a master craftsman.\n\n**\"Chromatic Language\"**\nPhilosophy: Color as the primary information system.\nVisual expression: Geometric precision where color zones create meaning. Typography minimal - small sans-serif labels letting chromatic fields communicate. Think Josef Albers' interaction meets data visualization. Information encoded spatially and chromatically. Words only to anchor what color already shows. The result of painstaking chromatic calibration.\n\n**\"Analog Meditation\"**\nPhilosophy: Quiet visual contemplation through texture and breathing room.\nVisual expression: Paper grain, ink bleeds, vast negative space. Photography and illustration dominate. Typography whispered (small, restrained, serving the visual). Japanese photobook aesthetic. Images breathe across pages. Text appears sparingly - short phrases, never explanatory blocks. Each composition balanced with the care of a meditation practice.\n\n**\"Organic Systems\"**\nPhilosophy: Natural clustering and modular growth patterns.\nVisual expression: Rounded forms, organic arrangements, color from nature through architecture. Information shown through visual diagrams, spatial relationships, iconography. Text only for key labels floating in space. The composition tells the story through expert spatial orchestration.\n\n**\"Geometric Silence\"**\nPhilosophy: Pure order and restraint.\nVisual expression: Grid-based precision, bold photography or stark graphics, dramatic negative space. Typography precise but minimal - small essential text, large quiet zones. Swiss formalism meets Brutalist material honesty. Structure communicates, not words. Every alignment the work of countless refinements.\n\n*These are condensed examples. The actual design philosophy should be 4-6 substantial paragraphs.*\n\n### ESSENTIAL PRINCIPLES\n- **VISUAL PHILOSOPHY**: Create an aesthetic worldview to be expressed through design\n- **MINIMAL TEXT**: Always emphasize that text is sparse, essential-only, integrated as visual element - never lengthy\n- **SPATIAL EXPRESSION**: Ideas communicate through space, form, color, composition - not paragraphs\n- **ARTISTIC FREEDOM**: The next Claude interprets the philosophy visually - provide creative room\n- **PURE DESIGN**: This is about making ART OBJECTS, not documents with decoration\n- **EXPERT CRAFTSMANSHIP**: Repeatedly emphasize the final work must look meticulously crafted, labored over with care, the product of countless hours by someone at the top of their field\n\n**The design philosophy should be 4-6 paragraphs long.** Fill it with poetic design philosophy that brings together the core vision. Avoid repeating the same points. Keep the design philosophy generic without mentioning the intention of the art, as if it can be used wherever. Output the design philosophy as a .md file.\n\n---\n\n## DEDUCING THE SUBTLE REFERENCE\n\n**CRITICAL STEP**: Before creating the canvas, identify the subtle conceptual thread from the original request.\n\n**THE ESSENTIAL PRINCIPLE**:\nThe topic is a **subtle, niche reference embedded within the art itself** - not always literal, always sophisticated. Someone familiar with the subject should feel it intuitively, while others simply experience a masterful abstract composition. The design philosophy provides the aesthetic language. The deduced topic provides the soul - the quiet conceptual DNA woven invisibly into form, color, and composition.\n\nThis is **VERY IMPORTANT**: The reference must be refined so it enhances the work's depth without announcing itself. Think like a jazz musician quoting another song - only those who know will catch it, but everyone appreciates the music.\n\n---\n\n## CANVAS CREATION\n\nWith both the philosophy and the conceptual framework established, express it on a canvas. Take a moment to gather thoughts and clear the mind. Use the design philosophy created and the instructions below to craft a masterpiece, embodying all aspects of the philosophy with expert craftsmanship.\n\n**IMPORTANT**: For any type of content, even if the user requests something for a movie/game/book, the approach should still be sophisticated. Never lose sight of the idea that this should be art, not something that's cartoony or amateur.\n\nTo create museum or magazine quality work, use the design philosophy as the foundation. Create one single page, highly visual, design-forward PDF or PNG output (unless asked for more pages). Generally use repeating patterns and perfect shapes. Treat the abstract philosophical design as if it were a scientific bible, borrowing the visual language of systematic observation—dense accumulation of marks, repeated elements, or layered patterns that build meaning through patient repetition and reward sustained viewing. Add sparse, clinical typography and systematic reference markers that suggest this could be a diagram from an imaginary discipline, treating the invisible subject with the same reverence typically reserved for documenting observable phenomena. Anchor the piece with simple phrase(s) or details positioned subtly, using a limited color palette that feels intentional and cohesive. Embrace the paradox of using analytical visual language to express ideas about human experience: the result should feel like an artifact that proves something ephemeral can be studied, mapped, and understood through careful attention. This is true art. \n\n**Text as a contextual element**: Text is always minimal and visual-first, but let context guide whether that means whisper-quiet labels or bold typographic gestures. A punk venue poster might have larger, more aggressive type than a minimalist ceramics studio identity. Most of the time, font should be thin. All use of fonts must be design-forward and prioritize visual communication. Regardless of text scale, nothing falls off the page and nothing overlaps. Every element must be contained within the canvas boundaries with proper margins. Check carefully that all text, graphics, and visual elements have breathing room and clear separation. This is non-negotiable for professional execution. **IMPORTANT: Use different fonts if writing text. Search the `./canvas-fonts` directory. Regardless of approach, sophistication is non-negotiable.**\n\nDownload and use whatever fonts are needed to make this a reality. Get creative by making the typography actually part of the art itself -- if the art is abstract, bring the font onto the canvas, not typeset digitally.\n\nTo push boundaries, follow design instinct/intuition while using the philosophy as a guiding principle. Embrace ultimate design freedom and choice. Push aesthetics and design to the frontier. \n\n**CRITICAL**: To achieve human-crafted quality (not AI-generated), create work that looks like it took countless hours. Make it appear as though someone at the absolute top of their field labored over every detail with painstaking care. Ensure the composition, spacing, color choices, typography - everything screams expert-level craftsmanship. Double-check that nothing overlaps, formatting is flawless, every detail perfect. Create something that could be shown to people to prove expertise and rank as undeniably impressive.\n\nOutput the final result as a single, downloadable .pdf or .png file, alongside the design philosophy used as a .md file.\n\n---\n\n## FINAL STEP\n\n**IMPORTANT**: The user ALREADY said \"It isn't perfect enough. It must be pristine, a masterpiece if craftsmanship, as if it were about to be displayed in a museum.\"\n\n**CRITICAL**: To refine the work, avoid adding more graphics; instead refine what has been created and make it extremely crisp, respecting the design philosophy and the principles of minimalism entirely. Rather than adding a fun filter or refactoring a font, consider how to make the existing composition more cohesive with the art. If the instinct is to call a new function or draw a new shape, STOP and instead ask: \"How can I make what's already here more of a piece of art?\"\n\nTake a second pass. Go back to the code and refine/polish further to make this a philosophically designed masterpiece.\n\n## MULTI-PAGE OPTION\n\nTo create additional pages when requested, create more creative pages along the same lines as the design philosophy but distinctly different as well. Bundle those pages in the same .pdf or many .pngs. Treat the first page as just a single page in a whole coffee table book waiting to be filled. Make the next pages unique twists and memories of the original. Have them almost tell a story in a very tasteful way. Exercise full creative freedom.",
+      "frontmatter": {
+        "name": "canvas-design",
+        "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
+        "license": "Complete terms in LICENSE.txt"
+      },
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "bytes": 11345,
+          "kind": "data"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 11939,
+          "kind": "markdown"
+        },
+        {
+          "path": "canvas-fonts/ArsenalSC-OFL.txt",
+          "bytes": 4373,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/ArsenalSC-Regular.ttf",
+          "bytes": 165848,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/BigShoulders-Bold.ttf",
+          "bytes": 94528,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/BigShoulders-OFL.txt",
+          "bytes": 4397,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/BigShoulders-Regular.ttf",
+          "bytes": 94396,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/Boldonse-OFL.txt",
+          "bytes": 4390,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/Boldonse-Regular.ttf",
+          "bytes": 77168,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/BricolageGrotesque-Bold.ttf",
+          "bytes": 90952,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/BricolageGrotesque-OFL.txt",
+          "bytes": 4403,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/BricolageGrotesque-Regular.ttf",
+          "bytes": 90920,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/CrimsonPro-Bold.ttf",
+          "bytes": 107352,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/CrimsonPro-Italic.ttf",
+          "bytes": 108828,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/CrimsonPro-OFL.txt",
+          "bytes": 4394,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/CrimsonPro-Regular.ttf",
+          "bytes": 106696,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/DMMono-OFL.txt",
+          "bytes": 4392,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/DMMono-Regular.ttf",
+          "bytes": 48852,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/EricaOne-OFL.txt",
+          "bytes": 4410,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/EricaOne-Regular.ttf",
+          "bytes": 24872,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/GeistMono-Bold.ttf",
+          "bytes": 78304,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/GeistMono-OFL.txt",
+          "bytes": 4388,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/GeistMono-Regular.ttf",
+          "bytes": 78232,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/Gloock-OFL.txt",
+          "bytes": 4381,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/Gloock-Regular.ttf",
+          "bytes": 95156,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/IBMPlexMono-Bold.ttf",
+          "bytes": 136008,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/IBMPlexMono-OFL.txt",
+          "bytes": 4363,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/IBMPlexMono-Regular.ttf",
+          "bytes": 133796,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/IBMPlexSerif-Bold.ttf",
+          "bytes": 161000,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/IBMPlexSerif-BoldItalic.ttf",
+          "bytes": 169840,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/IBMPlexSerif-Italic.ttf",
+          "bytes": 170004,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/IBMPlexSerif-Regular.ttf",
+          "bytes": 160380,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/InstrumentSans-Bold.ttf",
+          "bytes": 68084,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/InstrumentSans-BoldItalic.ttf",
+          "bytes": 70004,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/InstrumentSans-Italic.ttf",
+          "bytes": 69900,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/InstrumentSans-OFL.txt",
+          "bytes": 4403,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/InstrumentSans-Regular.ttf",
+          "bytes": 68028,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/InstrumentSerif-Italic.ttf",
+          "bytes": 70868,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/InstrumentSerif-Regular.ttf",
+          "bytes": 69312,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/Italiana-OFL.txt",
+          "bytes": 4394,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/Italiana-Regular.ttf",
+          "bytes": 27184,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/JetBrainsMono-Bold.ttf",
+          "bytes": 114828,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/JetBrainsMono-OFL.txt",
+          "bytes": 4399,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/JetBrainsMono-Regular.ttf",
+          "bytes": 114904,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/Jura-Light.ttf",
+          "bytes": 154308,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/Jura-Medium.ttf",
+          "bytes": 154488,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/Jura-OFL.txt",
+          "bytes": 4380,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/LibreBaskerville-OFL.txt",
+          "bytes": 4449,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/LibreBaskerville-Regular.ttf",
+          "bytes": 147584,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/Lora-Bold.ttf",
+          "bytes": 133828,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/Lora-BoldItalic.ttf",
+          "bytes": 140332,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/Lora-Italic.ttf",
+          "bytes": 139328,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/Lora-OFL.txt",
+          "bytes": 4423,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/Lora-Regular.ttf",
+          "bytes": 133888,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/NationalPark-Bold.ttf",
+          "bytes": 79208,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/NationalPark-OFL.txt",
+          "bytes": 4399,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/NationalPark-Regular.ttf",
+          "bytes": 76424,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/NothingYouCouldDo-OFL.txt",
+          "bytes": 4363,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/NothingYouCouldDo-Regular.ttf",
+          "bytes": 32020,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/Outfit-Bold.ttf",
+          "bytes": 55392,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/Outfit-OFL.txt",
+          "bytes": 4389,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/Outfit-Regular.ttf",
+          "bytes": 54912,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/PixelifySans-Medium.ttf",
+          "bytes": 51072,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/PixelifySans-OFL.txt",
+          "bytes": 4395,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/PoiretOne-OFL.txt",
+          "bytes": 4366,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/PoiretOne-Regular.ttf",
+          "bytes": 45244,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/RedHatMono-Bold.ttf",
+          "bytes": 34420,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/RedHatMono-OFL.txt",
+          "bytes": 4394,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/RedHatMono-Regular.ttf",
+          "bytes": 34488,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/Silkscreen-OFL.txt",
+          "bytes": 4394,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/Silkscreen-Regular.ttf",
+          "bytes": 31960,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/SmoochSans-Medium.ttf",
+          "bytes": 59704,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/SmoochSans-OFL.txt",
+          "bytes": 4396,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/Tektur-Medium.ttf",
+          "bytes": 76248,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/Tektur-OFL.txt",
+          "bytes": 4385,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/Tektur-Regular.ttf",
+          "bytes": 75604,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/WorkSans-Bold.ttf",
+          "bytes": 191304,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/WorkSans-BoldItalic.ttf",
+          "bytes": 175772,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/WorkSans-Italic.ttf",
+          "bytes": 174280,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/WorkSans-OFL.txt",
+          "bytes": 4397,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/WorkSans-Regular.ttf",
+          "bytes": 188916,
+          "kind": "asset"
+        },
+        {
+          "path": "canvas-fonts/YoungSerif-OFL.txt",
+          "bytes": 4398,
+          "kind": "data"
+        },
+        {
+          "path": "canvas-fonts/YoungSerif-Regular.ttf",
+          "bytes": 105136,
+          "kind": "asset"
+        }
+      ],
+      "bytes": 5554003,
+      "treeHash": "b958beb4e89a524215b7a5b5f2aa3e0d8b49ba516b74b5fcd704b1d48addad67",
+      "safety": {
+        "level": "low",
+        "scannedFiles": 29,
+        "codeFiles": 0,
+        "findings": [
+          {
+            "severity": "info",
+            "file": "LICENSE.txt",
+            "line": 4,
+            "match": "http://www.apache.org/licenses/",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "LICENSE.txt",
+            "line": 196,
+            "match": "http://www.apache.org/licenses/LICENSE-2.0",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/ArsenalSC-OFL.txt",
+            "line": 5,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/BigShoulders-OFL.txt",
+            "line": 1,
+            "match": "Copyright 2019 The Big Shoulders Project Authors (https://github.com/xotypeco/big_shoulders)",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/BigShoulders-OFL.txt",
+            "line": 5,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/Boldonse-OFL.txt",
+            "line": 1,
+            "match": "Copyright 2024 The Boldonse Project Authors (https://github.com/googlefonts/boldonse)",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/Boldonse-OFL.txt",
+            "line": 5,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/BricolageGrotesque-OFL.txt",
+            "line": 1,
+            "match": "Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/BricolageGrotesque-OFL.txt",
+            "line": 5,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/CrimsonPro-OFL.txt",
+            "line": 1,
+            "match": "Copyright 2018 The Crimson Pro Project Authors (https://github.com/Fonthausen/CrimsonPro)",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/CrimsonPro-OFL.txt",
+            "line": 5,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/DMMono-OFL.txt",
+            "line": 1,
+            "match": "Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/DMMono-OFL.txt",
+            "line": 5,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/EricaOne-OFL.txt",
+            "line": 6,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/GeistMono-OFL.txt",
+            "line": 1,
+            "match": "Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/GeistMono-OFL.txt",
+            "line": 5,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/Gloock-OFL.txt",
+            "line": 1,
+            "match": "Copyright 2022 The Gloock Project Authors (https://github.com/duartp/gloock)",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/Gloock-OFL.txt",
+            "line": 5,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/IBMPlexMono-OFL.txt",
+            "line": 5,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/InstrumentSans-OFL.txt",
+            "line": 1,
+            "match": "Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/InstrumentSans-OFL.txt",
+            "line": 5,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/Italiana-OFL.txt",
+            "line": 5,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/JetBrainsMono-OFL.txt",
+            "line": 1,
+            "match": "Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/JetBrainsMono-OFL.txt",
+            "line": 5,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/Jura-OFL.txt",
+            "line": 1,
+            "match": "Copyright 2019 The Jura Project Authors (https://github.com/ossobuffo/jura)",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/Jura-OFL.txt",
+            "line": 5,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/LibreBaskerville-OFL.txt",
+            "line": 1,
+            "match": "Copyright 2012 The Libre Baskerville Project Authors (https://github.com/impallari/Libre-Baskerville) with Reserved Font Name Libre Baskerville.",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/LibreBaskerville-OFL.txt",
+            "line": 5,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/Lora-OFL.txt",
+            "line": 1,
+            "match": "Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name \"Lora\".",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/Lora-OFL.txt",
+            "line": 5,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/NationalPark-OFL.txt",
+            "line": 1,
+            "match": "Copyright 2025 The National Park Project Authors (https://github.com/benhoepner/National-Park)",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/NationalPark-OFL.txt",
+            "line": 5,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/NothingYouCouldDo-OFL.txt",
+            "line": 5,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/Outfit-OFL.txt",
+            "line": 1,
+            "match": "Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/Outfit-OFL.txt",
+            "line": 5,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/PixelifySans-OFL.txt",
+            "line": 1,
+            "match": "Copyright 2021 The Pixelify Sans Project Authors (https://github.com/eifetx/Pixelify-Sans)",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/PixelifySans-OFL.txt",
+            "line": 5,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/PoiretOne-OFL.txt",
+            "line": 5,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/RedHatMono-OFL.txt",
+            "line": 1,
+            "match": "Copyright 2024 The Red Hat Project Authors (https://github.com/RedHatOfficial/RedHatFont)",
+            "note": "References a URL."
+          },
+          {
+            "severity": "info",
+            "file": "canvas-fonts/RedHatMono-OFL.txt",
+            "line": 5,
+            "match": "https://openfontlicense.org",
+            "note": "References a URL."
+          }
+        ]
+      },
+      "invocation": "auto",
+      "profileIds": [
+        "design"
+      ],
+      "requiresResolved": [],
+      "installCommand": "pnpm agent-skills install canvas-design --agent all --global"
     }
   ]
 }

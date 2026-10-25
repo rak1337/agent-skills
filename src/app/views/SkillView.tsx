@@ -214,7 +214,6 @@ export function SkillView() {
                 <h2 className="text-[1rem] font-semibold">Source</h2>
                 <div className="mt-2">
                   <Detail label="Repository">{skill.source.repo}</Detail>
-                  <Detail label="Author">{skill.source.author}</Detail>
                   <Detail label="Path">{skill.sourcePath}</Detail>
                   <Detail label="Commit">{skill.source.commit}</Detail>
                   <Detail label="License">{skill.source.license}</Detail>

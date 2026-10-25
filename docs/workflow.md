@@ -9,7 +9,7 @@ tells an agent which skill to reach for, and when to stop.
 ./bin/agent-skills install --profile workflow --global
 ```
 
-The pack includes the 13 skills the loop uses. The workflow itself is a repo-local skill at
+The pack includes the 14 skills the loop uses. The workflow itself is a repo-local skill at
 `.agents/skills/agent-skills-workflow/SKILL.md` and is symlinked into `.claude/skills`.
 
 ## The loop
