@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "think",
+      "number": "01",
+      "name": "Think",
+      "tagline": "Frame the work before the work.",
+      "description": "Alignment, quality bars, specs, and planning. The skills that stop an agent from building the wrong thing quickly.",
+      "accent": "cobalt"
+    },
+    {
+      "id": "build",
+      "number": "02",
+      "name": "Build",
+      "tagline": "Make the change, prove the change.",
+      "description": "Implementation, tests, debugging, architecture, and API design. The daily engineering core.",
+      "accent": "ink"
+    },
+    {
+      "id": "review",
+      "number": "03",
+      "name": "Review",
+      "tagline": "Find the problem before a user does.",
+      "description": "Code review, simplification, security, performance, and interface audits. Independent passes with a real bar.",
+      "accent": "vermillion"
+    },
+    {
+      "id": "craft",
+      "number": "04",
+      "name": "Craft",
+      "tagline": "Make it feel inevitable.",
+      "description": "Visual direction, motion, mobile behavior, and the details that separate a working interface from a good one.",
+      "accent": "saffron"
+    },
+    {
+      "id": "communicate",
+      "number": "05",
+      "name": "Communicate",
+      "tagline": "Leave a trail a human can read.",
+      "description": "Writing, explanation, decision records, handoffs, and evidence. The output after the code.",
+      "accent": "moss"
+    },
+    {
+      "id": "ship",
+      "number": "06",
+      "name": "Ship",
+      "tagline": "From branch to merge-ready.",
+      "description": "Git hygiene, pull requests, CI babysitting, and multi-model consensus review.",
+      "accent": "plum"
+    },
+    {
+      "id": "systems",
+      "number": "07",
+      "name": "Systems",
+      "tagline": "See the whole machine.",
+      "description": "Diagrams, browser automation, MCP servers, security audits, and reverse engineering.",
+      "accent": "teal"
+    },
+    {
+      "id": "meta",
+      "number": "08",
+      "name": "Meta",
+      "tagline": "Improve the workshop itself.",
+      "description": "Discovery, skill authoring, and turning session corrections into durable instructions.",
+      "accent": "slate"
+    }
+  ]
+}

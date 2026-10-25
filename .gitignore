@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.cache/
+.skillfoundry/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+/tmp/

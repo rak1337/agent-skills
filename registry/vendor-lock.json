@@ -1,0 +1,472 @@
+{
+  "generatedAt": "2026-10-25T17:04:56.683Z",
+  "sources": [
+    {
+      "id": "mattpocock",
+      "repo": "mattpocock/skills",
+      "commit": "5beb35b",
+      "license": "MIT"
+    },
+    {
+      "id": "addyosmani",
+      "repo": "addyosmani/agent-skills",
+      "commit": "aeac41d",
+      "license": "MIT"
+    },
+    {
+      "id": "emilkowalski",
+      "repo": "emilkowalski/skills",
+      "commit": "2d22863",
+      "license": "MIT"
+    },
+    {
+      "id": "pstack",
+      "repo": "backnotprop/pstack",
+      "commit": "18b6c36",
+      "license": "MIT"
+    },
+    {
+      "id": "poteto-how",
+      "repo": "poteto/how",
+      "commit": "b1ef429",
+      "license": "MIT"
+    },
+    {
+      "id": "vercel-labs",
+      "repo": "vercel-labs/agent-skills",
+      "commit": "063bee9",
+      "license": "MIT"
+    },
+    {
+      "id": "vercel-labs-browser",
+      "repo": "vercel-labs/agent-browser",
+      "commit": "372ac5c",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "vercel-labs-skills",
+      "repo": "vercel-labs/skills",
+      "commit": "a80e4c9",
+      "license": "MIT"
+    },
+    {
+      "id": "anthropic",
+      "repo": "anthropics/skills",
+      "commit": "dbd4588",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "archify",
+      "repo": "tt-a1i/archify",
+      "commit": "81c6be8",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "t3dotgg",
+      "repo": "t3dotgg/tstack",
+      "commit": "7de017b",
+      "license": "MIT"
+    },
+    {
+      "id": "cloudflare",
+      "repo": "cloudflare/security-audit-skill",
+      "commit": "c1c8a8c",
+      "license": "MIT"
+    },
+    {
+      "id": "rea",
+      "repo": "morluto/rea",
+      "commit": "ff6d96b",
+      "license": "MIT"
+    }
+  ],
+  "skills": [
+    {
+      "id": "grilling",
+      "source": "mattpocock",
+      "path": "skills/productivity/grilling",
+      "treeHash": "84ca0320c5fa81a1261d6d1d4c120ada9dea80f856a2c2565404f7125a809b86",
+      "bytes": 2162,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "constraint-driven-development",
+      "source": "addyosmani",
+      "path": "skills/constraint-driven-development",
+      "treeHash": "8f7291f4192e19852757137c778930fc3ab109718dac9d68eda32a44b6b59539",
+      "bytes": 31689,
+      "files": 2,
+      "safety": "review"
+    },
+    {
+      "id": "spec-driven-development",
+      "source": "addyosmani",
+      "path": "skills/spec-driven-development",
+      "treeHash": "3dfd09ad332308113a5a400ce059ec2362fd4fca4db863a85e00644ba198f106",
+      "bytes": 13096,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "planning-and-task-breakdown",
+      "source": "addyosmani",
+      "path": "skills/planning-and-task-breakdown",
+      "treeHash": "34768342dbf3b84e2440fc8dd11fed23f099c605fdfd7edf57317ec9159ce82d",
+      "bytes": 10564,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "tdd",
+      "source": "mattpocock",
+      "path": "skills/engineering/tdd",
+      "treeHash": "aaed5857190bc8088332725c9c8deecf560744f6f7ef0bdfccf4bdf3fe678c16",
+      "bytes": 7411,
+      "files": 4,
+      "safety": "review"
+    },
+    {
+      "id": "incremental-implementation",
+      "source": "addyosmani",
+      "path": "skills/incremental-implementation",
+      "treeHash": "037857b2d81c5e709cccafa850d8a394f3d6441407cd77bf9c18548847a9dab5",
+      "bytes": 9629,
+      "files": 1,
+      "safety": "review"
+    },
+    {
+      "id": "diagnosing-bugs",
+      "source": "mattpocock",
+      "path": "skills/engineering/diagnosing-bugs",
+      "treeHash": "29faf0d352422aa58beb0ce4666a49bdfdd5d2cc065c9dfe9be7b7e89fbdf584",
+      "bytes": 10083,
+      "files": 3,
+      "safety": "review"
+    },
+    {
+      "id": "doubt-driven-development",
+      "source": "addyosmani",
+      "path": "skills/doubt-driven-development",
+      "treeHash": "939cf884cb25b7669e00fa92502b8bb5d9fabcddba050e96c691e380168c6c7f",
+      "bytes": 16647,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "codebase-design",
+      "source": "mattpocock",
+      "path": "skills/engineering/codebase-design",
+      "treeHash": "e91e18258598832efe27af7e3c423ab262c6f8b8ecb6262d8fbb80d626ef0e19",
+      "bytes": 11766,
+      "files": 4,
+      "safety": "low"
+    },
+    {
+      "id": "improve-codebase-architecture",
+      "source": "mattpocock",
+      "path": "skills/engineering/improve-codebase-architecture",
+      "treeHash": "21e81aed6d25a2b16ad0e6b9ec65b398145a110d11fd76951263d13372822e9d",
+      "bytes": 12807,
+      "files": 3,
+      "safety": "low"
+    },
+    {
+      "id": "api-and-interface-design",
+      "source": "addyosmani",
+      "path": "skills/api-and-interface-design",
+      "treeHash": "ea74e4a37025ff30586b6af953f26543ce27eba2d63eed0e5106df459929d0fb",
+      "bytes": 14886,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "domain-modeling",
+      "source": "mattpocock",
+      "path": "skills/engineering/domain-modeling",
+      "treeHash": "18a9314d338b8135e4108d1d31d2fd57ad289cf8bf31d2acd6a6f3053ac22a38",
+      "bytes": 8480,
+      "files": 4,
+      "safety": "low"
+    },
+    {
+      "id": "code-review",
+      "source": "mattpocock",
+      "path": "skills/engineering/code-review",
+      "treeHash": "780be2eef8e387f5d0c07473485cdce4dd2e55c0587f1e96635eb7e929ed1123",
+      "bytes": 6770,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "code-simplification",
+      "source": "addyosmani",
+      "path": "skills/code-simplification",
+      "treeHash": "a6d4aba8358a46634487e1c4b612cd021a41f3227fbe0b131270e2ebaaea8440",
+      "bytes": 13545,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "security-and-hardening",
+      "source": "addyosmani",
+      "path": "skills/security-and-hardening",
+      "treeHash": "b8cd1febebf5d3d29952fb7e3d886227a90c5137ca1e4d8fe78858121aebd940",
+      "bytes": 30595,
+      "files": 2,
+      "safety": "review"
+    },
+    {
+      "id": "performance-optimization",
+      "source": "addyosmani",
+      "path": "skills/performance-optimization",
+      "treeHash": "341feba20dc59f22df9ca539f7a7a07e9bdc5252060fc250fb93f31542fc6c5b",
+      "bytes": 26390,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "web-design-guidelines",
+      "source": "vercel-labs",
+      "path": "skills/web-design-guidelines",
+      "treeHash": "f3bc47f890f42a44db1007ab390709ec368e4b8c089baee6b0007182236ac474",
+      "bytes": 1231,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "emil-design-eng",
+      "source": "emilkowalski",
+      "path": "skills/emil-design-eng",
+      "treeHash": "a993a1e593a9ac53e0c72b319ff4ef273dcfe17569a2da510fab68deb070e273",
+      "bytes": 27123,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "animate",
+      "source": "emilkowalski",
+      "path": "skills/animate",
+      "treeHash": "7e2be075000beecaf857ef67a99bccc26b5fe20ee43a52b53a8db7758f7ad895",
+      "bytes": 19817,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "review-animations",
+      "source": "emilkowalski",
+      "path": "skills/review-animations",
+      "treeHash": "50ba5cd273ab0def08d140fd1329319b23b42bd0165c8f67644c590d3b57bbc6",
+      "bytes": 18208,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "mobile-native",
+      "source": "emilkowalski",
+      "path": "skills/mobile-native",
+      "treeHash": "952dad47a2f9683f93f3afc47bf24b2d4fd11bbca60432667b18d76383fa07b2",
+      "bytes": 16838,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "break-ui",
+      "source": "emilkowalski",
+      "path": "skills/break-ui",
+      "treeHash": "7cfa3cc21210099fa7ab9b2e7968b9f8674cac8f0f495240715f2561b0846883",
+      "bytes": 22648,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "frontend-design",
+      "source": "anthropic",
+      "path": "skills/frontend-design",
+      "treeHash": "7e9c2af00fd5b3144f49ce6fb1b16037b392ab9c2f049423b0b6114d99381ba2",
+      "bytes": 19564,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "react-best-practices",
+      "source": "vercel-labs",
+      "path": "skills/react-best-practices",
+      "treeHash": "e3f2294574b469c7c198373a443a86571012769d0bbeed68854bd55642ec0d7b",
+      "bytes": 230383,
+      "files": 76,
+      "safety": "low"
+    },
+    {
+      "id": "unslop",
+      "source": "pstack",
+      "path": "skills/unslop",
+      "treeHash": "e7713c9212c094596766638b2faf63036b26cfa2fb485802eb9e954ffacde372",
+      "bytes": 5827,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "how",
+      "source": "poteto-how",
+      "path": "skills/how",
+      "treeHash": "fe109af47f6331bcdaa040ca35dd0ecd1e227348b44bf55219248135e7e40d1d",
+      "bytes": 19052,
+      "files": 5,
+      "safety": "low"
+    },
+    {
+      "id": "show-me-your-work",
+      "source": "pstack",
+      "path": "skills/show-me-your-work",
+      "treeHash": "4054ff8b563c32006a582d184c9b305ede938d4ea45e18383202519343d1258e",
+      "bytes": 8270,
+      "files": 3,
+      "safety": "review"
+    },
+    {
+      "id": "writing-for-agents",
+      "source": "mattpocock",
+      "path": "skills/productivity/writing-for-agents",
+      "treeHash": "dc53f07d1f662137317789b9b5d74cfcc26dbcfc15038a7faf676c844d8638e8",
+      "bytes": 13617,
+      "files": 3,
+      "safety": "low"
+    },
+    {
+      "id": "documentation-and-adrs",
+      "source": "addyosmani",
+      "path": "skills/documentation-and-adrs",
+      "treeHash": "7e0166ce8935fa8a13c22b1c463d4f1a816c539077406eb4c03f9909b96b8545",
+      "bytes": 10910,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "handoff",
+      "source": "mattpocock",
+      "path": "skills/productivity/handoff",
+      "treeHash": "77c2607c751b7c522e0208ab113ba4949f8267610d6061323c7ccd3ace21d7da",
+      "bytes": 1081,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "git-workflow-and-versioning",
+      "source": "addyosmani",
+      "path": "skills/git-workflow-and-versioning",
+      "treeHash": "ecb9743ef86c45d117033f78b64f71bfe631d5a8e8e7198b7ac083fd91af7062",
+      "bytes": 14141,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "file-pr",
+      "source": "t3dotgg",
+      "path": "skills/file-pr",
+      "treeHash": "a9bd9b4848e6ae0999f8a125504de70af68e336a9c8437112bc9fbbca9a88e55",
+      "bytes": 2269,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "babysit-pr",
+      "source": "t3dotgg",
+      "path": "skills/babysit-pr",
+      "treeHash": "fe72d9cd46c12bd04ba9e72b97c0f5ada53060641f892b0ed1062981db33f470",
+      "bytes": 30023,
+      "files": 2,
+      "safety": "review"
+    },
+    {
+      "id": "leaving-pr-comments",
+      "source": "t3dotgg",
+      "path": "skills/leaving-pr-comments",
+      "treeHash": "73f0aa350b38801011b3103d319d532a8334e38a87994f64e4b69a94e9c64f79",
+      "bytes": 1798,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "council",
+      "source": "t3dotgg",
+      "path": "skills/council",
+      "treeHash": "e71eb254da151f5cf5e39ac9ea64f8009a90a50613f45571a1ff29c298cd44c4",
+      "bytes": 1875,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "archify",
+      "source": "archify",
+      "path": "archify",
+      "treeHash": "bc0b5507b0b363e6d22adad6f7b031bc3a39d38ed727ce54c16de4b39f7deeb6",
+      "bytes": 18147415,
+      "files": 206,
+      "safety": "review"
+    },
+    {
+      "id": "agent-browser",
+      "source": "vercel-labs-browser",
+      "path": "skills/agent-browser",
+      "treeHash": "80161e6836b3b40f4e83730a290deb40ac14d877d38c97ad5f6d71be37ce74c3",
+      "bytes": 3457,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "mcp-builder",
+      "source": "anthropic",
+      "path": "skills/mcp-builder",
+      "treeHash": "5a904ea67e691bc7454cc2a631f24a52f3a95f397d76862cdfc6a9370d79363d",
+      "bytes": 121756,
+      "files": 10,
+      "safety": "review"
+    },
+    {
+      "id": "security-audit",
+      "source": "cloudflare",
+      "path": "skills/security-audit",
+      "treeHash": "c7970d862af9b8bfd7601f31db6d3ea638c6e833f2f8bcf81293bcdb36f3f6f4",
+      "bytes": 314670,
+      "files": 20,
+      "safety": "review"
+    },
+    {
+      "id": "rea",
+      "source": "rea",
+      "path": ".agents/skills/reverse-engineer-anything",
+      "treeHash": "17387ca61cd852edf0ccaefcda5df8435e627a0d0e319f4bf7767a0d18e9d326",
+      "bytes": 139970,
+      "files": 8,
+      "safety": "low"
+    },
+    {
+      "id": "find-skills",
+      "source": "vercel-labs-skills",
+      "path": "skills/find-skills",
+      "treeHash": "b146008599c31057cef1c145774cea5d5afb30e8f43fa802e47a4b461419aaaf",
+      "bytes": 5472,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "skill-creator",
+      "source": "anthropic",
+      "path": "skills/skill-creator",
+      "treeHash": "4557d54c524c67984e4bab23fa436e90196292ae8df4d2093f0ce0e6951bfc1c",
+      "bytes": 224992,
+      "files": 18,
+      "safety": "review"
+    },
+    {
+      "id": "reflect",
+      "source": "pstack",
+      "path": "skills/reflect",
+      "treeHash": "6e6f1de19593b453616cef690f4676612a4bbc837be1c7872f2616b589bf041d",
+      "bytes": 23125,
+      "files": 5,
+      "safety": "low"
+    }
+  ]
+}

@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-10-25T16:52:30.752Z",
+  "mode": "check",
+  "sources": [
+    {
+      "id": "mattpocock",
+      "repo": "mattpocock/skills",
+      "pinned": "5beb35b",
+      "upstream": "5beb35b040e3de97e54fa9e386d7e42d15c295c2",
+      "status": "current",
+      "archived": false,
+      "pushedAt": "2026-10-22T09:35:28Z",
+      "stars": 303039,
+      "skills": [
+        {
+          "id": "grilling",
+          "source": "mattpocock",
+          "path": "skills/productivity/grilling",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "tdd",
+          "source": "mattpocock",
+          "path": "skills/engineering/tdd",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "diagnosing-bugs",
+          "source": "mattpocock",
+          "path": "skills/engineering/diagnosing-bugs",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "codebase-design",
+          "source": "mattpocock",
+          "path": "skills/engineering/codebase-design",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "improve-codebase-architecture",
+          "source": "mattpocock",
+          "path": "skills/engineering/improve-codebase-architecture",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "domain-modeling",
+          "source": "mattpocock",
+          "path": "skills/engineering/domain-modeling",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "code-review",
+          "source": "mattpocock",
+          "path": "skills/engineering/code-review",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "writing-for-agents",
+          "source": "mattpocock",
+          "path": "skills/productivity/writing-for-agents",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "handoff",
+          "source": "mattpocock",
+          "path": "skills/productivity/handoff",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "addyosmani",
+      "repo": "addyosmani/agent-skills",
+      "pinned": "aeac41d",
+      "upstream": "aeac41d4d005999432bb7312f7ff06383a91d59d",
+      "status": "current",
+      "archived": false,
+      "pushedAt": "2026-10-13T20:24:07Z",
+      "stars": 110412,
+      "skills": [
+        {
+          "id": "constraint-driven-development",
+          "source": "addyosmani",
+          "path": "skills/constraint-driven-development",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "spec-driven-development",
+          "source": "addyosmani",
+          "path": "skills/spec-driven-development",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "planning-and-task-breakdown",
+          "source": "addyosmani",
+          "path": "skills/planning-and-task-breakdown",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "incremental-implementation",
+          "source": "addyosmani",
+          "path": "skills/incremental-implementation",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "doubt-driven-development",
+          "source": "addyosmani",
+          "path": "skills/doubt-driven-development",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "api-and-interface-design",
+          "source": "addyosmani",
+          "path": "skills/api-and-interface-design",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "code-simplification",
+          "source": "addyosmani",
+          "path": "skills/code-simplification",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "security-and-hardening",
+          "source": "addyosmani",
+          "path": "skills/security-and-hardening",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "performance-optimization",
+          "source": "addyosmani",
+          "path": "skills/performance-optimization",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "documentation-and-adrs",
+          "source": "addyosmani",
+          "path": "skills/documentation-and-adrs",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "git-workflow-and-versioning",
+          "source": "addyosmani",
+          "path": "skills/git-workflow-and-versioning",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "emilkowalski",
+      "repo": "emilkowalski/skills",
+      "pinned": "2d22863",
+      "upstream": "2d228630ba1446365f614a108cb8252f1feda202",
+      "status": "current",
+      "archived": false,
+      "pushedAt": "2026-10-11T13:58:36Z",
+      "stars": 49563,
+      "skills": [
+        {
+          "id": "emil-design-eng",
+          "source": "emilkowalski",
+          "path": "skills/emil-design-eng",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "animate",
+          "source": "emilkowalski",
+          "path": "skills/animate",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "review-animations",
+          "source": "emilkowalski",
+          "path": "skills/review-animations",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "mobile-native",
+          "source": "emilkowalski",
+          "path": "skills/mobile-native",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "break-ui",
+          "source": "emilkowalski",
+          "path": "skills/break-ui",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "pstack",
+      "repo": "backnotprop/pstack",
+      "pinned": "18b6c36",
+      "upstream": "18b6c36e6e201b110acc62472de987416ac4e23b",
+      "status": "current",
+      "archived": false,
+      "pushedAt": "2026-10-24T01:03:10Z",
+      "stars": 2770,
+      "skills": [
+        {
+          "id": "unslop",
+          "source": "pstack",
+          "path": "skills/unslop",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "show-me-your-work",
+          "source": "pstack",
+          "path": "skills/show-me-your-work",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "reflect",
+          "source": "pstack",
+          "path": "skills/reflect",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "poteto-how",
+      "repo": "poteto/how",
+      "pinned": "b1ef429",
+      "upstream": "b1ef42969ea7a2bb50aa26c2480274828a0385e7",
+      "status": "current",
+      "archived": false,
+      "pushedAt": "2026-04-14T22:14:28Z",
+      "stars": 925,
+      "skills": [
+        {
+          "id": "how",
+          "source": "poteto-how",
+          "path": "skills/how",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "vercel-labs",
+      "repo": "vercel-labs/agent-skills",
+      "pinned": "063bee9",
+      "upstream": "063bee94c3f4df8453406c830b0a7df0f2860278",
+      "status": "current",
+      "archived": false,
+      "pushedAt": "2026-10-14T17:58:45Z",
+      "stars": 33000,
+      "skills": [
+        {
+          "id": "web-design-guidelines",
+          "source": "vercel-labs",
+          "path": "skills/web-design-guidelines",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "react-best-practices",
+          "source": "vercel-labs",
+          "path": "skills/react-best-practices",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "vercel-labs-browser",
+      "repo": "vercel-labs/agent-browser",
+      "pinned": "372ac5c",
+      "upstream": "372ac5ce20fab885dbf45ee0c9d510ec8c3b6fdb",
+      "status": "current",
+      "archived": false,
+      "pushedAt": "2026-10-25T00:08:52Z",
+      "stars": 44571,
+      "skills": [
+        {
+          "id": "agent-browser",
+          "source": "vercel-labs-browser",
+          "path": "skills/agent-browser",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "vercel-labs-skills",
+      "repo": "vercel-labs/skills",
+      "pinned": "a80e4c9",
+      "upstream": "a80e4c9d12d607631249d4d7d059f835d4b2f13a",
+      "status": "current",
+      "archived": false,
+      "pushedAt": "2026-10-19T20:34:22Z",
+      "stars": 36500,
+      "skills": [
+        {
+          "id": "find-skills",
+          "source": "vercel-labs-skills",
+          "path": "skills/find-skills",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "anthropic",
+      "repo": "anthropics/skills",
+      "pinned": "dbd4588",
+      "upstream": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+      "status": "current",
+      "archived": false,
+      "pushedAt": "2026-10-09T18:45:52Z",
+      "stars": 183699,
+      "skills": [
+        {
+          "id": "frontend-design",
+          "source": "anthropic",
+          "path": "skills/frontend-design",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "mcp-builder",
+          "source": "anthropic",
+          "path": "skills/mcp-builder",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "skill-creator",
+          "source": "anthropic",
+          "path": "skills/skill-creator",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "archify",
+      "repo": "tt-a1i/archify",
+      "pinned": "81c6be8",
+      "upstream": "81c6be8d87090670c45d08a8f97f9d29c5af0bec",
+      "status": "current",
+      "archived": false,
+      "pushedAt": "2026-10-25T15:52:40Z",
+      "stars": 89064,
+      "skills": [
+        {
+          "id": "archify",
+          "source": "archify",
+          "path": "archify",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "t3dotgg",
+      "repo": "t3dotgg/tstack",
+      "pinned": "7de017b",
+      "upstream": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "status": "current",
+      "archived": false,
+      "pushedAt": "2026-10-25T02:25:51Z",
+      "stars": 47,
+      "skills": [
+        {
+          "id": "file-pr",
+          "source": "t3dotgg",
+          "path": "skills/file-pr",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "babysit-pr",
+          "source": "t3dotgg",
+          "path": "skills/babysit-pr",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "leaving-pr-comments",
+          "source": "t3dotgg",
+          "path": "skills/leaving-pr-comments",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "council",
+          "source": "t3dotgg",
+          "path": "skills/council",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "repo": "cloudflare/security-audit-skill",
+      "pinned": "c1c8a8c",
+      "upstream": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+      "status": "current",
+      "archived": false,
+      "pushedAt": "2026-09-14T19:29:02Z",
+      "stars": 46285,
+      "skills": [
+        {
+          "id": "security-audit",
+          "source": "cloudflare",
+          "path": "skills/security-audit",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "rea",
+      "repo": "morluto/rea",
+      "pinned": "ff6d96b",
+      "upstream": "ff6d96bce8c54dc8f0e2184bfcb397d99506dae2",
+      "status": "current",
+      "archived": false,
+      "pushedAt": "2026-10-25T16:51:37Z",
+      "stars": 383040,
+      "skills": [
+        {
+          "id": "rea",
+          "source": "rea",
+          "path": ".agents/skills/reverse-engineer-anything",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "checked": 13,
+    "current": 13,
+    "behind": 0,
+    "errors": 0,
+    "skillsChanged": 0,
+    "deprecationCandidates": 0
+  },
+  "applied": [],
+  "notes": []
+}

@@ -1,0 +1,140 @@
+export type Tier = "core" | "recommended" | "specialist" | "reference";
+export type SkillStatus = "active" | "watch" | "deprecated" | "archived";
+export type CategoryId =
+  | "think"
+  | "build"
+  | "review"
+  | "craft"
+  | "communicate"
+  | "ship"
+  | "systems"
+  | "meta";
+
+export interface SourceRef {
+  id: string;
+  path: string;
+}
+
+export interface Source {
+  id: string;
+  repo: string;
+  url: string;
+  author: string;
+  license: string;
+  licensePath: string;
+  commit: string;
+  defaultBranch: string;
+  whyTrust: string;
+  homepage: string;
+}
+
+export interface SkillEntry {
+  id: string;
+  name: string;
+  summary: string;
+  why: string;
+  useWhen: string[];
+  notFor: string;
+  category: CategoryId;
+  tier: Tier;
+  source: SourceRef;
+  requires: string[];
+  pairsWith: string[];
+  profiles: string[];
+  tags: string[];
+  signal?: string;
+  setup?: string;
+  upstreamName?: string;
+  invocation?: "auto" | "manual";
+  addedAt: string;
+  lastReviewed: string;
+  status: SkillStatus;
+  replacement?: string;
+  deprecationReason?: string;
+}
+
+export interface Category {
+  id: CategoryId;
+  number: string;
+  name: string;
+  tagline: string;
+  description: string;
+  accent: string;
+}
+
+export interface Profile {
+  id: string;
+  name: string;
+  shorthand: string;
+  description: string;
+  useWhen: string;
+  skills: string[];
+}
+
+export interface SkillFile {
+  path: string;
+  bytes: number;
+  kind: "markdown" | "code" | "data" | "asset";
+}
+
+export interface SafetyFinding {
+  severity: "high" | "medium" | "info";
+  file: string;
+  line: number;
+  match: string;
+  note: string;
+}
+
+export interface SafetyReport {
+  level: "low" | "review" | "high";
+  scannedFiles: number;
+  codeFiles: number;
+  findings: SafetyFinding[];
+}
+
+export interface CatalogSkill extends Omit<SkillEntry, "source" | "profiles"> {
+  source: Source;
+  sourcePath: string;
+  description: string;
+  body: string;
+  content: string;
+  frontmatter: Record<string, unknown>;
+  files: SkillFile[];
+  bytes: number;
+  treeHash: string;
+  safety: SafetyReport;
+  invocation: "auto" | "manual";
+  profileIds: string[];
+  requiresResolved: string[];
+  installCommand: string;
+}
+
+export interface CatalogStats {
+  total: number;
+  active: number;
+  deprecated: number;
+  defaultCount: number;
+  categoryCounts: Record<string, number>;
+  tierCounts: Record<Tier, number>;
+  sourceCount: number;
+  bytes: number;
+  manualCount: number;
+  safety: { low: number; review: number; high: number };
+}
+
+export interface Catalog {
+  generatedAt: string;
+  stats: CatalogStats;
+  categories: Category[];
+  profiles: Profile[];
+  sources: Source[];
+  skills: CatalogSkill[];
+}
+
+export interface Registry {
+  skills: SkillEntry[];
+  sources: Source[];
+  categories: Category[];
+  profiles: Profile[];
+  root: string;
+}

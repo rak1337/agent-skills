@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-10-25",
+  "sources": [
+    {
+      "id": "mattpocock",
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "author": "Matt Pocock",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "commit": "5beb35b",
+      "defaultBranch": "main",
+      "whyTrust": "Small, composable engineering skills from a full-time TypeScript educator; the most-installed independent skill pack on skills.sh.",
+      "homepage": "https://www.aihero.dev/skills-newsletter"
+    },
+    {
+      "id": "addyosmani",
+      "repo": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "author": "Addy Osmani",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "commit": "aeac41d",
+      "defaultBranch": "main",
+      "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates, maintained by a Google engineering leader.",
+      "homepage": "https://addyosmani.com"
+    },
+    {
+      "id": "emilkowalski",
+      "repo": "emilkowalski/skills",
+      "url": "https://github.com/emilkowalski/skills",
+      "author": "Emil Kowalski",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "commit": "2d22863",
+      "defaultBranch": "main",
+      "whyTrust": "Design-engineering judgment from Vercel and Linear, encoded as concrete motion and interface rules rather than taste adjectives.",
+      "homepage": "https://emilkowal.ski"
+    },
+    {
+      "id": "pstack",
+      "repo": "backnotprop/pstack",
+      "url": "https://github.com/backnotprop/pstack",
+      "author": "Lauren Tan (poteto), mirrored from cursor/plugins",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "commit": "18b6c36",
+      "defaultBranch": "main",
+      "whyTrust": "Lauren Tan's daily engineering stack from Meta, Netflix, and Cursor, ported to plain Agent Skills; unusually strong on evidence and prose quality.",
+      "homepage": "https://x.com/poteto"
+    },
+    {
+      "id": "poteto-how",
+      "repo": "poteto/how",
+      "url": "https://github.com/poteto/how",
+      "author": "Lauren Tan (poteto)",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "commit": "b1ef429",
+      "defaultBranch": "main",
+      "whyTrust": "A focused, portable architecture-explanation skill with parallel exploration and critique modes.",
+      "homepage": "https://x.com/poteto"
+    },
+    {
+      "id": "vercel-labs",
+      "repo": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "author": "Vercel Labs",
+      "license": "MIT",
+      "licensePath": "README.md",
+      "commit": "063bee9",
+      "defaultBranch": "main",
+      "whyTrust": "First-party React, Next.js, web interface, and deployment guidance from the team that builds the framework.",
+      "homepage": "https://skills.sh/vercel-labs/agent-skills"
+    },
+    {
+      "id": "vercel-labs-browser",
+      "repo": "vercel-labs/agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "author": "Vercel Labs",
+      "license": "Apache-2.0",
+      "licensePath": "LICENSE",
+      "commit": "372ac5c",
+      "defaultBranch": "main",
+      "whyTrust": "A Rust browser CLI built for agents, with accessibility-tree snapshots and no Playwright dependency; the #3 most-installed skill on skills.sh.",
+      "homepage": "https://agent-browser.dev"
+    },
+    {
+      "id": "vercel-labs-skills",
+      "repo": "vercel-labs/skills",
+      "url": "https://github.com/vercel-labs/skills",
+      "author": "Vercel Labs",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "commit": "a80e4c9",
+      "defaultBranch": "main",
+      "whyTrust": "The reference CLI and discovery skill for the open Agent Skills ecosystem.",
+      "homepage": "https://skills.sh"
+    },
+    {
+      "id": "anthropic",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "licensePath": "skills/frontend-design/LICENSE.txt",
+      "commit": "dbd4588",
+      "defaultBranch": "main",
+      "whyTrust": "First-party skills from the team that originated the Agent Skills format, including design, MCP, and skill-authoring guidance.",
+      "homepage": "https://www.anthropic.com"
+    },
+    {
+      "id": "archify",
+      "repo": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "author": "tt-a1i",
+      "license": "Apache-2.0",
+      "licensePath": "LICENSE",
+      "commit": "81c6be8",
+      "defaultBranch": "main",
+      "whyTrust": "Typed diagram IR with validation and a standalone HTML renderer, not a Mermaid wrapper; 130K+ installs on skills.sh.",
+      "homepage": "https://archify.si"
+    },
+    {
+      "id": "t3dotgg",
+      "repo": "t3dotgg/tstack",
+      "url": "https://github.com/t3dotgg/tstack",
+      "author": "Theo Browne",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "commit": "7de017b",
+      "defaultBranch": "main",
+      "whyTrust": "Practical PR and multi-model review workflows used daily by a high-volume open-source maintainer.",
+      "homepage": "https://t3.gg"
+    },
+    {
+      "id": "cloudflare",
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "author": "Cloudflare",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "commit": "c1c8a8c",
+      "defaultBranch": "main",
+      "whyTrust": "A deep, first-party security review guide covering services, APIs, CLIs, libraries, and daemons.",
+      "homepage": "https://blog.cloudflare.com"
+    },
+    {
+      "id": "rea",
+      "repo": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "author": "morluto",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "commit": "ff6d96b",
+      "defaultBranch": "main",
+      "whyTrust": "An evidence-first reverse-engineering MCP that spans binaries, Electron, .NET, Android, and runtime behavior.",
+      "homepage": "https://rea.tools"
+    }
+  ]
+}

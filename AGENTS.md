@@ -1,0 +1,89 @@
+# AGENTS.md
+
+This repository is a curated skill library with a browser UI, a local installer, and a manual
+refresh pipeline. Treat it as a product, not a scrapbook.
+
+## Commands
+
+```bash
+pnpm install
+pnpm catalog:build      # regenerate src/generated/catalog.json and registry/vendor-lock.json
+pnpm dev                # local UI
+pnpm check              # typecheck + vitest + registry validation
+pnpm build              # catalog + static UI
+pnpm screenshot         # desktop, mobile, dark screenshots
+./bin/skf list
+./bin/skf doctor --global
+```
+
+Run `pnpm check` before claiming a change is done. Run `pnpm build` when the catalog or UI changes.
+Run `pnpm screenshot` when a visual change could affect layout.
+
+## Source of truth
+
+- `registry/skills.json`: curated metadata, rationale, profiles, lifecycle state.
+- `registry/sources.json`: upstream repositories, pins, licenses.
+- `registry/categories.json`, `registry/profiles.json`: navigation and loadouts.
+- `vendor/<source>/<skill>/`: vendored upstream content. Do not hand-edit it.
+- `src/generated/catalog.json`: generated. Do not hand-edit it.
+- `reports/latest.json`: last refresh report. Do not fabricate a run.
+
+If metadata and vendor content disagree, the registry wins for display and the vendor wins for the
+skill body. Fix the mismatch at the source, never by editing generated output.
+
+## Hard rules
+
+1. **Never auto-update a skill.** Detection, diff, scan, and report are automatic. Applying a change
+   is a reviewed decision.
+2. **Never execute vendor scripts** while reviewing or testing the catalog. Read them.
+3. **Never add a skill without a source, commit, license, and static scan.**
+4. **Never delete a deprecated skill.** Set `status`, add a `replacement` or `deprecationReason`, and
+   remove it from profiles.
+5. **Never overwrite an unmanaged skill** in an agent directory. The installer skips it.
+6. **Do not add a dependency for a problem the platform already solves.** This is a local-first tool.
+7. **Do not put secrets, tokens, or private repository URLs in the catalog or reports.**
+
+## Adding or changing a skill
+
+1. Add the source to `registry/sources.json` with a full commit and license.
+2. Add the entry to `registry/skills.json`. Write `summary`, `why`, `useWhen`, `notFor`, `pairsWith`,
+   and the tier from evidence. Do not copy marketing copy.
+3. Add the skill folder under `vendor/<source>/<id>/`.
+4. Run `pnpm catalog:build` and `pnpm check`.
+5. Add it to a profile only if it belongs in a loadout. `tier: "core"` means it is in `default`.
+6. If the skill has a setup step, put it in `setup` and show it in the UI.
+
+## Refreshing
+
+Read [`docs/refresh.md`](docs/refresh.md) and [`docs/curation.md`](docs/curation.md) before running a
+refresh. The short version:
+
+```bash
+./bin/skf refresh --check
+# read reports/latest.json and the changed SKILL.md files
+./bin/skf refresh --apply
+pnpm catalog:build
+pnpm check
+```
+
+Never apply a source where a curated path disappeared. Record the deprecation decision instead.
+
+## UI rules
+
+- The UI is an editorial index, not a SaaS dashboard. Use the existing tokens in `src/styles.css`.
+- No purple gradient, no generic glass cards, no all-caps eyebrow on every section, no decorative
+  emoji, no icon soup.
+- Keep the type hierarchy: Bricolage for display, Inter Tight for UI, JetBrains Mono for metadata.
+- Every interactive element needs a visible focus state and an accessible name.
+- Maintain the light and dark themes. The dark feature panels use `--panel`, not `--ink`.
+- Animations are short and purposeful. Respect `prefers-reduced-motion`.
+- Copy should be plain. Run the `unslop` rules over new prose.
+
+## Tests
+
+- Registry tests: counts, default/core invariant, unique IDs, source and license presence.
+- Refresh tests: tree diff added/removed/modified, seed report shape.
+- Safety tests: high-risk script detection, clean markdown.
+- Install tests: dependency expansion, dry-run, symlink creation and removal in a temp directory.
+
+If a test writes to a real agent directory, it is wrong. Use a temp project.

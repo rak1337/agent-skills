@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "profiles": [
+    {
+      "id": "default",
+      "name": "Daily Driver",
+      "shorthand": "12 skills",
+      "description": "The always-on set: align, set a quality bar, build with tests, debug, review, write clearly, keep evidence, design well, draw the system, drive a browser, and find what is missing.",
+      "useWhen": "Every project. This is the set installed when you run the default command.",
+      "skills": [
+        "grilling",
+        "constraint-driven-development",
+        "tdd",
+        "diagnosing-bugs",
+        "doubt-driven-development",
+        "code-review",
+        "emil-design-eng",
+        "unslop",
+        "show-me-your-work",
+        "archify",
+        "agent-browser",
+        "find-skills"
+      ]
+    },
+    {
+      "id": "product",
+      "name": "Product Engineer",
+      "shorthand": "10 skills",
+      "description": "The lifecycle spine for a feature or product: spec, plan, thin slices, tests, review, simplification, hardening, decision records, and clear writing.",
+      "useWhen": "You are shipping a real product change and want the full engineering loop, not just the build step.",
+      "skills": [
+        "constraint-driven-development",
+        "spec-driven-development",
+        "planning-and-task-breakdown",
+        "incremental-implementation",
+        "tdd",
+        "code-review",
+        "code-simplification",
+        "security-and-hardening",
+        "documentation-and-adrs",
+        "unslop"
+      ]
+    },
+    {
+      "id": "architect",
+      "name": "Architect",
+      "shorthand": "9 skills",
+      "description": "Understand the system, name the modules, choose the boundary, explain the flow, and draw the result.",
+      "useWhen": "You are shaping a subsystem, reviewing a boundary, or explaining a system to other people.",
+      "skills": [
+        "grilling",
+        "spec-driven-development",
+        "planning-and-task-breakdown",
+        "codebase-design",
+        "improve-codebase-architecture",
+        "api-and-interface-design",
+        "domain-modeling",
+        "how",
+        "archify"
+      ]
+    },
+    {
+      "id": "design",
+      "name": "Design Engineer",
+      "shorthand": "8 skills",
+      "description": "Visual direction, motion, mobile behavior, edge-case data, accessibility, and React performance. The craft pass.",
+      "useWhen": "You are building or reviewing an interface where feel and finish matter.",
+      "skills": [
+        "emil-design-eng",
+        "animate",
+        "review-animations",
+        "mobile-native",
+        "break-ui",
+        "frontend-design",
+        "web-design-guidelines",
+        "react-best-practices"
+      ]
+    },
+    {
+      "id": "ship",
+      "name": "Ship",
+      "shorthand": "9 skills",
+      "description": "Take a change from working tree to merge-ready: tests, review, risk check, security, commits, PR, CI babysitting, and consensus.",
+      "useWhen": "The code is written and the remaining risk is in review, CI, or the merge process.",
+      "skills": [
+        "tdd",
+        "doubt-driven-development",
+        "code-review",
+        "security-and-hardening",
+        "git-workflow-and-versioning",
+        "file-pr",
+        "babysit-pr",
+        "leaving-pr-comments",
+        "council"
+      ]
+    },
+    {
+      "id": "secure",
+      "name": "Security",
+      "shorthand": "4 skills",
+      "description": "Build-time hardening plus an independent audit, with adversarial review on the decisions that matter.",
+      "useWhen": "You are touching auth, user input, secrets, money, or an external boundary.",
+      "skills": [
+        "doubt-driven-development",
+        "code-review",
+        "security-and-hardening",
+        "security-audit"
+      ]
+    },
+    {
+      "id": "systems",
+      "name": "Systems",
+      "shorthand": "5 skills",
+      "description": "See and test the whole machine: validated diagrams, a browser CLI, MCP servers, independent security audits, and reverse engineering.",
+      "useWhen": "The task is about a running system rather than the code inside one file.",
+      "skills": [
+        "archify",
+        "agent-browser",
+        "mcp-builder",
+        "security-audit",
+        "rea"
+      ]
+    },
+    {
+      "id": "meta",
+      "name": "Meta",
+      "shorthand": "7 skills",
+      "description": "Improve the instruction layer: discovery, authoring, evaluation, handoffs, evidence, and turning corrections into edits.",
+      "useWhen": "You are maintaining this library or tuning how your agents work.",
+      "skills": [
+        "unslop",
+        "writing-for-agents",
+        "handoff",
+        "show-me-your-work",
+        "find-skills",
+        "skill-creator",
+        "reflect"
+      ]
+    }
+  ]
+}

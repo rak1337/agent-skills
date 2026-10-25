@@ -1,0 +1,1620 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-10-25",
+  "skills": [
+    {
+      "id": "grilling",
+      "name": "Grilling",
+      "summary": "A relentless, round-based interview that maps a plan as a design tree and resolves every branch before code starts.",
+      "why": "Most agent failures start before the first file. Grilling asks only the questions whose prerequisites are settled, gives a recommended answer for each, and refuses to act until the tree is empty. It is smaller and more disciplined than a generic brainstorming prompt.",
+      "useWhen": [
+        "The request is underspecified, ambiguous, or has hidden product decisions.",
+        "You are about to build a feature, migration, or architecture with more than one reasonable shape.",
+        "You want the agent to surface assumptions instead of silently choosing them."
+      ],
+      "notFor": "Mechanical edits, clear bug fixes with a known cause, or work you have already specified down to the file.",
+      "category": "think",
+      "tier": "core",
+      "source": {
+        "id": "mattpocock",
+        "path": "skills/productivity/grilling"
+      },
+      "requires": [],
+      "pairsWith": [
+        "constraint-driven-development",
+        "spec-driven-development",
+        "domain-modeling"
+      ],
+      "profiles": [
+        "default",
+        "architect",
+        "product"
+      ],
+      "tags": [
+        "requirements",
+        "alignment",
+        "design-tree"
+      ],
+      "signal": "1.4M installs on skills.sh",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "constraint-driven-development",
+      "name": "Constraint-Driven Development",
+      "summary": "Turns a project's quality bar into a written, numeric contract and catches agents quietly lowering it.",
+      "why": "Prose standards do not survive a long agent session. This skill interviews you for the dimensions that matter, supplies sane defaults, writes CONSTRAINTS.md, and watches the diff for suppressed checks, skipped tests, stripped assertions, and edited thresholds.",
+      "useWhen": [
+        "No quality bar is written down and you are about to let an agent build for hours.",
+        "Coverage, performance, accessibility, or security numbers keep getting argued per PR.",
+        "An agent is reaching green by disabling checks instead of fixing code."
+      ],
+      "notFor": "Throwaway scripts, spikes, or a project that already has a current CONSTRAINTS.md you intend to follow.",
+      "category": "think",
+      "tier": "core",
+      "source": {
+        "id": "addyosmani",
+        "path": "skills/constraint-driven-development"
+      },
+      "requires": [],
+      "pairsWith": [
+        "spec-driven-development",
+        "tdd",
+        "code-review"
+      ],
+      "profiles": [
+        "default",
+        "product",
+        "ship"
+      ],
+      "tags": [
+        "quality-bar",
+        "guardrails",
+        "verification"
+      ],
+      "signal": "Part of Addy Osmani's 110K-star lifecycle pack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "spec-driven-development",
+      "name": "Spec-Driven Development",
+      "summary": "Writes a real PRD before code: objectives, commands, structure, style, testing, and boundaries.",
+      "why": "A spec that an agent can execute is more than a feature description. This one records the operating contract for the project, including how to run it and what is out of scope, so later sessions do not re-litigate the basics.",
+      "useWhen": [
+        "Starting a new project, feature, or significant change with no written spec.",
+        "A plan keeps drifting because scope and commands live only in chat.",
+        "You want a reviewable artifact before implementation."
+      ],
+      "notFor": "A one-line fix, or a project that already has a current spec and task list.",
+      "category": "think",
+      "tier": "recommended",
+      "source": {
+        "id": "addyosmani",
+        "path": "skills/spec-driven-development"
+      },
+      "requires": [
+        "grilling"
+      ],
+      "pairsWith": [
+        "planning-and-task-breakdown",
+        "constraint-driven-development"
+      ],
+      "profiles": [
+        "product",
+        "architect"
+      ],
+      "tags": [
+        "spec",
+        "prd",
+        "scope"
+      ],
+      "signal": "Part of Addy Osmani's lifecycle pack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "planning-and-task-breakdown",
+      "name": "Planning and Task Breakdown",
+      "summary": "Breaks a spec into ordered, verifiable tasks with acceptance criteria and dependency edges.",
+      "why": "Large plans fail at the seams. This skill produces tracer-bullet tasks that each end in a checkable state, so an agent can work a frontier instead of a vague checklist.",
+      "useWhen": [
+        "A spec or clear requirement needs to become implementable units.",
+        "The work is too large to hold in one context window.",
+        "You want to parallelize work without creating merge chaos."
+      ],
+      "notFor": "Single-file changes or planning that has already been done in a tracker.",
+      "category": "think",
+      "tier": "recommended",
+      "source": {
+        "id": "addyosmani",
+        "path": "skills/planning-and-task-breakdown"
+      },
+      "requires": [
+        "spec-driven-development"
+      ],
+      "pairsWith": [
+        "incremental-implementation",
+        "tdd",
+        "codebase-design"
+      ],
+      "profiles": [
+        "product",
+        "architect"
+      ],
+      "tags": [
+        "planning",
+        "tasks",
+        "dependencies"
+      ],
+      "signal": "Part of Addy Osmani's lifecycle pack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "tdd",
+      "name": "Test-Driven Development",
+      "summary": "A compact red-green-refactor loop that builds features and fixes bugs one vertical slice at a time.",
+      "why": "The loop is simple, but the discipline is not. This skill keeps tests at the seam where behavior is observable, insists on watching the test fail, and avoids the ceremony that makes agents skip TDD entirely.",
+      "useWhen": [
+        "Implementing a feature, fixing a bug, or changing behavior.",
+        "You want proof that the code works before it is declared done.",
+        "A bug report needs a regression test that fails first."
+      ],
+      "notFor": "Pure refactors with no behavior change, or exploratory spikes you intend to throw away.",
+      "category": "build",
+      "tier": "core",
+      "source": {
+        "id": "mattpocock",
+        "path": "skills/engineering/tdd"
+      },
+      "requires": [],
+      "pairsWith": [
+        "diagnosing-bugs",
+        "code-review",
+        "incremental-implementation"
+      ],
+      "profiles": [
+        "default",
+        "product",
+        "ship"
+      ],
+      "tags": [
+        "testing",
+        "red-green-refactor",
+        "proof"
+      ],
+      "signal": "1.1M installs on skills.sh",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "incremental-implementation",
+      "name": "Incremental Implementation",
+      "summary": "Ships changes in thin, verifiable slices with safe defaults and rollback-friendly boundaries.",
+      "why": "Agents default to one large diff that is hard to review and harder to revert. This skill sequences the work so every slice is testable, shippable, and small enough to reason about.",
+      "useWhen": [
+        "A change touches more than one file or crosses a boundary.",
+        "You are picking up the next task from a plan.",
+        "The work needs a feature flag, staged rollout, or clean rollback."
+      ],
+      "notFor": "A trivial rename or a change that is already a single small, atomic commit.",
+      "category": "build",
+      "tier": "recommended",
+      "source": {
+        "id": "addyosmani",
+        "path": "skills/incremental-implementation"
+      },
+      "requires": [
+        "planning-and-task-breakdown"
+      ],
+      "pairsWith": [
+        "tdd",
+        "git-workflow-and-versioning"
+      ],
+      "profiles": [
+        "product",
+        "ship"
+      ],
+      "tags": [
+        "slices",
+        "rollback",
+        "delivery"
+      ],
+      "signal": "Part of Addy Osmani's lifecycle pack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "diagnosing-bugs",
+      "name": "Diagnosing Bugs",
+      "summary": "A feedback-loop-first debugging discipline for hard bugs and performance regressions.",
+      "why": "The central move is to build a tight pass/fail signal that goes red on this bug before touching a fix. That single insistence prevents the guess-and-patch loop most agents fall into.",
+      "useWhen": [
+        "Something is broken, throwing, failing, or slow and the cause is not obvious.",
+        "You need a reproducible signal before changing code.",
+        "A previous fix did not hold."
+      ],
+      "notFor": "A known typo, a failing assertion with an obvious cause, or a greenfield feature with no existing behavior.",
+      "category": "build",
+      "tier": "core",
+      "source": {
+        "id": "mattpocock",
+        "path": "skills/engineering/diagnosing-bugs"
+      },
+      "requires": [],
+      "pairsWith": [
+        "tdd",
+        "show-me-your-work",
+        "doubt-driven-development"
+      ],
+      "profiles": [
+        "default",
+        "product",
+        "ship"
+      ],
+      "tags": [
+        "debugging",
+        "feedback-loop",
+        "root-cause"
+      ],
+      "signal": "Part of Matt Pocock's top-installed pack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "doubt-driven-development",
+      "name": "Doubt-Driven Development",
+      "summary": "Subjects every non-trivial decision to a fresh-context adversarial review while correction is still cheap.",
+      "why": "Long sessions turn assumptions into facts. This skill materializes a reviewer biased to disprove, not approve, and forces a claim, contract, and reconciliation trail before a decision stands.",
+      "useWhen": [
+        "The change touches auth, money, data migrations, concurrency, or public APIs.",
+        "You are in unfamiliar code or making an irreversible choice.",
+        "A confident answer would be expensive to discover as wrong later."
+      ],
+      "notFor": "Renames, formatting, file moves, or clear one-line changes with obvious correctness.",
+      "category": "build",
+      "tier": "core",
+      "source": {
+        "id": "addyosmani",
+        "path": "skills/doubt-driven-development"
+      },
+      "requires": [],
+      "pairsWith": [
+        "code-review",
+        "security-and-hardening",
+        "show-me-your-work"
+      ],
+      "profiles": [
+        "default",
+        "ship",
+        "secure"
+      ],
+      "tags": [
+        "adversarial-review",
+        "risk",
+        "fresh-context"
+      ],
+      "signal": "Part of Addy Osmani's lifecycle pack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "codebase-design",
+      "name": "Codebase Design",
+      "summary": "A shared vocabulary for deep modules: module, interface, depth, seam, adapter, leverage, locality.",
+      "why": "Architecture feedback gets vague fast. This reference gives the agent precise terms and tests, including the deletion test, so design reviews name the actual problem instead of saying a component feels bloated.",
+      "useWhen": [
+        "Designing or reviewing a module boundary.",
+        "Deciding where a seam belongs or whether an adapter is premature.",
+        "You need the vocabulary that improve-codebase-architecture depends on."
+      ],
+      "notFor": "Quick feature work that does not change a boundary.",
+      "category": "build",
+      "tier": "reference",
+      "source": {
+        "id": "mattpocock",
+        "path": "skills/engineering/codebase-design"
+      },
+      "requires": [],
+      "pairsWith": [
+        "improve-codebase-architecture",
+        "api-and-interface-design"
+      ],
+      "profiles": [
+        "architect"
+      ],
+      "tags": [
+        "architecture",
+        "modules",
+        "vocabulary"
+      ],
+      "signal": "Reference skill used by the architecture workflow",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "improve-codebase-architecture",
+      "name": "Improve Codebase Architecture",
+      "summary": "Surveys a codebase for deepening opportunities, presents a visual report, then grills the chosen change.",
+      "why": "This is a survey, not a rescue. It finds candidates where behavior can hide behind a smaller interface, ranks them, and hands you a plan you can challenge before any code is written.",
+      "useWhen": [
+        "The codebase is getting harder to change and you want leverage, not more abstraction.",
+        "You want a periodic architecture review with concrete candidates.",
+        "A module has a large interface and little depth."
+      ],
+      "notFor": "A codebase you have not shipped yet, or a request to fix one specific bug.",
+      "category": "build",
+      "tier": "recommended",
+      "source": {
+        "id": "mattpocock",
+        "path": "skills/engineering/improve-codebase-architecture"
+      },
+      "requires": [
+        "codebase-design",
+        "domain-modeling",
+        "grilling"
+      ],
+      "pairsWith": [
+        "archify",
+        "api-and-interface-design"
+      ],
+      "profiles": [
+        "architect",
+        "product"
+      ],
+      "tags": [
+        "architecture",
+        "deep-modules",
+        "survey"
+      ],
+      "signal": "1.2M installs on skills.sh",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "api-and-interface-design",
+      "name": "API and Interface Design",
+      "summary": "Contract-first design for APIs and module boundaries, with Hyrum's Law, error semantics, and boundary validation.",
+      "why": "Interface mistakes outlive implementations. This skill makes the contract explicit, names the error cases, and pushes validation to the boundary instead of scattering it through the system.",
+      "useWhen": [
+        "Designing REST, GraphQL, RPC, or internal module contracts.",
+        "A public interface is about to change.",
+        "You need to decide what belongs inside a boundary and what crosses it."
+      ],
+      "notFor": "A purely internal refactor that does not change a contract.",
+      "category": "build",
+      "tier": "recommended",
+      "source": {
+        "id": "addyosmani",
+        "path": "skills/api-and-interface-design"
+      },
+      "requires": [],
+      "pairsWith": [
+        "codebase-design",
+        "security-and-hardening"
+      ],
+      "profiles": [
+        "architect",
+        "product"
+      ],
+      "tags": [
+        "api",
+        "contracts",
+        "boundaries"
+      ],
+      "signal": "Part of Addy Osmani's lifecycle pack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "domain-modeling",
+      "name": "Domain Modeling",
+      "summary": "Builds and sharpens a project glossary and ADRs so the agent and the team use the same words.",
+      "why": "Shared language reduces tokens and naming drift. This skill challenges terms against real edge cases and records the hard decisions where the next session will look for them.",
+      "useWhen": [
+        "A project has jargon that new agents and humans keep re-learning.",
+        "You are writing GLOSSARY.md or an ADR.",
+        "Architecture work needs stable domain terms."
+      ],
+      "notFor": "A short script with no domain vocabulary to preserve.",
+      "category": "build",
+      "tier": "reference",
+      "source": {
+        "id": "mattpocock",
+        "path": "skills/engineering/domain-modeling"
+      },
+      "requires": [],
+      "pairsWith": [
+        "grilling",
+        "improve-codebase-architecture",
+        "documentation-and-adrs"
+      ],
+      "profiles": [
+        "architect",
+        "product"
+      ],
+      "tags": [
+        "glossary",
+        "adr",
+        "language"
+      ],
+      "signal": "Reference skill used by the architecture workflow",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "code-review",
+      "name": "Code Review",
+      "summary": "Reviews a diff on two axes, repo standards and the originating spec, in parallel subagents.",
+      "why": "Most reviews collapse style, correctness, and intent into one noisy pass. This one keeps the axes separate, pins the comparison point, and applies a Fowler smell baseline only where the repo has no stronger rule.",
+      "useWhen": [
+        "Reviewing a branch, PR, or work-in-progress diff.",
+        "You want to know whether the change matches its spec.",
+        "A repo has documented standards that the review should enforce."
+      ],
+      "notFor": "A single-line change, or a review with no fixed comparison point.",
+      "category": "review",
+      "tier": "core",
+      "source": {
+        "id": "mattpocock",
+        "path": "skills/engineering/code-review"
+      },
+      "requires": [],
+      "pairsWith": [
+        "constraint-driven-development",
+        "code-simplification",
+        "doubt-driven-development"
+      ],
+      "profiles": [
+        "default",
+        "product",
+        "ship",
+        "secure"
+      ],
+      "tags": [
+        "review",
+        "standards",
+        "spec"
+      ],
+      "signal": "Part of Matt Pocock's top-installed pack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "code-simplification",
+      "name": "Code Simplification",
+      "summary": "Reduces complexity without changing behavior, using Chesterton's Fence and a rule-of-500 review trigger.",
+      "why": "Agents add abstraction faster than they remove it. This skill forces a behavior-preserving pass, checks why the current shape exists, and keeps the diff reviewable.",
+      "useWhen": [
+        "Code works but is harder to read or change than it should be.",
+        "A change added more layers than the problem needed.",
+        "You want a cleanup with proof that behavior did not move."
+      ],
+      "notFor": "A rewrite with new behavior, or code you do not yet understand well enough to simplify.",
+      "category": "review",
+      "tier": "recommended",
+      "source": {
+        "id": "addyosmani",
+        "path": "skills/code-simplification"
+      },
+      "requires": [
+        "code-review"
+      ],
+      "pairsWith": [
+        "codebase-design",
+        "tdd"
+      ],
+      "profiles": [
+        "product",
+        "ship"
+      ],
+      "tags": [
+        "simplification",
+        "refactor",
+        "complexity"
+      ],
+      "signal": "Part of Addy Osmani's lifecycle pack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "security-and-hardening",
+      "name": "Security and Hardening",
+      "summary": "Build-time security guidance for input handling, auth, secrets, dependencies, and trust boundaries.",
+      "why": "Security is cheaper before the endpoint ships. This skill gives the agent a concrete OWASP-based checklist and a three-tier boundary model, not a vague instruction to be careful.",
+      "useWhen": [
+        "Handling user input, auth, sessions, files, or external integrations.",
+        "Adding a dependency or changing a trust boundary.",
+        "You want security considered during implementation, not only at audit time."
+      ],
+      "notFor": "A dedicated penetration test or a compliance certification.",
+      "category": "review",
+      "tier": "recommended",
+      "source": {
+        "id": "addyosmani",
+        "path": "skills/security-and-hardening"
+      },
+      "requires": [],
+      "pairsWith": [
+        "security-audit",
+        "doubt-driven-development",
+        "api-and-interface-design"
+      ],
+      "profiles": [
+        "ship",
+        "secure",
+        "product"
+      ],
+      "tags": [
+        "security",
+        "owasp",
+        "auth",
+        "secrets"
+      ],
+      "signal": "Part of Addy Osmani's lifecycle pack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "performance-optimization",
+      "name": "Performance Optimization",
+      "summary": "Measure-first performance work across frontend, backend, queries, and Core Web Vitals.",
+      "why": "Premature optimization is still the default failure. This skill requires a baseline and a target before changes, then connects the measurement to the actual bottleneck rather than a plausible one.",
+      "useWhen": [
+        "A latency, throughput, bundle, or Core Web Vitals target exists.",
+        "A change is suspected of a performance regression.",
+        "You need to prove an optimization helped."
+      ],
+      "notFor": "Speculative tuning with no measurement, or a feature that has not shipped yet.",
+      "category": "review",
+      "tier": "specialist",
+      "source": {
+        "id": "addyosmani",
+        "path": "skills/performance-optimization"
+      },
+      "requires": [],
+      "pairsWith": [
+        "react-best-practices",
+        "diagnosing-bugs",
+        "show-me-your-work"
+      ],
+      "profiles": [
+        "product",
+        "ship"
+      ],
+      "tags": [
+        "performance",
+        "core-web-vitals",
+        "profiling"
+      ],
+      "signal": "Part of Addy Osmani's lifecycle pack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "web-design-guidelines",
+      "name": "Web Design Guidelines",
+      "summary": "A compact review checklist for accessibility, interaction, layout, and interface quality.",
+      "why": "Vercel's Web Interface Guidelines turn UI review into a finite checklist. It is fast to run on a diff and catches the accessibility and interaction issues that visual taste alone misses.",
+      "useWhen": [
+        "Reviewing UI code or auditing a page for accessibility and interaction quality.",
+        "A design looks fine but has not been checked against keyboard, focus, or reduced-motion behavior.",
+        "You want a second pass before shipping a frontend change."
+      ],
+      "notFor": "Visual art direction or motion design, which need different skills.",
+      "category": "review",
+      "tier": "recommended",
+      "source": {
+        "id": "vercel-labs",
+        "path": "skills/web-design-guidelines"
+      },
+      "requires": [],
+      "pairsWith": [
+        "frontend-design",
+        "emil-design-eng",
+        "review-animations"
+      ],
+      "profiles": [
+        "design",
+        "product"
+      ],
+      "tags": [
+        "accessibility",
+        "ux",
+        "review"
+      ],
+      "signal": "First-party Vercel guideline set",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "emil-design-eng",
+      "name": "Design Engineering",
+      "summary": "Emil Kowalski's philosophy of interface polish, component design, and the invisible details that make software feel good.",
+      "why": "Agents do not have taste, but they can follow specific rules about easing, spacing, borders, hit targets, and state changes. This skill encodes the details from years of work at Vercel and Linear.",
+      "useWhen": [
+        "Building or refining a UI where feel matters.",
+        "A component works but feels generic, jumpy, or unpolished.",
+        "You want design judgment applied during implementation, not after."
+      ],
+      "notFor": "Backend work, data pipelines, or a purely structural refactor with no interface impact.",
+      "category": "craft",
+      "tier": "core",
+      "source": {
+        "id": "emilkowalski",
+        "path": "skills/emil-design-eng"
+      },
+      "requires": [],
+      "pairsWith": [
+        "animate",
+        "review-animations",
+        "frontend-design"
+      ],
+      "profiles": [
+        "default",
+        "design"
+      ],
+      "tags": [
+        "design",
+        "ui",
+        "polish"
+      ],
+      "signal": "From the designer behind Sonner and Vaul",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "animate",
+      "name": "Animate",
+      "summary": "Builds motion from scratch in the order that determines whether it feels right: purpose, property, curve, duration.",
+      "why": "Most agent animation is a fade-and-slide default. This skill decides whether to animate at all, chooses the right curve and property, and includes ready recipes for the common UI moments.",
+      "useWhen": [
+        "Adding motion to a component, page, or interaction.",
+        "An existing animation feels wrong but the reason is unclear.",
+        "You need a specific easing, duration, or spring recipe."
+      ],
+      "notFor": "Motion review, which belongs to review-animations, or React Native, which belongs to animate-expo.",
+      "category": "craft",
+      "tier": "recommended",
+      "source": {
+        "id": "emilkowalski",
+        "path": "skills/animate"
+      },
+      "requires": [],
+      "pairsWith": [
+        "emil-design-eng",
+        "review-animations"
+      ],
+      "profiles": [
+        "design"
+      ],
+      "tags": [
+        "animation",
+        "motion",
+        "easing"
+      ],
+      "signal": "From Emil Kowalski's design-engineering pack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "review-animations",
+      "name": "Review Animations",
+      "summary": "Reviews motion code against a high craft bar, defaulting to flagging and citing exact values.",
+      "why": "Motion review is usually taste talk. This skill turns it into findings with file:line references, duration budgets, curve standards, and a clear reason for each flag.",
+      "useWhen": [
+        "A diff or component includes animation or transitions.",
+        "You want a strict motion review before merging.",
+        "An interaction feels off and you need a precise diagnosis."
+      ],
+      "notFor": "General code review or building a new animation from scratch.",
+      "category": "craft",
+      "tier": "recommended",
+      "source": {
+        "id": "emilkowalski",
+        "path": "skills/review-animations"
+      },
+      "requires": [
+        "emil-design-eng"
+      ],
+      "pairsWith": [
+        "animate",
+        "web-design-guidelines"
+      ],
+      "profiles": [
+        "design",
+        "product"
+      ],
+      "tags": [
+        "animation",
+        "review",
+        "craft"
+      ],
+      "signal": "From Emil Kowalski's design-engineering pack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "mobile-native",
+      "name": "Mobile Native",
+      "summary": "The small CSS and meta-tag fixes that make a web app feel native on a phone.",
+      "why": "Sticky hover, tap highlight flashes, the 100vh bug, input zoom, and safe areas are the difference between a website and an app. This skill turns those details into a finite checklist.",
+      "useWhen": [
+        "A web app is used on phones and feels like a website in a browser.",
+        "You need to fix tap, scroll, keyboard, or safe-area behavior.",
+        "A responsive layout passes at desktop sizes but fails in a real hand."
+      ],
+      "notFor": "Native iOS or Android development, or desktop-only interfaces.",
+      "category": "craft",
+      "tier": "recommended",
+      "source": {
+        "id": "emilkowalski",
+        "path": "skills/mobile-native"
+      },
+      "requires": [
+        "emil-design-eng"
+      ],
+      "pairsWith": [
+        "break-ui",
+        "web-design-guidelines"
+      ],
+      "profiles": [
+        "design"
+      ],
+      "tags": [
+        "mobile",
+        "css",
+        "native-feel"
+      ],
+      "signal": "From Emil Kowalski's design-engineering pack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "break-ui",
+      "name": "Break UI",
+      "summary": "Feeds a UI worst-case data to find the layout failures that normal demos hide.",
+      "why": "Happy-path screenshots hide the bugs users hit. This skill tries long names, unbreakable emails, empty lists, huge counts, missing fields, and one-letter values, then reports what actually broke.",
+      "useWhen": [
+        "A UI is built and you want to stress it before shipping.",
+        "A design looks good with sample data but fails with real data.",
+        "You need a repeatable edge-case pass on components."
+      ],
+      "notFor": "Functional logic testing, which belongs to TDD or browser testing.",
+      "category": "craft",
+      "tier": "recommended",
+      "source": {
+        "id": "emilkowalski",
+        "path": "skills/break-ui"
+      },
+      "requires": [
+        "emil-design-eng"
+      ],
+      "pairsWith": [
+        "mobile-native",
+        "agent-browser",
+        "web-design-guidelines"
+      ],
+      "profiles": [
+        "design",
+        "product"
+      ],
+      "tags": [
+        "edge-cases",
+        "ui-testing",
+        "resilience"
+      ],
+      "signal": "From Emil Kowalski's design-engineering pack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "frontend-design",
+      "name": "Frontend Design",
+      "summary": "Guidance for distinctive visual direction, typography, layout, and copy that does not read as a template.",
+      "why": "This is the best available counterweight to generic AI design. It names the tells, forces a token plan before code, and asks for one memorable choice instead of decoration everywhere.",
+      "useWhen": [
+        "Starting a new interface or reshaping an existing one.",
+        "The design needs a real point of view, not a component-library default.",
+        "You want the agent to critique its own visual choices."
+      ],
+      "notFor": "Small component tweaks with an established design system, or pure motion work.",
+      "category": "craft",
+      "tier": "recommended",
+      "source": {
+        "id": "anthropic",
+        "path": "skills/frontend-design"
+      },
+      "requires": [],
+      "pairsWith": [
+        "emil-design-eng",
+        "web-design-guidelines",
+        "react-best-practices"
+      ],
+      "profiles": [
+        "design"
+      ],
+      "tags": [
+        "design",
+        "typography",
+        "art-direction"
+      ],
+      "signal": "1M+ installs on skills.sh",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "react-best-practices",
+      "name": "React Best Practices",
+      "summary": "Vercel Engineering's performance rules for React and Next.js, from waterfalls to bundle size.",
+      "why": "Most React performance problems are structural, not micro. This skill checks data fetching, server/client boundaries, rendering, and bundles in the order that actually moves the metric.",
+      "useWhen": [
+        "Writing, reviewing, or refactoring React or Next.js code.",
+        "A React page is slower than it should be.",
+        "You want performance guidance before a regression ships."
+      ],
+      "notFor": "Non-React frameworks or a backend-only performance problem.",
+      "category": "craft",
+      "tier": "recommended",
+      "source": {
+        "id": "vercel-labs",
+        "path": "skills/react-best-practices"
+      },
+      "requires": [],
+      "pairsWith": [
+        "performance-optimization",
+        "web-design-guidelines"
+      ],
+      "profiles": [
+        "design",
+        "product"
+      ],
+      "tags": [
+        "react",
+        "nextjs",
+        "performance"
+      ],
+      "signal": "First-party Vercel guidance",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active",
+      "upstreamName": "vercel-react-best-practices"
+    },
+    {
+      "id": "unslop",
+      "name": "Unslop",
+      "summary": "Cuts AI tells from writing with stable, citable rule IDs instead of vague advice to sound human.",
+      "why": "This is the most concrete anti-slop checklist available. It names the patterns, keeps rule numbers stable so other skills can cite them, and preserves meaning instead of just swapping synonyms.",
+      "useWhen": [
+        "Any prose that a human will read: docs, PR bodies, release notes, UI copy.",
+        "A draft sounds like a chatbot or a LinkedIn post.",
+        "You want a repeatable edit pass, not a rewrite from scratch."
+      ],
+      "notFor": "Code comments that need technical precision, or creative writing where the patterns are intentional.",
+      "category": "communicate",
+      "tier": "core",
+      "source": {
+        "id": "pstack",
+        "path": "skills/unslop"
+      },
+      "requires": [],
+      "pairsWith": [
+        "documentation-and-adrs",
+        "file-pr",
+        "writing-for-agents"
+      ],
+      "profiles": [
+        "default",
+        "product",
+        "meta"
+      ],
+      "tags": [
+        "writing",
+        "editing",
+        "anti-slop"
+      ],
+      "signal": "From Lauren Tan's pstack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active",
+      "invocation": "manual"
+    },
+    {
+      "id": "how",
+      "name": "How",
+      "summary": "Explains a subsystem at senior-onboarding depth, with parallel exploration for complex questions and an optional critique.",
+      "why": "A code walkthrough is not a file summary. This skill decomposes a complex question into explorer angles, then synthesizes one mental model with key concepts, runtime flow, ownership, and gotchas.",
+      "useWhen": [
+        "You need to understand a subsystem before changing it.",
+        "A question spans several files, services, or layers.",
+        "You want an architecture critique after the explanation."
+      ],
+      "notFor": "A narrow function lookup that a single read can answer, or a code review of a diff.",
+      "category": "communicate",
+      "tier": "recommended",
+      "source": {
+        "id": "poteto-how",
+        "path": "skills/how"
+      },
+      "requires": [],
+      "pairsWith": [
+        "archify",
+        "domain-modeling",
+        "codebase-design"
+      ],
+      "profiles": [
+        "architect",
+        "product"
+      ],
+      "tags": [
+        "architecture",
+        "explanation",
+        "onboarding"
+      ],
+      "signal": "From Lauren Tan, standalone and portable",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "show-me-your-work",
+      "name": "Show Me Your Work",
+      "summary": "Keeps a reviewable TSV decision log with evidence pointers for long-running or unattended work.",
+      "why": "Autonomous runs need a trail a human can audit without reading the whole transcript. This skill logs decisions, reasons, evidence, and results, then checks the log against what actually happened.",
+      "useWhen": [
+        "A task runs for a long time or without a human watching.",
+        "A multi-phase migration or investigation needs an audit trail.",
+        "You want to review the reasoning, not just the final diff."
+      ],
+      "notFor": "A short interactive task where the conversation is the record.",
+      "category": "communicate",
+      "tier": "core",
+      "source": {
+        "id": "pstack",
+        "path": "skills/show-me-your-work"
+      },
+      "requires": [],
+      "pairsWith": [
+        "diagnosing-bugs",
+        "doubt-driven-development",
+        "reflect"
+      ],
+      "profiles": [
+        "default",
+        "ship",
+        "meta"
+      ],
+      "tags": [
+        "evidence",
+        "audit",
+        "autonomy"
+      ],
+      "signal": "From Lauren Tan's pstack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active",
+      "invocation": "manual"
+    },
+    {
+      "id": "writing-for-agents",
+      "name": "Writing for Agents",
+      "summary": "How to write skills, AGENTS.md, and CLAUDE.md so an agent can discover and apply them.",
+      "why": "A skill is a user interface for a model. This guide covers trigger descriptions, progressive disclosure, instruction density, and the failure modes that make a skill ignored or misapplied.",
+      "useWhen": [
+        "Creating or editing a skill.",
+        "Writing or pruning AGENTS.md or CLAUDE.md.",
+        "An existing instruction file is too long, too vague, or never triggers."
+      ],
+      "notFor": "Writing end-user documentation, which needs a different structure.",
+      "category": "communicate",
+      "tier": "recommended",
+      "source": {
+        "id": "mattpocock",
+        "path": "skills/productivity/writing-for-agents"
+      },
+      "requires": [],
+      "pairsWith": [
+        "skill-creator",
+        "find-skills",
+        "reflect"
+      ],
+      "profiles": [
+        "meta",
+        "architect"
+      ],
+      "tags": [
+        "meta",
+        "skills",
+        "instructions"
+      ],
+      "signal": "3.8K installs on skills.sh trending",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "documentation-and-adrs",
+      "name": "Documentation and ADRs",
+      "summary": "Records the why behind architectural decisions and keeps docs attached to the code they describe.",
+      "why": "Most documentation records what changed, not why. This skill writes decision records with context and consequences, and places them where a future agent will actually find them.",
+      "useWhen": [
+        "Making an architectural decision or changing a public API.",
+        "Shipping a feature that needs operator or user documentation.",
+        "A future session will need the reasoning, not just the diff."
+      ],
+      "notFor": "A trivial change with no durable decision behind it.",
+      "category": "communicate",
+      "tier": "recommended",
+      "source": {
+        "id": "addyosmani",
+        "path": "skills/documentation-and-adrs"
+      },
+      "requires": [
+        "domain-modeling"
+      ],
+      "pairsWith": [
+        "unslop",
+        "writing-for-agents"
+      ],
+      "profiles": [
+        "product",
+        "architect"
+      ],
+      "tags": [
+        "docs",
+        "adr",
+        "decisions"
+      ],
+      "signal": "Part of Addy Osmani's lifecycle pack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "handoff",
+      "name": "Handoff",
+      "summary": "Compacts the current conversation into a continuation document another agent can pick up cleanly.",
+      "why": "Context windows end before projects do. This skill produces a handoff with the goal, decisions, current state, open questions, and next action, instead of a raw transcript dump.",
+      "useWhen": [
+        "A session is ending and another agent will continue.",
+        "You need to switch models or harnesses without losing state.",
+        "A long task needs a checkpoint a human can review."
+      ],
+      "notFor": "A task that is already complete, or a conversation short enough to reread.",
+      "category": "communicate",
+      "tier": "recommended",
+      "source": {
+        "id": "mattpocock",
+        "path": "skills/productivity/handoff"
+      },
+      "requires": [],
+      "pairsWith": [
+        "show-me-your-work",
+        "documentation-and-adrs"
+      ],
+      "profiles": [
+        "meta",
+        "product"
+      ],
+      "tags": [
+        "handoff",
+        "context",
+        "continuity"
+      ],
+      "signal": "1.0M installs on skills.sh for the pack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "git-workflow-and-versioning",
+      "name": "Git Workflow and Versioning",
+      "summary": "Atomic commits, trunk-based flow, conflict recovery, and a clean history an agent can reason about.",
+      "why": "Agents make a mess of history when nobody defines the unit of work. This skill ties commits to small changes, keeps branches short-lived, and gives a recovery path when a rebase or conflict goes sideways.",
+      "useWhen": [
+        "Making any code change that will be committed.",
+        "Splitting a messy working tree into reviewable commits.",
+        "Opening, rebasing, or reviewing a branch."
+      ],
+      "notFor": "A throwaway local experiment that will never be committed.",
+      "category": "ship",
+      "tier": "recommended",
+      "source": {
+        "id": "addyosmani",
+        "path": "skills/git-workflow-and-versioning"
+      },
+      "requires": [],
+      "pairsWith": [
+        "file-pr",
+        "babysit-pr",
+        "incremental-implementation"
+      ],
+      "profiles": [
+        "ship",
+        "product"
+      ],
+      "tags": [
+        "git",
+        "commits",
+        "branching"
+      ],
+      "signal": "Part of Addy Osmani's lifecycle pack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "file-pr",
+      "name": "File PR",
+      "summary": "Files a concise, problem-first pull request instead of an inventory of changed files.",
+      "why": "A reviewer needs the problem, the fix, and the evidence in that order. This skill checks for an existing PR, matches repo title conventions, and writes a body a human can actually review.",
+      "useWhen": [
+        "The user asks to open, file, or create a pull request.",
+        "A branch is ready for review.",
+        "A PR body has drifted into a changelog."
+      ],
+      "notFor": "Drafting a commit message, or a PR that already has a current, well-written body.",
+      "category": "ship",
+      "tier": "recommended",
+      "source": {
+        "id": "t3dotgg",
+        "path": "skills/file-pr"
+      },
+      "requires": [],
+      "pairsWith": [
+        "babysit-pr",
+        "git-workflow-and-versioning",
+        "unslop"
+      ],
+      "profiles": [
+        "ship"
+      ],
+      "tags": [
+        "pr",
+        "review",
+        "writing"
+      ],
+      "signal": "From Theo Browne's daily tstack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "babysit-pr",
+      "name": "Babysit PR",
+      "summary": "Watches a pull request through CI and review bots, fixes real findings, and avoids noisy comments.",
+      "why": "Most PR babysitting is either passive waiting or blind reaction to every bot. This skill separates real findings from noise, keeps the branch current, and knows when to stop.",
+      "useWhen": [
+        "A PR is open and needs to reach merge-ready.",
+        "CI failed and the cause is not obvious.",
+        "Review bots left findings that need triage."
+      ],
+      "notFor": "A PR that is already green and approved, or a human review that needs a judgment call.",
+      "category": "ship",
+      "tier": "recommended",
+      "source": {
+        "id": "t3dotgg",
+        "path": "skills/babysit-pr"
+      },
+      "requires": [
+        "leaving-pr-comments"
+      ],
+      "pairsWith": [
+        "file-pr",
+        "code-review",
+        "git-workflow-and-versioning"
+      ],
+      "profiles": [
+        "ship"
+      ],
+      "tags": [
+        "ci",
+        "review",
+        "pr"
+      ],
+      "signal": "From Theo Browne's daily tstack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "leaving-pr-comments",
+      "name": "Leaving PR Comments",
+      "summary": "Formats the comments an agent leaves on a PR so they are specific, actionable, and non-repetitive.",
+      "why": "Agent comments often restate the diff or bury the ask. This small skill enforces a clear finding, a reason, and a concrete next action.",
+      "useWhen": [
+        "An agent is about to leave a review comment or PR reply.",
+        "A bot review needs a human-readable summary.",
+        "A PR thread is turning into noise."
+      ],
+      "notFor": "Writing the PR description itself, which belongs to file-pr.",
+      "category": "ship",
+      "tier": "reference",
+      "source": {
+        "id": "t3dotgg",
+        "path": "skills/leaving-pr-comments"
+      },
+      "requires": [],
+      "pairsWith": [
+        "babysit-pr",
+        "file-pr"
+      ],
+      "profiles": [
+        "ship"
+      ],
+      "tags": [
+        "comments",
+        "review",
+        "format"
+      ],
+      "signal": "From Theo Browne's daily tstack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "council",
+      "name": "Council",
+      "summary": "Gets review from three strong models on different providers and loops until they agree.",
+      "why": "A single model has blind spots that match its own training. Council runs independent delegates, records scores per round, and requires consensus instead of accepting the first confident answer.",
+      "useWhen": [
+        "A high-stakes change needs multi-model review.",
+        "You want a disagreement map, not a single verdict.",
+        "A PR is important enough to justify three reviews."
+      ],
+      "notFor": "Routine changes, or a harness that cannot reach at least three providers.",
+      "category": "ship",
+      "tier": "specialist",
+      "source": {
+        "id": "t3dotgg",
+        "path": "skills/council"
+      },
+      "requires": [],
+      "pairsWith": [
+        "code-review",
+        "doubt-driven-development"
+      ],
+      "profiles": [
+        "ship",
+        "secure"
+      ],
+      "tags": [
+        "multi-model",
+        "review",
+        "consensus"
+      ],
+      "setup": "Needs a harness that can run subagents on three providers.",
+      "signal": "From Theo Browne's tstack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "archify",
+      "name": "Archify",
+      "summary": "Builds validated architecture, sequence, data-flow, ERD, timeline, and other diagrams as interactive standalone HTML.",
+      "why": "This is a typed diagram compiler, not a Mermaid theme. It validates the source, checks layout and routes, and delivers one shareable HTML file with themes, exports, and source evidence.",
+      "useWhen": [
+        "Explaining a system, request flow, schema, lifecycle, or incident.",
+        "You want a diagram a human can explore and share.",
+        "A design review needs before and after structure."
+      ],
+      "notFor": "Dashboards, general drawing, or a quick sketch that does not need validation.",
+      "category": "systems",
+      "tier": "core",
+      "source": {
+        "id": "archify",
+        "path": "archify"
+      },
+      "requires": [],
+      "pairsWith": [
+        "how",
+        "improve-codebase-architecture",
+        "documentation-and-adrs"
+      ],
+      "profiles": [
+        "default",
+        "architect",
+        "design",
+        "systems"
+      ],
+      "tags": [
+        "diagrams",
+        "architecture",
+        "html"
+      ],
+      "setup": "Bundled Node CLI. No install step beyond this repo.",
+      "signal": "130K+ installs on skills.sh",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "agent-browser",
+      "name": "Agent Browser",
+      "summary": "A fast browser automation CLI for agents, with accessibility-tree snapshots and reusable sessions.",
+      "why": "The Rust CLI avoids Playwright and Puppeteer overhead, returns compact element refs instead of raw DOM, and keeps authentication state across steps. The skill routes to the matching CLI guide for each surface.",
+      "useWhen": [
+        "Testing a web app, filling forms, clicking through a flow, or taking screenshots.",
+        "Scraping or inspecting a site that needs a real browser.",
+        "Automating Electron apps or exploratory QA."
+      ],
+      "notFor": "Simple HTTP fetches or API calls that do not need a browser.",
+      "category": "systems",
+      "tier": "core",
+      "source": {
+        "id": "vercel-labs-browser",
+        "path": "skills/agent-browser"
+      },
+      "requires": [],
+      "pairsWith": [
+        "break-ui",
+        "web-design-guidelines",
+        "diagnosing-bugs"
+      ],
+      "profiles": [
+        "default",
+        "design",
+        "product",
+        "systems"
+      ],
+      "tags": [
+        "browser",
+        "automation",
+        "testing"
+      ],
+      "setup": "Run `npm i -g agent-browser && agent-browser install` once. The skill is a stub that loads the version-matched guide from the CLI.",
+      "signal": "1.2M installs on skills.sh",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "mcp-builder",
+      "name": "MCP Builder",
+      "summary": "Official guidance for designing and building high-quality MCP servers with well-shaped tools.",
+      "why": "MCP servers are interfaces for models, not REST wrappers. This skill covers tool naming, schemas, error surfaces, evaluation, and the parts of the protocol that make a server usable by an agent.",
+      "useWhen": [
+        "Building a new MCP server or adding tools to an existing one.",
+        "An MCP integration works but the agent misuses its tools.",
+        "You need a review of a tool schema or server boundary."
+      ],
+      "notFor": "A one-off script that does not need an MCP interface.",
+      "category": "systems",
+      "tier": "specialist",
+      "source": {
+        "id": "anthropic",
+        "path": "skills/mcp-builder"
+      },
+      "requires": [],
+      "pairsWith": [
+        "api-and-interface-design",
+        "skill-creator"
+      ],
+      "profiles": [
+        "meta",
+        "architect",
+        "systems"
+      ],
+      "tags": [
+        "mcp",
+        "tools",
+        "protocol"
+      ],
+      "signal": "First-party Anthropic guidance",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "security-audit",
+      "name": "Security Audit",
+      "summary": "Cloudflare's deep review guide for codebases, APIs, services, CLIs, libraries, and daemons.",
+      "why": "This is an audit methodology, not a checklist of headers. It covers threat modeling, trust boundaries, secrets, auth, injection, dependency risk, and how to report findings with evidence.",
+      "useWhen": [
+        "Auditing a service, API, CLI, or library before release.",
+        "A security-sensitive change needs an independent pass.",
+        "You want a structured report with severity and reproduction."
+      ],
+      "notFor": "A compliance audit or a substitute for a professional penetration test.",
+      "category": "systems",
+      "tier": "recommended",
+      "source": {
+        "id": "cloudflare",
+        "path": "skills/security-audit"
+      },
+      "requires": [],
+      "pairsWith": [
+        "security-and-hardening",
+        "doubt-driven-development",
+        "code-review"
+      ],
+      "profiles": [
+        "secure",
+        "ship",
+        "systems"
+      ],
+      "tags": [
+        "security",
+        "audit",
+        "threat-model"
+      ],
+      "signal": "First-party Cloudflare security guidance",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "rea",
+      "name": "REA: Reverse Engineer Anything",
+      "summary": "An evidence-first MCP for inspecting binaries, Electron apps, .NET assemblies, Android APKs, and runtime behavior.",
+      "why": "REA returns pseudocode, assembly, strings, symbols, IPC paths, and the limitations behind each conclusion. It is built for understanding how a feature works, not for blind extraction.",
+      "useWhen": [
+        "You need to understand a compiled app, binary, or packaged runtime.",
+        "A feature exists only in a shipped artifact and you need evidence.",
+        "You are doing authorized interoperability or security research."
+      ],
+      "notFor": "Source-available projects where reading the code is enough, or any target you are not authorized to inspect.",
+      "category": "systems",
+      "tier": "specialist",
+      "source": {
+        "id": "rea",
+        "path": ".agents/skills/reverse-engineer-anything"
+      },
+      "requires": [],
+      "pairsWith": [
+        "security-audit",
+        "how"
+      ],
+      "profiles": [
+        "secure",
+        "systems"
+      ],
+      "tags": [
+        "reverse-engineering",
+        "binaries",
+        "mcp"
+      ],
+      "setup": "Run `npx rea-agents setup` to register the MCP server and refresh the matching instructions.",
+      "signal": "300K+ GitHub stars on the REA repository",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active",
+      "upstreamName": "reverse-engineer-anything"
+    },
+    {
+      "id": "find-skills",
+      "name": "Find Skills",
+      "summary": "The discovery skill for the open Agent Skills ecosystem, with search and one-command install.",
+      "why": "The catalog will never contain everything. Find Skills teaches the agent to search skills.sh, judge a result by source and audit, and install the smallest skill that solves the task.",
+      "useWhen": [
+        "The task needs a capability this catalog does not cover.",
+        "You want to check whether a maintained skill already exists.",
+        "You are about to hand-write a workflow that someone has packaged."
+      ],
+      "notFor": "A task already covered by this catalog, or installing skills without checking provenance.",
+      "category": "meta",
+      "tier": "core",
+      "source": {
+        "id": "vercel-labs-skills",
+        "path": "skills/find-skills"
+      },
+      "requires": [],
+      "pairsWith": [
+        "skill-creator",
+        "writing-for-agents"
+      ],
+      "profiles": [
+        "default",
+        "meta"
+      ],
+      "tags": [
+        "discovery",
+        "skills",
+        "install"
+      ],
+      "signal": "4.0M installs, #1 on skills.sh",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "skill-creator",
+      "name": "Skill Creator",
+      "summary": "Creates, edits, evaluates, and benchmarks skills with evidence instead of prompt intuition.",
+      "why": "Anthropic's skill-authoring toolkit includes scripts for initialization, packaging, and evaluation. It treats a skill as a testable artifact and measures whether a change actually improves behavior.",
+      "useWhen": [
+        "You are creating a new skill or substantially editing one.",
+        "A skill triggers at the wrong time or produces inconsistent results.",
+        "You want an eval before rolling a skill out."
+      ],
+      "notFor": "Writing a one-off prompt or a project instruction file.",
+      "category": "meta",
+      "tier": "specialist",
+      "source": {
+        "id": "anthropic",
+        "path": "skills/skill-creator"
+      },
+      "requires": [
+        "writing-for-agents"
+      ],
+      "pairsWith": [
+        "find-skills",
+        "reflect",
+        "writing-for-agents"
+      ],
+      "profiles": [
+        "meta"
+      ],
+      "tags": [
+        "skills",
+        "evals",
+        "authoring"
+      ],
+      "signal": "First-party Anthropic skill tooling",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "reflect",
+      "name": "Reflect",
+      "summary": "Mines a session transcript for durable learnings and routes each one to a concrete skill edit.",
+      "why": "Most corrections disappear after the session. Reflect reviews the transcript, finds repeated mistakes and preferences, and turns them into an edit to an existing skill instead of a note nobody reads.",
+      "useWhen": [
+        "A session produced a correction worth keeping.",
+        "You want the skill library to improve from real work.",
+        "A repeated failure suggests the instructions, not the model, need a change."
+      ],
+      "notFor": "A one-off task with no reusable lesson, or a transcript you are not authorized to inspect.",
+      "category": "meta",
+      "tier": "recommended",
+      "source": {
+        "id": "pstack",
+        "path": "skills/reflect"
+      },
+      "requires": [],
+      "pairsWith": [
+        "writing-for-agents",
+        "skill-creator",
+        "show-me-your-work"
+      ],
+      "profiles": [
+        "meta"
+      ],
+      "tags": [
+        "learning",
+        "transcripts",
+        "improvement"
+      ],
+      "signal": "From Lauren Tan's pstack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    }
+  ]
+}

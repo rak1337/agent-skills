@@ -1,0 +1,56 @@
+{
+  "name": "skill-foundry",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A curated, versioned skill library for coding agents, with a local installer, refresh pipeline, and browseable atlas.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.20"
+  },
+  "bin": {
+    "skf": "./bin/skf.mjs"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsx src/scripts/build-catalog.ts && vite build",
+    "preview": "vite preview",
+    "catalog:build": "tsx src/scripts/build-catalog.ts",
+    "check": "tsc --noEmit && vitest run && tsx src/scripts/validate.ts",
+    "test": "vitest run",
+    "skf": "tsx src/cli/index.ts",
+    "refresh": "tsx src/scripts/refresh.ts",
+    "doctor": "tsx src/cli/index.ts doctor",
+    "screenshot": "tsx src/scripts/screenshot.ts",
+    "refresh:seed": "tsx src/scripts/seed-report.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.2.8",
+    "@fontsource-variable/inter-tight": "^5.2.8",
+    "@fontsource-variable/jetbrains-mono": "^5.2.8",
+    "clsx": "^2.1.1",
+    "commander": "^14.0.1",
+    "lucide-react": "^0.545.0",
+    "picocolors": "^1.1.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-markdown": "^10.1.0",
+    "react-router-dom": "^7.9.4",
+    "remark-gfm": "^4.0.1",
+    "yaml": "^2.8.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.14",
+    "@types/node": "^22.18.9",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.1",
+    "@vitejs/plugin-react": "^5.0.4",
+    "playwright-core": "^1.64.1",
+    "tailwindcss": "^4.1.14",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.9",
+    "vitest": "^3.2.4"
+  },
+  "packageManager": "pnpm@12.5.1"
+}
