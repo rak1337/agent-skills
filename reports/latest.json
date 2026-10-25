@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-25T16:52:30.752Z",
+  "generatedAt": "2026-10-25T17:18:17.571Z",
   "mode": "check",
   "sources": [
     {
@@ -11,7 +11,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-10-22T09:35:28Z",
-      "stars": 303039,
+      "stars": 303051,
       "skills": [
         {
           "id": "grilling",
@@ -104,7 +104,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-10-13T20:24:07Z",
-      "stars": 110412,
+      "stars": 110419,
       "skills": [
         {
           "id": "constraint-driven-development",
@@ -215,7 +215,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-10-11T13:58:36Z",
-      "stars": 49563,
+      "stars": 49569,
       "skills": [
         {
           "id": "emil-design-eng",
@@ -332,7 +332,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-10-14T17:58:45Z",
-      "stars": 33000,
+      "stars": 32999,
       "skills": [
         {
           "id": "web-design-guidelines",
@@ -362,7 +362,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-10-25T00:08:52Z",
-      "stars": 44571,
+      "stars": 44575,
       "skills": [
         {
           "id": "agent-browser",
@@ -383,7 +383,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-10-19T20:34:22Z",
-      "stars": 36500,
+      "stars": 36503,
       "skills": [
         {
           "id": "find-skills",
@@ -404,7 +404,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-10-09T18:45:52Z",
-      "stars": 183699,
+      "stars": 183701,
       "skills": [
         {
           "id": "frontend-design",
@@ -443,7 +443,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-10-25T15:52:40Z",
-      "stars": 89064,
+      "stars": 89075,
       "skills": [
         {
           "id": "archify",
@@ -464,7 +464,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-10-25T02:25:51Z",
-      "stars": 47,
+      "stars": 48,
       "skills": [
         {
           "id": "file-pr",
@@ -512,7 +512,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-09-14T19:29:02Z",
-      "stars": 46285,
+      "stars": 46330,
       "skills": [
         {
           "id": "security-audit",
@@ -532,8 +532,8 @@
       "upstream": "ff6d96bce8c54dc8f0e2184bfcb397d99506dae2",
       "status": "current",
       "archived": false,
-      "pushedAt": "2026-10-25T16:51:37Z",
-      "stars": 383040,
+      "pushedAt": "2026-10-25T16:52:34Z",
+      "stars": 383179,
       "skills": [
         {
           "id": "rea",
@@ -545,11 +545,50 @@
           "notes": []
         }
       ]
+    },
+    {
+      "id": "h190k",
+      "repo": "H190K/agent-skills-hub",
+      "pinned": "c7d7fd7",
+      "upstream": "c7d7fd774ea38e52e04abc273392c0c59acbbd88",
+      "status": "current",
+      "archived": false,
+      "pushedAt": "2026-10-25T07:09:07Z",
+      "stars": 0,
+      "skills": [
+        {
+          "id": "background-coding-agents",
+          "source": "h190k",
+          "path": "skills/background-coding-agents",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "dispatching-parallel-agents",
+          "source": "h190k",
+          "path": "skills/dispatching-parallel-agents",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        },
+        {
+          "id": "trace-mcp",
+          "source": "h190k",
+          "path": "skills/trace-mcp",
+          "status": "unchanged",
+          "files": [],
+          "safety": "low",
+          "notes": []
+        }
+      ]
     }
   ],
   "summary": {
-    "checked": 13,
-    "current": 13,
+    "checked": 14,
+    "current": 14,
     "behind": 0,
     "errors": 0,
     "skillsChanged": 0,

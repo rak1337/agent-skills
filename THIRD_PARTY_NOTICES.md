@@ -1,6 +1,6 @@
 # Third-party notices
 
-Skill Foundry vendors the skill folders listed below. Each folder retains its upstream license. The canonical license text is in `vendor/<source>/LICENSE` and, where the upstream provides one, inside the skill folder.
+Loadout vendors the skill folders listed below. Each folder retains its upstream license. The canonical license text is in `vendor/<source>/LICENSE` and, where the upstream provides one, inside the skill folder.
 
 | Source | Author | License | Pin |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@ Skill Foundry vendors the skill folders listed below. Each folder retains its up
 | [t3dotgg/tstack](https://github.com/t3dotgg/tstack) | Theo Browne | MIT | `7de017b` |
 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Cloudflare | MIT | `c1c8a8c` |
 | [morluto/rea](https://github.com/morluto/rea) | morluto | MIT | `ff6d96b` |
+| [H190K/agent-skills-hub](https://github.com/H190K/agent-skills-hub) | Hasan Albehadili (H190K) | MIT | `c7d7fd7` |
 
 ## Notes
 
@@ -24,4 +25,4 @@ Skill Foundry vendors the skill folders listed below. Each folder retains its up
 - `anthropics/skills` ships a per-skill `LICENSE.txt` under Apache-2.0. A copy is included at `vendor/anthropic/LICENSE` and inside each vendored Anthropic skill.
 - `backnotprop/pstack` is a standalone mirror of `cursor/plugins/pstack`, maintained by Lauren Tan. The mirror is pinned here for plain Agent Skills compatibility.
 - `morluto/rea` is used through its published MCP and skill; review the REA disclaimer before inspecting software you do not own or have authorization to examine.
-- No upstream material is relicensed by Skill Foundry. The MIT license at the repository root covers only Skill Foundry's own code and metadata.
+- No upstream material is relicensed by Loadout. The MIT license at the repository root covers only Loadout's own code and metadata.

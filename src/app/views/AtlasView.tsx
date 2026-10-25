@@ -51,7 +51,7 @@ function Stack() {
 
 function DefaultLoadout() {
   const defaults = skills.filter(isDefault);
-  const command = "pnpm skf install --global";
+  const command = "pnpm loadout install --global";
   return (
     <section className="overflow-hidden rounded-2xl bg-[var(--panel)] text-[color:var(--panel-ink)]">
       <div className="grid gap-8 p-6 sm:p-8 lg:grid-cols-[0.9fr_1.1fr] lg:p-10">

@@ -13,6 +13,7 @@ because it is bad. Revisit on a quarterly discovery pass.
 | [Remotion skills](https://github.com/remotion-dev/skills) | No standalone license file at the pinned commit. | A clear license file or written permission from the maintainer. |
 | [design-taste-frontend](https://skills.sh/leonxlnx/taste-skill/design-taste-frontend) | Popular, but the provenance and review depth are not yet enough for a default. | A source review and a head-to-head with `emil-design-eng`. |
 | [Addy Osmani: web-quality-skills](https://github.com/addyosmani/web-quality-skills) | Potentially useful for Lighthouse and Core Web Vitals, but overlaps `performance-optimization` and `react-best-practices`. | A project with a hard performance budget and no existing measurement loop. |
+| [farmage/opencode-skills](https://github.com/farmage/opencode-skills) | 67 generic language/framework skills; broad, duplicative, and a large trigger surface. | A project that wants a language reference pack and will scope the install. |
 | [kcd-skills](https://github.com/kentcdodds/kcd-skills) | Tuned to Kent's Kody setup and private packages. `autopilot` is the generic piece. | A Kody user, or a need for the generic autopilot workflow. |
 | [t3stack full-send](https://github.com/t3dotgg/tstack) | Depends on `sol-loop`, `file-pr`, `babysit-pr`, and comment formatting. The default includes the last three but not the autonomous merge loop. | A team that wants an agent to merge unattended with a named approval policy. |
 

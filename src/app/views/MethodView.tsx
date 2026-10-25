@@ -101,6 +101,12 @@ const COMPARISON = [
     take: "The ship layer. Problem-first PRs, CI babysitting, and multi-model council review without a whole new workflow.",
     href: "https://github.com/t3dotgg/tstack",
   },
+  {
+    name: "H190K / OpenCode",
+    role: "Cross-agent orchestration",
+    take: "The OpenCode-first layer. Background workers, parallel dispatch, and Trace MCP, written as portable markdown rather than a framework.",
+    href: "https://github.com/H190K/agent-skills-hub",
+  },
 ];
 
 export function MethodView() {
@@ -236,7 +242,7 @@ export function MethodView() {
         <div className="mt-4 rounded-xl border border-[var(--line)] bg-[var(--card)] p-4 text-[0.8rem] leading-relaxed text-[color:var(--muted)]">
           <span className="mono mr-2 text-[8px]">How</span>
           Symlinks by default, so one <span className="mono-lc">git pull</span> updates every install.
-          A manifest at <span className="mono-lc">~/.skillfoundry/manifest.json</span> tracks what this
+          A manifest at <span className="mono-lc">~/.loadout/manifest.json</span> tracks what this
           tool owns. Existing skills are never overwritten unless they are managed.
         </div>
       </section>
@@ -309,7 +315,7 @@ export function MethodView() {
           ))}
         </div>
         <p className="mt-4 max-w-3xl text-[0.76rem] leading-relaxed text-[color:var(--muted)]">
-          Each vendored skill keeps its upstream license. Skill Foundry's own code and metadata are
+          Each vendored skill keeps its upstream license. Loadout's own code and metadata are
           MIT. If you maintain one of these skills and want it removed or corrected, open an issue in
           this repository.
         </p>

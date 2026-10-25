@@ -1340,7 +1340,8 @@
         "default",
         "architect",
         "design",
-        "systems"
+        "systems",
+        "opencode"
       ],
       "tags": [
         "diagrams",
@@ -1380,7 +1381,8 @@
         "default",
         "design",
         "product",
-        "systems"
+        "systems",
+        "opencode"
       ],
       "tags": [
         "browser",
@@ -1530,7 +1532,8 @@
       ],
       "profiles": [
         "default",
-        "meta"
+        "meta",
+        "opencode"
       ],
       "tags": [
         "discovery",
@@ -1612,6 +1615,120 @@
         "improvement"
       ],
       "signal": "From Lauren Tan's pstack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "background-coding-agents",
+      "name": "Background Coding Agents",
+      "summary": "Run Claude, Codex, or OpenCode as isolated background workers with prompt files, worktrees, and provenance receipts.",
+      "why": "Long jobs should not sit in the foreground or share your checkout. This skill gives every worker its own auth home, worktree, brief, completion signal, and receipt, so a multi-hour run is auditable instead of ambient.",
+      "useWhen": [
+        "A build, refactor, review, or issue-to-PR loop will run for hours.",
+        "You want several long jobs at once without them touching your main checkout.",
+        "You need a worker to run on a different model or harness than the one you are using."
+      ],
+      "notFor": "Small edits, read-only lookups, or any job where the setup cost exceeds the work.",
+      "category": "systems",
+      "tier": "specialist",
+      "source": {
+        "id": "h190k",
+        "path": "skills/background-coding-agents"
+      },
+      "requires": [],
+      "pairsWith": [
+        "show-me-your-work",
+        "git-workflow-and-versioning",
+        "council",
+        "dispatching-parallel-agents"
+      ],
+      "profiles": [
+        "opencode",
+        "ship"
+      ],
+      "tags": [
+        "orchestration",
+        "workers",
+        "worktrees",
+        "cross-agent"
+      ],
+      "setup": "Requires the claude, codex, or opencode CLI. Authenticate each worker home in the foreground before launching it.",
+      "signal": "OpenCode-first worker protocol with measured launch forms",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "dispatching-parallel-agents",
+      "name": "Dispatching Parallel Agents",
+      "summary": "Fan out independent problems to focused agents in one batch, then integrate and verify the result.",
+      "why": "Parallelism is only useful when the work is actually independent. This skill splits by domain, dispatches every lane together, and makes integration and verification the parent agent’s job.",
+      "useWhen": [
+        "Two or more failures or subsystems are independent.",
+        "Sequential work would waste wall-clock time.",
+        "You can give each lane a clean boundary and a checkable result."
+      ],
+      "notFor": "Coupled changes that share files or state, or a single problem that needs one coherent context.",
+      "category": "build",
+      "tier": "specialist",
+      "source": {
+        "id": "h190k",
+        "path": "skills/dispatching-parallel-agents"
+      },
+      "requires": [],
+      "pairsWith": [
+        "background-coding-agents",
+        "code-review",
+        "show-me-your-work"
+      ],
+      "profiles": [
+        "opencode"
+      ],
+      "tags": [
+        "parallel",
+        "subagents",
+        "fan-out"
+      ],
+      "signal": "From the OpenCode-first H190K pack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "trace-mcp",
+      "name": "Trace MCP",
+      "summary": "Precomputed code intelligence over MCP: symbols, outlines, call and import graphs, impact, quality gates, and security scans.",
+      "why": "Reading files one at a time is a poor interface for a large repo. Trace serves a precomputed graph, so an agent can ask structural questions without loading the tree into context. The skill covers registration, presets, and the batching doctrine.",
+      "useWhen": [
+        "You need symbol search, call graphs, or change impact on a large codebase.",
+        "An agent is spending too much context reading files to understand structure.",
+        "You want quality or security gates exposed as MCP tools."
+      ],
+      "notFor": "Small repos where reading the relevant files is faster, or a one-off grep.",
+      "category": "systems",
+      "tier": "specialist",
+      "source": {
+        "id": "h190k",
+        "path": "skills/trace-mcp"
+      },
+      "requires": [],
+      "pairsWith": [
+        "how",
+        "codebase-design",
+        "mcp-builder"
+      ],
+      "profiles": [
+        "opencode",
+        "systems"
+      ],
+      "tags": [
+        "mcp",
+        "code-intelligence",
+        "graphs"
+      ],
+      "setup": "Register trace-mcp as a stdio MCP server. The skill documents the presets and the load-tools-then-batch call order.",
+      "signal": "From the OpenCode-first H190K pack",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"

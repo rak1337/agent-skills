@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-25T17:04:56.683Z",
+  "generatedAt": "2026-10-25T17:19:53.716Z",
   "sources": [
     {
       "id": "mattpocock",
@@ -77,6 +77,12 @@
       "id": "rea",
       "repo": "morluto/rea",
       "commit": "ff6d96b",
+      "license": "MIT"
+    },
+    {
+      "id": "h190k",
+      "repo": "H190K/agent-skills-hub",
+      "commit": "c7d7fd7",
       "license": "MIT"
     }
   ],
@@ -466,6 +472,33 @@
       "treeHash": "6e6f1de19593b453616cef690f4676612a4bbc837be1c7872f2616b589bf041d",
       "bytes": 23125,
       "files": 5,
+      "safety": "low"
+    },
+    {
+      "id": "background-coding-agents",
+      "source": "h190k",
+      "path": "skills/background-coding-agents",
+      "treeHash": "7bfc9638c1a04a72dd44254a0c801ee48ceaebfcf01add6fc160b2a1e32069e1",
+      "bytes": 12352,
+      "files": 1,
+      "safety": "review"
+    },
+    {
+      "id": "dispatching-parallel-agents",
+      "source": "h190k",
+      "path": "skills/dispatching-parallel-agents",
+      "treeHash": "86ba1bd1af5b5ffe1b54d74c93f205d610da81d6ca922c5781669c0b0a2054e3",
+      "bytes": 6459,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "trace-mcp",
+      "source": "h190k",
+      "path": "skills/trace-mcp",
+      "treeHash": "da8e9b4484d1665fe6a1cd6ade2f2d264aebcf2d134be9a06df8a092801dba61",
+      "bytes": 14140,
+      "files": 1,
       "safety": "low"
     }
   ]

@@ -106,6 +106,6 @@ export function resolveTargets(
 }
 
 export function manifestPath(global: boolean, project?: string): string {
-  if (global) return join(homedir(), ".skillfoundry", "manifest.json");
-  return join(resolve(project ?? process.cwd()), ".skillfoundry", "manifest.json");
+  if (global) return join(homedir(), ".loadout", "manifest.json");
+  return join(resolve(project ?? process.cwd()), ".loadout", "manifest.json");
 }

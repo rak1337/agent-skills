@@ -1,9 +1,9 @@
 ---
-name: skill-foundry-refresh
-description: Refresh the Skill Foundry catalog from pinned upstream sources. Use when the user asks to update, audit, prune, or deprecate skills in this repository, or asks what changed upstream.
+name: loadout-refresh
+description: Refresh the Loadout catalog from pinned upstream sources. Use when the user asks to update, audit, prune, or deprecate skills in this repository, or asks what changed upstream.
 ---
 
-# Refresh Skill Foundry
+# Refresh Loadout
 
 You are the curator. The pipeline may detect, download, diff, scan, and report. You decide whether
 the catalog changes. Read `docs/refresh.md` and `docs/curation.md` before acting.
@@ -11,7 +11,7 @@ the catalog changes. Read `docs/refresh.md` and `docs/curation.md` before acting
 ## 1. Check
 
 ```bash
-pnpm skf refresh --check
+pnpm loadout refresh --check
 ```
 
 Read `reports/latest.json`. For every source with `status: "behind"`, list the changed skills and
@@ -20,7 +20,7 @@ their file changes. Do not apply anything yet.
 For a single source:
 
 ```bash
-pnpm skf refresh --check --source <id>
+pnpm loadout refresh --check --source <id>
 ```
 
 ## 2. Review
@@ -40,7 +40,7 @@ A changed `description` is a trigger change. Re-check overlaps before keeping it
 If the change clears the rubric:
 
 ```bash
-pnpm skf refresh --apply
+pnpm loadout refresh --apply
 pnpm catalog:build
 pnpm check
 ```
@@ -63,7 +63,7 @@ new path or deprecate the entry.
 ```bash
 pnpm catalog:build
 pnpm check
-pnpm skf install <changed-skill> --agent codex --project /tmp/foundry-smoke --dry-run
+pnpm loadout install <changed-skill> --agent codex --project /tmp/foundry-smoke --dry-run
 pnpm screenshot
 ```
 

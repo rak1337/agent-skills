@@ -1,10 +1,9 @@
 import { NavLink, Link } from "react-router-dom";
-import { BookOpen, Compass, LayoutGrid, Package, RefreshCw, X, Sun, Moon, ArrowUpRight } from "lucide-react";
+import { BookOpen, Compass, LayoutGrid, Package, RefreshCw, X, ArrowUpRight, Moon } from "lucide-react";
 import { catalog } from "../lib/catalog";
 import { cn } from "../lib/cn";
 import { Logo } from "./Logo";
 import { useLockBody } from "../lib/hooks";
-import type { Theme } from "../lib/hooks";
 
 const NAV = [
   { to: "/", label: "Atlas", icon: Compass, end: true },
@@ -14,17 +13,7 @@ const NAV = [
   { to: "/method", label: "Method", icon: BookOpen },
 ];
 
-export function Sidebar({
-  open,
-  onClose,
-  theme,
-  onToggleTheme,
-}: {
-  open: boolean;
-  onClose: () => void;
-  theme: Theme;
-  onToggleTheme: () => void;
-}) {
+export function Sidebar({ open, onClose }: { open: boolean; onClose: () => void }) {
   useLockBody(open);
 
   return (
@@ -89,10 +78,19 @@ export function Sidebar({
             <div className="flex items-center justify-between">
               <span className="mono text-[8px] text-[color:var(--muted)]">Daily driver</span>
               <span className="mono text-[8px] text-[color:var(--saffron)]">
-                {catalog.stats.defaultCount}
+                {catalog.stats.defaultCount}/{catalog.stats.defaultCount}
               </span>
             </div>
-            <p className="mt-2 text-[0.78rem] leading-relaxed text-[color:var(--ink-2)]">
+            <div className="mt-3 grid grid-cols-6 gap-1" aria-hidden="true">
+              {Array.from({ length: catalog.stats.defaultCount }).map((_, index) => (
+                <span
+                  key={index}
+                  className="h-1.5 rounded-full"
+                  style={{ background: index < 8 ? "var(--saffron)" : "var(--cobalt)" }}
+                />
+              ))}
+            </div>
+            <p className="mt-3 text-[0.78rem] leading-relaxed text-[color:var(--ink-2)]">
               The twelve skills installed by default, in one command.
             </p>
             <Link
@@ -105,14 +103,10 @@ export function Sidebar({
           </div>
 
           <div className="flex items-center justify-between border-t border-[var(--line)] pt-3">
-            <button
-              type="button"
-              onClick={onToggleTheme}
-              className="inline-flex items-center gap-1.5 text-[0.75rem] text-[color:var(--muted)] hover:text-[color:var(--ink)]"
-            >
-              {theme === "dark" ? <Sun className="h-3.5 w-3.5" /> : <Moon className="h-3.5 w-3.5" />}
-              {theme === "dark" ? "Light" : "Dark"}
-            </button>
+            <span className="inline-flex items-center gap-1.5 text-[0.75rem] text-[color:var(--muted)]">
+              <Moon className="h-3.5 w-3.5" />
+              Dark by design
+            </span>
             <a
               href="https://agentskills.io/specification"
               target="_blank"

@@ -1,5 +1,5 @@
 {
-  "name": "skill-foundry",
+  "name": "loadout",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -9,7 +9,7 @@
     "node": ">=22.20"
   },
   "bin": {
-    "skf": "./bin/skf.mjs"
+    "loadout": "./bin/loadout.mjs"
   },
   "scripts": {
     "dev": "vite",
@@ -18,11 +18,12 @@
     "catalog:build": "tsx src/scripts/build-catalog.ts",
     "check": "tsc --noEmit && vitest run && tsx src/scripts/validate.ts",
     "test": "vitest run",
-    "skf": "tsx src/cli/index.ts",
+    "loadout": "tsx src/cli/index.ts",
     "refresh": "tsx src/scripts/refresh.ts",
     "doctor": "tsx src/cli/index.ts doctor",
     "screenshot": "tsx src/scripts/screenshot.ts",
-    "refresh:seed": "tsx src/scripts/seed-report.ts"
+    "refresh:seed": "tsx src/scripts/seed-report.ts",
+    "weekly": "bash scripts/weekly.sh"
   },
   "dependencies": {
     "@fontsource-variable/bricolage-grotesque": "^5.2.8",

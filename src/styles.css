@@ -4,48 +4,27 @@
 @source not "../.cache";
 
 :root {
-  --paper: #efeee7;
-  --paper-2: #e5e4da;
-  --card: #f8f8f2;
-  --ink: #111516;
-  --ink-2: #2c3334;
-  --muted: #646c6c;
-  --line: rgba(17, 21, 22, 0.14);
-  --line-strong: rgba(17, 21, 22, 0.32);
-  --cobalt: #2647ff;
-  --saffron: #f3a900;
-  --vermillion: #e84727;
-  --moss: #46603c;
-  --plum: #734377;
-  --teal: #0b7b76;
-  --slate: #5c6673;
-  --paper-on-ink: #f3f1e9;
-  --panel: #111516;
-  --panel-ink: #f3f1e9;
-  --shadow: rgba(17, 21, 22, 0.9);
-  --radius: 16px;
-}
-
-[data-theme="dark"] {
-  --paper: #0d1112;
-  --paper-2: #141a1b;
-  --card: #161d1e;
-  --ink: #f2f0e8;
-  --ink-2: #d7d6cc;
-  --muted: #9aa2a1;
-  --line: rgba(242, 240, 232, 0.16);
-  --line-strong: rgba(242, 240, 232, 0.34);
-  --cobalt: #6a80ff;
-  --saffron: #ffc23d;
+  color-scheme: dark;
+  --paper: #080a0b;
+  --paper-2: #0c0f10;
+  --card: #111617;
+  --ink: #f2efe6;
+  --ink-2: #d4d2c7;
+  --muted: #98a0a0;
+  --line: rgba(242, 239, 230, 0.13);
+  --line-strong: rgba(242, 239, 230, 0.3);
+  --cobalt: #5b73ff;
+  --saffron: #ffbf3f;
   --vermillion: #ff6848;
-  --moss: #8dad7d;
-  --plum: #c08cc4;
-  --teal: #48c9c1;
-  --slate: #a6b0bd;
-  --paper-on-ink: #101416;
-  --panel: #111516;
-  --panel-ink: #f3f1e9;
-  --shadow: rgba(0, 0, 0, 0.72);
+  --moss: #8fbf7f;
+  --plum: #c58ac9;
+  --teal: #4cc9c0;
+  --slate: #a7b1bd;
+  --paper-on-ink: #f2efe6;
+  --panel: #0e1415;
+  --panel-ink: #f2efe6;
+  --shadow: rgba(0, 0, 0, 0.75);
+  --radius: 16px;
 }
 
 @layer base {
@@ -57,11 +36,16 @@
 
   html {
     scroll-behavior: smooth;
+    color-scheme: dark;
   }
 
   body {
     margin: 0;
-    background: var(--paper);
+    background:
+      radial-gradient(900px 480px at 88% -8%, color-mix(in srgb, var(--cobalt) 16%, transparent), transparent 65%),
+      radial-gradient(700px 400px at 4% 18%, color-mix(in srgb, var(--saffron) 5%, transparent), transparent 70%),
+      var(--paper);
+    background-attachment: fixed;
     color: var(--ink);
     font-family: "Inter Tight Variable", "Inter Tight", ui-sans-serif, system-ui, sans-serif;
     font-size: 16px;
@@ -172,15 +156,15 @@
 }
 
 .btn-primary {
-  background: var(--ink);
-  color: var(--paper);
-  border-color: var(--ink);
+  background: var(--cobalt);
+  color: #fff;
+  border-color: var(--cobalt);
 }
 
 .btn-primary:hover {
-  background: var(--cobalt);
-  border-color: var(--cobalt);
-  color: #fff;
+  background: var(--saffron);
+  border-color: var(--saffron);
+  color: #080a0b;
 }
 
 .btn-ghost {
@@ -210,8 +194,10 @@
 
 .card-lift:hover {
   transform: translate(-3px, -3px);
-  box-shadow: 6px 6px 0 var(--shadow);
-  border-color: var(--ink);
+  box-shadow:
+    6px 6px 0 var(--shadow),
+    0 0 0 1px color-mix(in srgb, var(--cobalt) 60%, transparent);
+  border-color: var(--cobalt);
 }
 
 .hairline {
@@ -233,9 +219,9 @@
 }
 
 .chip-active {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--paper);
+  background: var(--cobalt);
+  border-color: var(--cobalt);
+  color: #fff;
 }
 
 .tag {
@@ -270,7 +256,7 @@
   min-height: 46px;
   border-radius: 10px;
   border: 1px solid var(--line-strong);
-  background: var(--card);
+  background: var(--paper-2);
   padding: 0 0.9rem;
   outline: none;
   transition: border-color 160ms ease;
@@ -288,23 +274,23 @@
   justify-content: center;
   border-radius: 4px;
   border: 1px solid var(--line);
-  background: var(--paper);
+  background: var(--paper-2);
   padding: 0 0.25rem;
   font-family: "JetBrains Mono Variable", monospace;
   font-size: 0.62rem;
   color: var(--muted);
 }
 
-.prose-foundry {
+.prose-loadout {
   color: var(--ink-2);
   font-size: 0.98rem;
   line-height: 1.7;
 }
 
-.prose-foundry h1,
-.prose-foundry h2,
-.prose-foundry h3,
-.prose-foundry h4 {
+.prose-loadout h1,
+.prose-loadout h2,
+.prose-loadout h3,
+.prose-loadout h4 {
   font-family: "Bricolage Grotesque Variable", sans-serif;
   color: var(--ink);
   letter-spacing: -0.03em;
@@ -313,50 +299,50 @@
   font-weight: 640;
 }
 
-.prose-foundry h1 {
+.prose-loadout h1 {
   font-size: 2rem;
 }
 
-.prose-foundry h2 {
+.prose-loadout h2 {
   font-size: 1.45rem;
   border-top: 1px solid var(--line);
   padding-top: 1.4rem;
 }
 
-.prose-foundry h3 {
+.prose-loadout h3 {
   font-size: 1.12rem;
 }
 
-.prose-foundry p {
+.prose-loadout p {
   margin: 0.8rem 0;
 }
 
-.prose-foundry ul,
-.prose-foundry ol {
+.prose-loadout ul,
+.prose-loadout ol {
   margin: 0.8rem 0;
   padding-left: 1.25rem;
 }
 
-.prose-foundry li {
+.prose-loadout li {
   margin: 0.35rem 0;
 }
 
-.prose-foundry li::marker {
+.prose-loadout li::marker {
   color: var(--cobalt);
 }
 
-.prose-foundry strong {
+.prose-loadout strong {
   color: var(--ink);
   font-weight: 650;
 }
 
-.prose-foundry a {
+.prose-loadout a {
   color: var(--cobalt);
   text-decoration: underline;
   text-underline-offset: 2px;
 }
 
-.prose-foundry code {
+.prose-loadout code {
   font-family: "JetBrains Mono Variable", monospace;
   font-size: 0.82em;
   background: color-mix(in srgb, var(--ink) 7%, transparent);
@@ -365,7 +351,7 @@
   padding: 0.1rem 0.3rem;
 }
 
-.prose-foundry pre {
+.prose-loadout pre {
   background: var(--panel);
   color: var(--panel-ink);
   border-radius: 10px;
@@ -375,7 +361,7 @@
   border: 1px solid var(--line);
 }
 
-.prose-foundry pre code {
+.prose-loadout pre code {
   background: transparent;
   border: 0;
   padding: 0;
@@ -384,40 +370,40 @@
   line-height: 1.65;
 }
 
-.prose-foundry blockquote {
+.prose-loadout blockquote {
   margin: 1rem 0;
   padding: 0.3rem 0 0.3rem 1rem;
   border-left: 3px solid var(--cobalt);
   color: var(--muted);
 }
 
-.prose-foundry table {
+.prose-loadout table {
   width: 100%;
   border-collapse: collapse;
   margin: 1rem 0;
   font-size: 0.85rem;
 }
 
-.prose-foundry th,
-.prose-foundry td {
+.prose-loadout th,
+.prose-loadout td {
   border: 1px solid var(--line);
   padding: 0.5rem 0.6rem;
   text-align: left;
   vertical-align: top;
 }
 
-.prose-foundry th {
+.prose-loadout th {
   background: color-mix(in srgb, var(--ink) 5%, transparent);
   font-weight: 600;
 }
 
-.prose-foundry hr {
+.prose-loadout hr {
   border: 0;
   border-top: 1px solid var(--line);
   margin: 1.5rem 0;
 }
 
-.prose-foundry input[type="checkbox"] {
+.prose-loadout input[type="checkbox"] {
   accent-color: var(--cobalt);
 }
 

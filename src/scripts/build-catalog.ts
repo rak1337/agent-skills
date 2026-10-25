@@ -73,7 +73,7 @@ export function buildCatalog(): Catalog {
       invocation: manual ? "manual" : "auto",
       profileIds: profileIds.get(skill.id) ?? [],
       requiresResolved: resolveRequires(skill.id, byId),
-      installCommand: `pnpm skf install ${skill.id} --agent all --global`,
+      installCommand: `pnpm loadout install ${skill.id} --agent all --global`,
     };
   });
 

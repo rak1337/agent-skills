@@ -110,7 +110,7 @@ async function githubMeta(repo: string): Promise<{
     const response = await fetch(`https://api.github.com/repos/${repo}`, {
       headers: {
         Accept: "application/vnd.github+json",
-        "User-Agent": "skill-foundry-refresh",
+        "User-Agent": "loadout-refresh",
       },
       signal: AbortSignal.timeout(15_000),
     });
@@ -131,7 +131,7 @@ async function githubMeta(repo: string): Promise<{
 }
 
 function downloadSource(source: Source, commit: string): string {
-  const root = mkdtempSync(join(tmpdir(), "skill-foundry-"));
+  const root = mkdtempSync(join(tmpdir(), "loadout-"));
   const tarball = join(root, "source.tar.gz");
   const response = execFileSync(
     "curl",
@@ -366,7 +366,7 @@ export function seedReport(): RefreshReport {
       deprecationCandidates: 0,
     },
     applied: [],
-    notes: ["Seeded from pinned upstream commits. Run `pnpm skf refresh --check`."],
+    notes: ["Seeded from pinned upstream commits. Run `pnpm loadout refresh --check`."],
   };
 }
 

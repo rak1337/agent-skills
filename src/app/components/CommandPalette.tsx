@@ -7,7 +7,7 @@ import { cn } from "../lib/cn";
 
 const PAGES = [
   { label: "Atlas", to: "/", icon: Compass, hint: "The overview" },
-  { label: "Index", to: "/library", icon: LayoutGrid, hint: "All 43 skills" },
+  { label: "Index", to: "/library", icon: LayoutGrid, hint: `All ${skills.length} skills` },
   { label: "Loadouts", to: "/loadouts", icon: Package, hint: "Pack for the job" },
   { label: "Refresh", to: "/refresh", icon: RefreshCw, hint: "Update the library" },
   { label: "Method", to: "/method", icon: BookOpen, hint: "How curation works" },

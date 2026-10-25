@@ -5,11 +5,11 @@ and report. A human or an accountable agent decides whether the catalog changes.
 
 ## Roles
 
-- **Detector**: `pnpm skf refresh --check`. Compares each pinned commit with the upstream branch,
+- **Detector**: `pnpm loadout refresh --check`. Compares each pinned commit with the upstream branch,
   downloads new snapshots, diffs every curated skill folder, and runs the static scan.
 - **Curator**: a human or an agent with read access to this repository. Reads the diff, applies the
   rubric, updates metadata, and writes the decision.
-- **Applier**: `pnpm skf refresh --apply`. Copies only reviewed folders, updates the pin, and
+- **Applier**: `pnpm loadout refresh --apply`. Copies only reviewed folders, updates the pin, and
   rebuilds the catalog. It refuses to pin a source if a curated skill path disappeared.
 
 ## The loop
@@ -17,7 +17,7 @@ and report. A human or an accountable agent decides whether the catalog changes.
 ### 1. Detect
 
 ```bash
-pnpm skf refresh --check
+pnpm loadout refresh --check
 ```
 
 Outputs:
@@ -60,7 +60,7 @@ Do not invent a fifth outcome called "merge it because it is newer". Age is not 
 Only after the review:
 
 ```bash
-pnpm skf refresh --apply
+pnpm loadout refresh --apply
 pnpm catalog:build
 pnpm check
 ```
@@ -77,7 +77,7 @@ It does **not** edit registry prose, change tiers, or deprecate anything. Those 
 ### 5. Verify
 
 - `pnpm check` passes.
-- `pnpm skf install <changed-skill> --agent codex --project /tmp/foundry-smoke --dry-run` resolves.
+- `pnpm loadout install <changed-skill> --agent codex --project /tmp/foundry-smoke --dry-run` resolves.
 - The skill detail page renders the new `SKILL.md`.
 - The safety tab reflects the new scan.
 - The screenshots still look correct if the UI copy changed.
@@ -103,7 +103,7 @@ pnpm check
 ```
 
 If the bad change was already committed, revert the commit rather than editing history. Re-run
-`pnpm skf refresh --check` after the revert; the source will show `behind` again, which is correct.
+`pnpm loadout refresh --check` after the revert; the source will show `behind` again, which is correct.
 
 ## Source pin rules
 
@@ -117,12 +117,12 @@ If the bad change was already committed, revert the commit rather than editing h
 ## Agent prompt
 
 ```text
-You are the curator for Skill Foundry. Read docs/refresh.md and docs/curation.md first.
+You are the curator for Loadout. Read docs/refresh.md and docs/curation.md first.
 
-1. Run `pnpm skf refresh --check` and read reports/latest.json.
+1. Run `pnpm loadout refresh --check` and read reports/latest.json.
 2. For every source with drift, read the upstream diff. Read the changed SKILL.md and every script.
 3. Apply the 100-point rubric. Decide one of: keep, update, watch, deprecate.
-4. If a skill should change, run `pnpm skf refresh --apply` and review the vendored diff.
+4. If a skill should change, run `pnpm loadout refresh --apply` and review the vendored diff.
 5. Update registry/skills.json (why, useWhen, notFor, lastReviewed, status).
 6. Run `pnpm catalog:build`, `pnpm check`, and screenshot the affected UI.
 7. Report what changed, what was rejected, and what is now deprecated.

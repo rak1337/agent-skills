@@ -1,8 +1,8 @@
 import { chromium } from "playwright-core";
-import { mkdirSync } from "node:fs";
+import { mkdirSync, readdirSync, rmSync } from "node:fs";
 import { join } from "node:path";
 
-const BASE = process.env.FOUNDRY_URL ?? "http://127.0.0.1:5173";
+const BASE = process.env.LOADOUT_URL ?? "http://127.0.0.1:5173";
 const OUT = "docs/screenshots";
 const CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 
@@ -16,6 +16,9 @@ const PAGES = [
 ];
 
 mkdirSync(OUT, { recursive: true });
+for (const file of readdirSync(OUT)) {
+  if (file.endsWith("-dark.png")) rmSync(join(OUT, file));
+}
 
 const browser = await chromium.launch({
   executablePath: CHROME,
@@ -24,14 +27,13 @@ const browser = await chromium.launch({
 const errors: string[] = [];
 
 for (const viewport of [
-  { name: "desktop", width: 1440, height: 1000, scheme: "light" as const },
-  { name: "mobile", width: 390, height: 844, scheme: "light" as const },
-  { name: "dark", width: 1440, height: 1000, scheme: "dark" as const },
+  { name: "desktop", width: 1440, height: 1000 },
+  { name: "mobile", width: 390, height: 844 },
 ]) {
   const context = await browser.newContext({
     viewport: { width: viewport.width, height: viewport.height },
     deviceScaleFactor: 1,
-    colorScheme: viewport.scheme,
+    colorScheme: "dark",
     reducedMotion: "reduce",
   });
   const page = await context.newPage();
@@ -41,10 +43,9 @@ for (const viewport of [
   page.on("pageerror", (error) => errors.push(`${viewport.name} pageerror: ${error.message}`));
 
   for (const entry of PAGES) {
-    if (viewport.name === "dark" && !["atlas", "skill"].includes(entry.name)) continue;
     await page.goto(`${BASE}${entry.path}`, { waitUntil: "networkidle", timeout: 30000 });
     await page.evaluate(() => document.fonts.ready);
-    await page.waitForTimeout(500);
+    await page.waitForTimeout(400);
     await page.screenshot({
       path: join(OUT, `${entry.name}-${viewport.name}.png`),
       fullPage: viewport.name !== "mobile",

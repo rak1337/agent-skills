@@ -1,9 +1,9 @@
-# Skill Foundry
+# Loadout
 
 **A curated, versioned skill library for coding agents.** One index, one installer, one refresh
 loop, and a deliberate answer to the question every skill list avoids: _why is this here?_
 
-![Skill Foundry atlas](docs/screenshots/atlas-desktop.png)
+![Loadout atlas](docs/screenshots/atlas-desktop.png)
 
 Works with Claude Code, Codex, Cursor, OpenCode, and DeepSeek Harness. Skills are plain
 [Agent Skills](https://agentskills.io): a folder with a `SKILL.md`, optional scripts, and optional
@@ -11,16 +11,16 @@ references. No runtime, no daemon, no lock-in.
 
 ## What this is
 
-- **43 skills, 13 upstream sources, 12 in the default loadout.** Every entry is pinned to a commit,
+- **46 skills, 14 upstream sources, 12 in the default loadout.** Every entry is pinned to a commit,
   licensed, and statically scanned.
 - **A composition, not a framework.** One primary skill per job, with the overlap decisions written
   down in [`docs/curation.md`](docs/curation.md).
-- **A local-first installer.** `skf` symlinks skills into the right directories for each agent. One
+- **A local-first installer.** `loadout` symlinks skills into the right directories for each agent. One
   `git pull` updates every project. A manifest tracks what it owns.
 - **A manual refresh loop.** Detect upstream drift, diff it, audit it, decide, apply. No silent
   auto-updates.
-- **A browseable atlas.** Search, filter, inspect the full `SKILL.md`, compare sources, build a
-  loadout, and copy the exact install command.
+- **A dark, browseable atlas.** Search, filter, inspect the full `SKILL.md`, compare sources, build
+  a loadout, and copy the exact install command. No light mode, no theme toggle.
 
 ## Quick start
 
@@ -41,27 +41,27 @@ Install the default loadout for the agents you use:
 Or run the installer directly:
 
 ```bash
-./bin/skf install --profile default --agent all --global
+./bin/loadout install --profile default --agent all --global
 ```
 
 Install for one agent, or into the current project:
 
 ```bash
-./bin/skf install --profile default --agent claude-code --global
-./bin/skf install tdd code-review --agent codex
+./bin/loadout install --profile default --agent claude-code --global
+./bin/loadout install tdd code-review --agent codex
 ```
 
 Check what is installed and whether the links are healthy:
 
 ```bash
-./bin/skf status --global
-./bin/skf doctor --global
+./bin/loadout status --global
+./bin/loadout doctor --global
 ```
 
 Remove only what this tool installed:
 
 ```bash
-./bin/skf remove --global
+./bin/loadout remove --global
 ```
 
 ### Agent paths
@@ -71,7 +71,7 @@ Remove only what this tool installed:
 | Claude Code | `~/.claude/skills` | `.claude/skills` |
 | Codex | `~/.agents/skills` | `.agents/skills` |
 | Cursor | `~/.cursor/skills` | `.agents/skills` |
-| OpenCode | `~/.config/opencode/skills` | `.agents/skills` |
+| OpenCode | `~/.config/opencode/skills` | `.agents/skills` (also `.opencode/skills`) |
 | DeepSeek Harness | `~/.dsh/skills` | `.dsh/skills` |
 | Universal | `~/.config/agents/skills` | `.agents/skills` |
 
@@ -105,14 +105,15 @@ work before, during, and after code.
 | `product` | The full feature lifecycle | 10 |
 | `architect` | Boundaries, modules, diagrams, explanation | 9 |
 | `design` | Visual direction, motion, mobile, edge cases | 8 |
-| `ship` | Review, security, commits, PR, CI, consensus | 9 |
+| `ship` | Review, security, commits, PR, CI, consensus, background workers | 10 |
 | `secure` | Auth, input, secrets, independent audit | 4 |
-| `systems` | Diagrams, browser, MCP, audits, reverse engineering | 5 |
+| `systems` | Diagrams, browser, MCP, code intelligence, audits, reverse engineering | 6 |
 | `meta` | Discovery, authoring, evaluation, reflection | 7 |
+| `opencode` | Background workers, parallel dispatch, Trace MCP, diagrams, browser | 6 |
 
 ```bash
-./bin/skf install --profile architect --agent all --global
-./bin/skf profiles
+./bin/loadout install --profile architect --agent all --global
+./bin/loadout profiles
 ```
 
 ## Why this selection
@@ -130,6 +131,8 @@ all of them creates duplicate triggers and conflicting process. The library pick
 - **Anthropic** for aesthetic direction, MCP servers, and skill authoring.
 - **Vercel** for Web Interface Guidelines and React performance.
 - **Theo Browne's tstack** for problem-first PRs, CI babysitting, and council review.
+- **H190K** for OpenCode-native orchestration: background workers across Claude/Codex/OpenCode,
+  parallel dispatch, and Trace MCP.
 - **tt-a1i/archify**, **Vercel agent-browser**, **Cloudflare security-audit**, and **REA** for
   systems work that needs a real tool, not another prompt.
 
@@ -142,9 +145,9 @@ layer under another one. See [`docs/curation.md`](docs/curation.md) for the full
 The refresh bot is a playbook, not a daemon.
 
 ```bash
-./bin/skf refresh --check              # compare every source with its pin
-./bin/skf refresh --source mattpocock  # one source
-./bin/skf refresh --apply              # apply reviewed changes and rebuild
+./bin/loadout refresh --check              # compare every source with its pin
+./bin/loadout refresh --source mattpocock  # one source
+./bin/loadout refresh --apply              # apply reviewed changes and rebuild
 ```
 
 The check writes `reports/latest.json` and `reports/refresh-YYYY-MM-DD.md`. It does not change the
@@ -155,8 +158,8 @@ is left alone.
 Paste this into Claude, Codex, or DeepSeek when you want a refresh:
 
 ```text
-You are the curator for Skill Foundry. Read docs/refresh.md first.
-Run `pnpm skf refresh --check`, inspect every diff, apply the rubric in docs/curation.md,
+You are the curator for Loadout. Read docs/refresh.md first.
+Run `pnpm loadout refresh --check`, inspect every diff, apply the rubric in docs/curation.md,
 then update or deprecate. Do not auto-merge a skill because it is popular.
 ```
 
@@ -164,18 +167,30 @@ The full workflow, including rollback, discovery, and the deprecation gate, is i
 [`docs/refresh.md`](docs/refresh.md). Candidates under evaluation live in
 [`docs/watchlist.md`](docs/watchlist.md).
 
+### Weekly
+
+The same loop works in Claude Code, Codex, DeepSeek Harness, and OpenCode:
+
+```bash
+./scripts/weekly.sh
+```
+
+It pulls, rebuilds, checks every source, and runs the tests. It never applies or pushes. Paste the
+single prompt in [`docs/weekly.md`](docs/weekly.md), review the report, then apply. The
+OpenCode-specific setup and skill profile are in [`docs/opencode.md`](docs/opencode.md).
+
 ## Repository layout
 
 ```text
 registry/           curated metadata, sources, profiles, categories, vendor lock
 vendor/             pinned upstream skill folders, grouped by source
 src/app/            the atlas UI
-src/cli/            the `skf` CLI
+src/cli/            the `loadout` CLI
 src/lib/            registry, hashing, safety, install, refresh
 src/scripts/        catalog build, validation, refresh, screenshots
 scripts/            bootstrap and local setup helpers
 reports/            latest and dated refresh reports
-docs/               curation, refresh, install, screenshots
+docs/               curation, refresh, weekly, opencode, install, screenshots
 ```
 
 ## Development
@@ -183,7 +198,7 @@ docs/               curation, refresh, install, screenshots
 ```bash
 pnpm check          # typecheck + tests + registry validation
 pnpm build          # regenerate catalog, build the static UI
-pnpm screenshot     # capture desktop, mobile, and dark screenshots
+pnpm screenshot     # capture dark desktop and mobile screenshots
 ```
 
 The static build is in `dist/`. It uses a hash router, so it works from a plain file server or a
@@ -199,6 +214,6 @@ Report a problem with the scan or the catalog in `SECURITY.md`.
 
 ## License
 
-Skill Foundry's own code and metadata are MIT. Each vendored skill keeps its upstream license.
+Loadout's own code and metadata are MIT. Each vendored skill keeps its upstream license.
 See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) and the `LICENSE` file in each
 `vendor/<source>/` directory.

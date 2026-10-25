@@ -79,7 +79,7 @@
     {
       "id": "ship",
       "name": "Ship",
-      "shorthand": "9 skills",
+      "shorthand": "10 skills",
       "description": "Take a change from working tree to merge-ready: tests, review, risk check, security, commits, PR, CI babysitting, and consensus.",
       "useWhen": "The code is written and the remaining risk is in review, CI, or the merge process.",
       "skills": [
@@ -91,7 +91,8 @@
         "file-pr",
         "babysit-pr",
         "leaving-pr-comments",
-        "council"
+        "council",
+        "background-coding-agents"
       ]
     },
     {
@@ -110,7 +111,7 @@
     {
       "id": "systems",
       "name": "Systems",
-      "shorthand": "5 skills",
+      "shorthand": "6 skills",
       "description": "See and test the whole machine: validated diagrams, a browser CLI, MCP servers, independent security audits, and reverse engineering.",
       "useWhen": "The task is about a running system rather than the code inside one file.",
       "skills": [
@@ -118,7 +119,8 @@
         "agent-browser",
         "mcp-builder",
         "security-audit",
-        "rea"
+        "rea",
+        "trace-mcp"
       ]
     },
     {
@@ -135,6 +137,21 @@
         "find-skills",
         "skill-creator",
         "reflect"
+      ]
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "shorthand": "6 skills",
+      "description": "The OpenCode-native set: background workers, parallel dispatch, code intelligence over MCP, diagrams, browser work, and discovery.",
+      "useWhen": "You are working in OpenCode and want the harness-specific orchestration skills without the generic framework.",
+      "skills": [
+        "background-coding-agents",
+        "dispatching-parallel-agents",
+        "trace-mcp",
+        "agent-browser",
+        "archify",
+        "find-skills"
       ]
     }
   ]

@@ -55,6 +55,7 @@ The catalog deliberately does not install whole frameworks by default.
 | Emil Kowalski | Design engineering | Primary for motion, mobile, and UI polish. |
 | Anthropic `frontend-design` | Aesthetic direction and anti-template discipline | Complements Emil; it does not replace the craft rules. |
 | tstack | PR operations | Primary for PR writing, CI babysitting, council review. |
+| H190K | OpenCode-native orchestration | Primary for background workers, parallel dispatch, and Trace MCP. |
 | Archify | Diagram compiler | Primary for diagrams. It is not a Mermaid theme. |
 | `agent-browser` | Browser automation | Primary for browser work. `webapp-testing` is not also installed. |
 
@@ -102,8 +103,8 @@ Be skeptical of:
 ## Changing an entry
 
 1. Edit `registry/skills.json` (or `sources.json` for a pin).
-2. If the skill body changes, run `pnpm skf refresh --check --source <id>`, read the diff, then
-   `pnpm skf refresh --apply`.
+2. If the skill body changes, run `pnpm loadout refresh --check --source <id>`, read the diff, then
+   `pnpm loadout refresh --apply`.
 3. Re-score the rubric. Update `why`, `useWhen`, `notFor`, `lastReviewed`.
 4. Run `pnpm catalog:build`, `pnpm check`, and `pnpm screenshot`.
 5. In the pull request, state what changed, why it stays, and what would make it leave.

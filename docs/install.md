@@ -1,27 +1,27 @@
 # Install
 
-`skf` installs plain Agent Skills folders into the directories each harness already scans. It does
+`loadout` installs plain Agent Skills folders into the directories each harness already scans. It does
 not patch prompts, start a server, or modify agent configuration.
 
 ## Commands
 
 ```bash
 # default profile, every supported agent, for the current user
-./bin/skf install --global
+./bin/loadout install --global
 
 # one profile, one agent
-./bin/skf install --profile design --agent cursor --global
+./bin/loadout install --profile design --agent cursor --global
 
 # named skills, current project
-./bin/skf install tdd code-review --agent codex
+./bin/loadout install tdd code-review --agent codex
 
 # see the plan without writing
-./bin/skf install --profile default --agent all --dry-run
+./bin/loadout install --profile default --agent all --dry-run
 
 # inspect and remove
-./bin/skf status --global
-./bin/skf doctor --global
-./bin/skf remove --global
+./bin/loadout status --global
+./bin/loadout doctor --global
+./bin/loadout remove --global
 ```
 
 `install` defaults to the `default` profile, the `all` agent set, and the current project. Add
@@ -34,13 +34,14 @@ not patch prompts, start a server, or modify agent configuration.
 | `claude-code` | `~/.claude/skills` | `.claude/skills` |
 | `codex` | `~/.agents/skills` | `.agents/skills` |
 | `cursor` | `~/.cursor/skills` | `.agents/skills` |
-| `opencode` | `~/.config/opencode/skills` | `.agents/skills` |
+| `opencode` | `~/.config/opencode/skills` | `.agents/skills` (also `.opencode/skills`) |
 | `dsh` | `~/.dsh/skills` | `.dsh/skills` |
 | `universal` | `~/.config/agents/skills` | `.agents/skills` |
 
 DeepSeek Harness scans both `~/.dsh/skills` and `~/.agents/skills`. Codex, Cursor, OpenCode, and
 DeepSeek all read a project-local `.agents/skills`, so the `all` set deduplicates to one project
-directory.
+directory. OpenCode also reads `.opencode/skills` and `~/.claude/skills`; see
+[`opencode.md`](opencode.md).
 
 ## Symlink or copy
 
@@ -54,8 +55,8 @@ The default is a symlink from the agent directory to `vendor/<source>/<skill>` i
 
 The installer writes:
 
-- `~/.skillfoundry/manifest.json` for global installs.
-- `<project>/.skillfoundry/manifest.json` for project installs.
+- `~/.loadout/manifest.json` for global installs.
+- `<project>/.loadout/manifest.json` for project installs.
 
 Each entry records the skill, source, method, install time, tree hash, and agent. `remove` only
 touches paths in this manifest. An existing skill that this tool does not own is skipped, never
@@ -74,10 +75,10 @@ Code and Codex discover skills at session start. DeepSeek Harness watches its ro
 without a restart.
 
 **A skill appears twice.** You installed it into both a shared and an agent-specific directory.
-Remove one with `skf remove --agent ...` or delete the redundant manifest entry. DeepSeek gives
+Remove one with `loadout remove --agent ...` or delete the redundant manifest entry. DeepSeek gives
 `~/.dsh/skills` priority over `~/.agents/skills`.
 
-**A symlink is broken.** You moved or cloned the repository. Re-run `./bin/skf install ... --force`
+**A symlink is broken.** You moved or cloned the repository. Re-run `./bin/loadout install ... --force`
 from the new location, or remove and reinstall.
 
 **A copied skill shows as modified.** You edited it. Use `--force` to replace it with the pinned
@@ -92,5 +93,5 @@ version, or remove it from the manifest and keep your version.
 
 The skill page lists the setup when one is required.
 
-**Windows.** Symlinks may need Developer Mode or an elevated shell. `skf` uses a junction for
+**Windows.** Symlinks may need Developer Mode or an elevated shell. `loadout` uses a junction for
 directories and falls back to `--copy` if symlink creation fails.

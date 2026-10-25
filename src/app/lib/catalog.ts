@@ -84,7 +84,7 @@ export function installCommand(options: {
   agent?: string;
   global?: boolean;
 }): string {
-  const parts = ["pnpm skf install"];
+  const parts = ["pnpm loadout install"];
   if (options.skillIds && options.skillIds.length > 0) {
     parts.push(...options.skillIds);
   } else if (options.profile) {

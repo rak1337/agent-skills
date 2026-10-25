@@ -4,7 +4,7 @@ import { RefreshCw } from "lucide-react";
 import { Sidebar } from "./Sidebar";
 import { TopBar } from "./TopBar";
 import { CommandPalette } from "./CommandPalette";
-import { useKeyboardShortcut, useTheme } from "../lib/hooks";
+import { useKeyboardShortcut } from "../lib/hooks";
 import { Logo } from "./Logo";
 import { catalog } from "../lib/catalog";
 
@@ -30,7 +30,7 @@ function ScrollToTop() {
   useEffect(() => {
     const segment = pathname.split("/").filter(Boolean)[0];
     const title = segment === "skill" ? "Skill" : (TITLES[`/${segment ?? ""}`] ?? "Atlas");
-    document.title = `${title} · Skill Foundry`;
+    document.title = `${title} · Loadout`;
   }, [pathname]);
   return null;
 }
@@ -76,21 +76,15 @@ function Footer() {
 export function AppShell() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [paletteOpen, setPaletteOpen] = useState(false);
-  const { theme, toggle } = useTheme();
 
   useKeyboardShortcut("k", () => setPaletteOpen((open) => !open), { meta: true });
 
   return (
     <div className="grain min-h-screen">
       <ScrollToTop />
-      <Sidebar open={menuOpen} onClose={() => setMenuOpen(false)} theme={theme} onToggleTheme={toggle} />
+      <Sidebar open={menuOpen} onClose={() => setMenuOpen(false)} />
       <div className="lg:pl-[252px]">
-        <TopBar
-          onMenu={() => setMenuOpen(true)}
-          onSearch={() => setPaletteOpen(true)}
-          theme={theme}
-          onToggleTheme={toggle}
-        />
+        <TopBar onMenu={() => setMenuOpen(true)} onSearch={() => setPaletteOpen(true)} />
         <main className="mx-auto max-w-[1400px] px-4 pb-10 pt-6 sm:px-6 lg:px-8 lg:pt-8">
           <Outlet />
         </main>

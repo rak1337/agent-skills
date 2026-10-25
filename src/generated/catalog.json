@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-10-25T17:04:56.683Z",
+  "generatedAt": "2026-10-25T17:19:53.716Z",
   "stats": {
-    "total": 43,
-    "active": 43,
+    "total": 46,
+    "active": 46,
     "deprecated": 0,
     "defaultCount": 12,
     "categoryCounts": {
       "think": 4,
-      "build": 8,
+      "build": 9,
       "review": 5,
       "craft": 7,
       "communicate": 6,
       "ship": 5,
-      "systems": 5,
+      "systems": 7,
       "meta": 3
     },
     "tierCounts": {
       "core": 12,
       "recommended": 23,
-      "specialist": 5,
+      "specialist": 8,
       "reference": 3
     },
-    "sourceCount": 13,
-    "bytes": 19672052,
+    "sourceCount": 14,
+    "bytes": 19705003,
     "manualCount": 6,
     "safety": {
-      "low": 32,
-      "review": 11,
+      "low": 34,
+      "review": 12,
       "high": 0
     }
   },
@@ -175,7 +175,7 @@
     {
       "id": "ship",
       "name": "Ship",
-      "shorthand": "9 skills",
+      "shorthand": "10 skills",
       "description": "Take a change from working tree to merge-ready: tests, review, risk check, security, commits, PR, CI babysitting, and consensus.",
       "useWhen": "The code is written and the remaining risk is in review, CI, or the merge process.",
       "skills": [
@@ -187,7 +187,8 @@
         "file-pr",
         "babysit-pr",
         "leaving-pr-comments",
-        "council"
+        "council",
+        "background-coding-agents"
       ]
     },
     {
@@ -206,7 +207,7 @@
     {
       "id": "systems",
       "name": "Systems",
-      "shorthand": "5 skills",
+      "shorthand": "6 skills",
       "description": "See and test the whole machine: validated diagrams, a browser CLI, MCP servers, independent security audits, and reverse engineering.",
       "useWhen": "The task is about a running system rather than the code inside one file.",
       "skills": [
@@ -214,7 +215,8 @@
         "agent-browser",
         "mcp-builder",
         "security-audit",
-        "rea"
+        "rea",
+        "trace-mcp"
       ]
     },
     {
@@ -231,6 +233,21 @@
         "find-skills",
         "skill-creator",
         "reflect"
+      ]
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "shorthand": "6 skills",
+      "description": "The OpenCode-native set: background workers, parallel dispatch, code intelligence over MCP, diagrams, browser work, and discovery.",
+      "useWhen": "You are working in OpenCode and want the harness-specific orchestration skills without the generic framework.",
+      "skills": [
+        "background-coding-agents",
+        "dispatching-parallel-agents",
+        "trace-mcp",
+        "agent-browser",
+        "archify",
+        "find-skills"
       ]
     }
   ],
@@ -390,6 +407,18 @@
       "defaultBranch": "main",
       "whyTrust": "An evidence-first reverse-engineering MCP that spans binaries, Electron, .NET, Android, and runtime behavior.",
       "homepage": "https://rea.tools"
+    },
+    {
+      "id": "h190k",
+      "repo": "H190K/agent-skills-hub",
+      "url": "https://github.com/H190K/agent-skills-hub",
+      "author": "Hasan Albehadili (H190K)",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "commit": "c7d7fd7",
+      "defaultBranch": "main",
+      "whyTrust": "OpenCode-first, commit-pinned skills with measured tool behavior, pure markdown, and no scripts.",
+      "homepage": "https://github.com/H190K/agent-skills-hub"
     }
   ],
   "skills": [
@@ -472,7 +501,7 @@
         "architect"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install grilling --agent all --global"
+      "installCommand": "pnpm loadout install grilling --agent all --global"
     },
     {
       "id": "constraint-driven-development",
@@ -575,7 +604,7 @@
         "product"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install constraint-driven-development --agent all --global"
+      "installCommand": "pnpm loadout install constraint-driven-development --agent all --global"
     },
     {
       "id": "spec-driven-development",
@@ -653,7 +682,7 @@
       "requiresResolved": [
         "grilling"
       ],
-      "installCommand": "pnpm skf install spec-driven-development --agent all --global"
+      "installCommand": "pnpm loadout install spec-driven-development --agent all --global"
     },
     {
       "id": "planning-and-task-breakdown",
@@ -733,7 +762,7 @@
         "grilling",
         "spec-driven-development"
       ],
-      "installCommand": "pnpm skf install planning-and-task-breakdown --agent all --global"
+      "installCommand": "pnpm loadout install planning-and-task-breakdown --agent all --global"
     },
     {
       "id": "tdd",
@@ -833,7 +862,7 @@
         "ship"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install tdd --agent all --global"
+      "installCommand": "pnpm loadout install tdd --agent all --global"
     },
     {
       "id": "incremental-implementation",
@@ -920,7 +949,7 @@
         "planning-and-task-breakdown",
         "spec-driven-development"
       ],
-      "installCommand": "pnpm skf install incremental-implementation --agent all --global"
+      "installCommand": "pnpm loadout install incremental-implementation --agent all --global"
     },
     {
       "id": "diagnosing-bugs",
@@ -1013,7 +1042,7 @@
         "default"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install diagnosing-bugs --agent all --global"
+      "installCommand": "pnpm loadout install diagnosing-bugs --agent all --global"
     },
     {
       "id": "doubt-driven-development",
@@ -1090,7 +1119,7 @@
         "secure"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install doubt-driven-development --agent all --global"
+      "installCommand": "pnpm loadout install doubt-driven-development --agent all --global"
     },
     {
       "id": "codebase-design",
@@ -1177,7 +1206,7 @@
         "architect"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install codebase-design --agent all --global"
+      "installCommand": "pnpm loadout install codebase-design --agent all --global"
     },
     {
       "id": "improve-codebase-architecture",
@@ -1284,7 +1313,7 @@
         "domain-modeling",
         "grilling"
       ],
-      "installCommand": "pnpm skf install improve-codebase-architecture --agent all --global"
+      "installCommand": "pnpm loadout install improve-codebase-architecture --agent all --global"
     },
     {
       "id": "api-and-interface-design",
@@ -1357,7 +1386,7 @@
         "architect"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install api-and-interface-design --agent all --global"
+      "installCommand": "pnpm loadout install api-and-interface-design --agent all --global"
     },
     {
       "id": "domain-modeling",
@@ -1446,7 +1475,7 @@
         "architect"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install domain-modeling --agent all --global"
+      "installCommand": "pnpm loadout install domain-modeling --agent all --global"
     },
     {
       "id": "code-review",
@@ -1530,7 +1559,7 @@
         "secure"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install code-review --agent all --global"
+      "installCommand": "pnpm loadout install code-review --agent all --global"
     },
     {
       "id": "code-simplification",
@@ -1615,7 +1644,7 @@
       "requiresResolved": [
         "code-review"
       ],
-      "installCommand": "pnpm skf install code-simplification --agent all --global"
+      "installCommand": "pnpm loadout install code-simplification --agent all --global"
     },
     {
       "id": "security-and-hardening",
@@ -1755,7 +1784,7 @@
         "secure"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install security-and-hardening --agent all --global"
+      "installCommand": "pnpm loadout install security-and-hardening --agent all --global"
     },
     {
       "id": "performance-optimization",
@@ -1832,7 +1861,7 @@
       "invocation": "auto",
       "profileIds": [],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install performance-optimization --agent all --global"
+      "installCommand": "pnpm loadout install performance-optimization --agent all --global"
     },
     {
       "id": "web-design-guidelines",
@@ -1919,7 +1948,7 @@
         "design"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install web-design-guidelines --agent all --global"
+      "installCommand": "pnpm loadout install web-design-guidelines --agent all --global"
     },
     {
       "id": "emil-design-eng",
@@ -2002,7 +2031,7 @@
         "design"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install emil-design-eng --agent all --global"
+      "installCommand": "pnpm loadout install emil-design-eng --agent all --global"
     },
     {
       "id": "animate",
@@ -2087,7 +2116,7 @@
         "design"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install animate --agent all --global"
+      "installCommand": "pnpm loadout install animate --agent all --global"
     },
     {
       "id": "review-animations",
@@ -2178,7 +2207,7 @@
       "requiresResolved": [
         "emil-design-eng"
       ],
-      "installCommand": "pnpm skf install review-animations --agent all --global"
+      "installCommand": "pnpm loadout install review-animations --agent all --global"
     },
     {
       "id": "mobile-native",
@@ -2254,7 +2283,7 @@
       "requiresResolved": [
         "emil-design-eng"
       ],
-      "installCommand": "pnpm skf install mobile-native --agent all --global"
+      "installCommand": "pnpm loadout install mobile-native --agent all --global"
     },
     {
       "id": "break-ui",
@@ -2345,7 +2374,7 @@
       "requiresResolved": [
         "emil-design-eng"
       ],
-      "installCommand": "pnpm skf install break-ui --agent all --global"
+      "installCommand": "pnpm loadout install break-ui --agent all --global"
     },
     {
       "id": "frontend-design",
@@ -2432,7 +2461,7 @@
         "design"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install frontend-design --agent all --global"
+      "installCommand": "pnpm loadout install frontend-design --agent all --global"
     },
     {
       "id": "react-best-practices",
@@ -3167,7 +3196,7 @@
         "design"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install react-best-practices --agent all --global"
+      "installCommand": "pnpm loadout install react-best-practices --agent all --global"
     },
     {
       "id": "unslop",
@@ -3245,7 +3274,7 @@
         "meta"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install unslop --agent all --global"
+      "installCommand": "pnpm loadout install unslop --agent all --global"
     },
     {
       "id": "how",
@@ -3339,7 +3368,7 @@
         "architect"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install how --agent all --global"
+      "installCommand": "pnpm loadout install how --agent all --global"
     },
     {
       "id": "show-me-your-work",
@@ -3426,7 +3455,7 @@
         "meta"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install show-me-your-work --agent all --global"
+      "installCommand": "pnpm loadout install show-me-your-work --agent all --global"
     },
     {
       "id": "writing-for-agents",
@@ -3510,7 +3539,7 @@
         "meta"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install writing-for-agents --agent all --global"
+      "installCommand": "pnpm loadout install writing-for-agents --agent all --global"
     },
     {
       "id": "documentation-and-adrs",
@@ -3587,7 +3616,7 @@
       "requiresResolved": [
         "domain-modeling"
       ],
-      "installCommand": "pnpm skf install documentation-and-adrs --agent all --global"
+      "installCommand": "pnpm loadout install documentation-and-adrs --agent all --global"
     },
     {
       "id": "handoff",
@@ -3667,7 +3696,7 @@
         "meta"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install handoff --agent all --global"
+      "installCommand": "pnpm loadout install handoff --agent all --global"
     },
     {
       "id": "git-workflow-and-versioning",
@@ -3741,7 +3770,7 @@
         "ship"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install git-workflow-and-versioning --agent all --global"
+      "installCommand": "pnpm loadout install git-workflow-and-versioning --agent all --global"
     },
     {
       "id": "file-pr",
@@ -3814,7 +3843,7 @@
         "ship"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install file-pr --agent all --global"
+      "installCommand": "pnpm loadout install file-pr --agent all --global"
     },
     {
       "id": "babysit-pr",
@@ -3904,7 +3933,7 @@
       "requiresResolved": [
         "leaving-pr-comments"
       ],
-      "installCommand": "pnpm skf install babysit-pr --agent all --global"
+      "installCommand": "pnpm loadout install babysit-pr --agent all --global"
     },
     {
       "id": "leaving-pr-comments",
@@ -3981,7 +4010,7 @@
         "ship"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install leaving-pr-comments --agent all --global"
+      "installCommand": "pnpm loadout install leaving-pr-comments --agent all --global"
     },
     {
       "id": "council",
@@ -4055,7 +4084,7 @@
         "ship"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install council --agent all --global"
+      "installCommand": "pnpm loadout install council --agent all --global"
     },
     {
       "id": "archify",
@@ -4092,7 +4121,8 @@
         "default",
         "architect",
         "design",
-        "systems"
+        "systems",
+        "opencode"
       ],
       "tags": [
         "diagrams",
@@ -5442,10 +5472,11 @@
       "profileIds": [
         "default",
         "architect",
-        "systems"
+        "systems",
+        "opencode"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install archify --agent all --global"
+      "installCommand": "pnpm loadout install archify --agent all --global"
     },
     {
       "id": "agent-browser",
@@ -5482,7 +5513,8 @@
         "default",
         "design",
         "product",
-        "systems"
+        "systems",
+        "opencode"
       ],
       "tags": [
         "browser",
@@ -5530,10 +5562,11 @@
       "invocation": "auto",
       "profileIds": [
         "default",
-        "systems"
+        "systems",
+        "opencode"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install agent-browser --agent all --global"
+      "installCommand": "pnpm loadout install agent-browser --agent all --global"
     },
     {
       "id": "mcp-builder",
@@ -5815,7 +5848,7 @@
         "systems"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install mcp-builder --agent all --global"
+      "installCommand": "pnpm loadout install mcp-builder --agent all --global"
     },
     {
       "id": "security-audit",
@@ -6106,7 +6139,7 @@
         "systems"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install security-audit --agent all --global"
+      "installCommand": "pnpm loadout install security-audit --agent all --global"
     },
     {
       "id": "rea",
@@ -6500,7 +6533,7 @@
         "systems"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install rea --agent all --global"
+      "installCommand": "pnpm loadout install rea --agent all --global"
     },
     {
       "id": "find-skills",
@@ -6534,7 +6567,8 @@
       ],
       "profiles": [
         "default",
-        "meta"
+        "meta",
+        "opencode"
       ],
       "tags": [
         "discovery",
@@ -6593,10 +6627,11 @@
       "invocation": "auto",
       "profileIds": [
         "default",
-        "meta"
+        "meta",
+        "opencode"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install find-skills --agent all --global"
+      "installCommand": "pnpm loadout install find-skills --agent all --global"
     },
     {
       "id": "skill-creator",
@@ -6871,7 +6906,7 @@
       "requiresResolved": [
         "writing-for-agents"
       ],
-      "installCommand": "pnpm skf install skill-creator --agent all --global"
+      "installCommand": "pnpm loadout install skill-creator --agent all --global"
     },
     {
       "id": "reflect",
@@ -6965,7 +7000,281 @@
         "meta"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm skf install reflect --agent all --global"
+      "installCommand": "pnpm loadout install reflect --agent all --global"
+    },
+    {
+      "id": "background-coding-agents",
+      "name": "Background Coding Agents",
+      "summary": "Run Claude, Codex, or OpenCode as isolated background workers with prompt files, worktrees, and provenance receipts.",
+      "why": "Long jobs should not sit in the foreground or share your checkout. This skill gives every worker its own auth home, worktree, brief, completion signal, and receipt, so a multi-hour run is auditable instead of ambient.",
+      "useWhen": [
+        "A build, refactor, review, or issue-to-PR loop will run for hours.",
+        "You want several long jobs at once without them touching your main checkout.",
+        "You need a worker to run on a different model or harness than the one you are using."
+      ],
+      "notFor": "Small edits, read-only lookups, or any job where the setup cost exceeds the work.",
+      "category": "systems",
+      "tier": "specialist",
+      "source": {
+        "id": "h190k",
+        "repo": "H190K/agent-skills-hub",
+        "url": "https://github.com/H190K/agent-skills-hub",
+        "author": "Hasan Albehadili (H190K)",
+        "license": "MIT",
+        "licensePath": "LICENSE",
+        "commit": "c7d7fd7",
+        "defaultBranch": "main",
+        "whyTrust": "OpenCode-first, commit-pinned skills with measured tool behavior, pure markdown, and no scripts.",
+        "homepage": "https://github.com/H190K/agent-skills-hub"
+      },
+      "requires": [],
+      "pairsWith": [
+        "show-me-your-work",
+        "git-workflow-and-versioning",
+        "council",
+        "dispatching-parallel-agents"
+      ],
+      "profiles": [
+        "opencode",
+        "ship"
+      ],
+      "tags": [
+        "orchestration",
+        "workers",
+        "worktrees",
+        "cross-agent"
+      ],
+      "setup": "Requires the claude, codex, or opencode CLI. Authenticate each worker home in the foreground before launching it.",
+      "signal": "OpenCode-first worker protocol with measured launch forms",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active",
+      "sourcePath": "skills/background-coding-agents",
+      "description": "Use when a task is too big or too long to sit through — multi-hour feature builds, large refactors, PR reviews, issue-to-PR loops, or several long jobs at once — and the work should happen in unattended one-shot worker sessions of separate coding-agent CLIs (Anthropic's `claude`, OpenAI's `codex`, or `opencode`) in isolated worktrees, with per-agent auth isolation, prompt files and proof receipts. Not for small edits or read-only lookups — do those inline.",
+      "body": "# Background coding agents\n\n## Overview\n\nA worker is a one-shot, non-interactive run of a separate coding-agent CLI —\n`claude` (Anthropic), `codex` (OpenAI) or `opencode` — spawned as a background\nprocess, briefed once in advance, and left alone until the process reports.\nDelegate to a worker only what justifies the setup: background feature builds,\nPR reviews, large refactors, issue-to-PR loops. Do not delegate small edits or\nread-only lookups; those are faster done inline, and an over-permissioned\nautonomous session on a trivial task is pure risk.\n\nEverything below exists to keep a broadly-empowered autonomous session from\ngoing wrong: an isolated worktree, a per-worker auth home, a prompt file, a\ncompletion signal someone actually watches, and a receipt to audit afterwards.\n\n## Install and authenticate (once, in the foreground)\n\n- `claude` — `npm install -g @anthropic-ai/claude-code`. Non-interactive form:\n  `claude --print` (`-p`), prompt passed as an argument or via stdin.\n  Worker-scoped identity (measured): `CLAUDE_CONFIG_DIR=\"$HOME/.claude-worker\"`\n  relocates the whole config — a fresh dir reports \"Not logged in\" and gets its\n  own `.claude.json`; authorize it once with `claude auth login` (or\n  `claude setup-token` for a long-lived token), in the foreground.\n- `codex` — `npm install -g @openai/codex`; requires Node >= 24 (npm refuses\n  older node with `EBADDEVENGINES`). Non-interactive form: `codex exec`, which\n  reads the prompt from stdin when it is missing or a lone `-`.\n  `codex exec resume --last` continues the most recent session.\n- `opencode` — `curl -fsSL https://opencode.ai/install | bash` (installer drops\n  the binary in `~/.opencode/bin`) or `npm install -g opencode-ai`\n  (Node >= 24). Non-interactive form: `opencode run`, which reads the prompt\n  from stdin; `--session <id>` / `-c` resume one. Credentials live in\n  `$XDG_DATA_HOME/opencode/auth.json` (default `~/.local/share/opencode/auth.json`);\n  point `XDG_DATA_HOME` at a worker-only dir to isolate them (measured:\n  `opencode auth list` reads the relocated path).\n\nIsolate every worker's identity from your own login — codex via `CODEX_HOME`,\nclaude via `CLAUDE_CONFIG_DIR`, opencode via `XDG_DATA_HOME`. The login is an\ninteractive foreground step, never backgrounded. Codex example (it scopes both\nthe credential file and the keyring by `CODEX_HOME`):\n\n```bash\nCODEX_WORKER_HOME=\"$HOME/.codex-worker\"\nmkdir -p \"$CODEX_WORKER_HOME\"\nif ! env -u CODEX_API_KEY -u CODEX_ACCESS_TOKEN -u OPENAI_API_KEY \\\n  CODEX_HOME=\"$CODEX_WORKER_HOME\" codex login status >/dev/null 2>&1; then\n  printf 'Codex worker login required for %s\\n' \"$CODEX_WORKER_HOME\"\n  env -u CODEX_API_KEY -u CODEX_ACCESS_TOKEN -u OPENAI_API_KEY \\\n    CODEX_HOME=\"$CODEX_WORKER_HOME\" codex login --device-auth\nfi\n```\n\n## Hard rules for every launch\n\n- **Background it.** Spawn behind your agent's background-process facility or\n  `nohup ... &`, and record the PID and log paths. Never babysit a foreground\n  worker session, never poll in a loop.\n- **One prompt, one file.** A worker cannot ask you questions mid-run. Write\n  the whole brief before spawning: goal, stack and layout, build/test commands,\n  constraints, done-criteria, output format.\n- **Isolated worktree only.** Never the primary checkout, and never the\n  checkout of the shell setup or tooling the launching agent itself runs\n  inside — agent state, config and your own running session live there.\n- **Real completion signal.** Wire a notify-on-exit or a log line you actually\n  watch. Do not rely on ambient heartbeats, system events, or the worker\n  remembering to report.\n- **Monitor the real process.** Poll status, read its log, write to its stdin\n  only through the process interface. Kill only with cause, and record why; do\n  not kill a slow-but-advancing worker before its deadline.\n- **A failed or hung worker is respawned or escalated — never silently\n  hand-coded.** Doing it yourself hides exactly the failure the delegation\n  was supposed to surface.\n- If the requester named a specific agent, use that agent.\n\n## The prompt file\n\nHand the brief to the worker through a file; the worker reads it from stdin:\n\n```bash\nPROMPT=$(mktemp -t codex-brief.XXXXXX)\ncat >\"$PROMPT\" <<'EOF'\n<goal>\n<stack and layout: entrypoints, tests, build commands>\n<constraints: keep the public API, don't touch the migrations, ...>\n<done-criteria: exact tests/checks to pass>\n<report format: files changed, commands run, open questions>\nEOF\nprintf 'prompt file: %s\\n' \"$PROMPT\"\n```\n\nIf the launching process tool spawns and writes stdin separately, substitute\nthe printed path at launch time.\n\n## Git preparation — mandatory before any repo-modifying work\n\n1. Establish the target repository, then pick its canonical remote: `upstream`\n   when it exists and matches the target, else `origin`. Resolve the canonical\n   default branch dynamically. Take the target base from an explicit task\n   branch or authoritative PR metadata; for other shared branches prove the\n   tracked base. If the repository, remote or base cannot be proven, stop.\n2. Classify the source ref as trusted or untrusted before any checkout or\n   worktree creation.\n3. New work: `git fetch --prune <canonical>` immediately before creating an\n   isolated worktree on a new branch from `<canonical>/<targetBase>`.\n4. Verify the worktree's initial HEAD equals the fetched target-base SHA.\n   Record: canonical remote, default branch, base branch, base SHA, worktree\n   path, working branch.\n5. Existing PR or shared branch: fetch the canonical target base and the\n   source branch immediately before creating the worktree from the fetched\n   source, record that starting SHA, report its divergence from the refreshed\n   base, and do not rebase, merge, reset, force-push or otherwise rewrite\n   shared history unasked.\n6. Launch the worker in the isolated worktree, never the primary checkout.\n\nAppend this receipt to the worker prompt with real values:\n\n```text\nGit preparation (mandatory before edits):\n- canonical remote: <canonicalRemote>\n- canonical default branch: <canonicalDefaultBranch>\n- target base branch: <targetBaseBranch>\n- fetched target base SHA: <targetBaseSha>\n- preparation mode: <new work | existing PR/shared branch>\n- checkout trust: trusted\n- prepared source ref: <canonicalRemote/targetBaseBranch | fetched trusted source ref>\n- prepared start SHA: <preparedStartSha>\n- isolated worktree: <worktreePath>\n- working branch: <workingBranch>\n\nBefore editing, verify the current directory is the isolated worktree and its\ninitial HEAD equals <preparedStartSha>. Never edit the primary checkout.\nImmediately before the final push, run `git fetch --prune <canonicalRemote>`\nand `git merge-base --is-ancestor <canonicalRemote>/<targetBaseBranch> HEAD`.\nIf the ancestry check fails, update the branch onto the latest target base,\nrerun the check, and only then push without force.\n```\n\n## Trust classification\n\nContributor-controlled refs — PR branches and patches from strangers — are\nuntrusted. Materialize them only inside the project's approved sandboxed\nreview workflow, and never launch a permission-bypassed worker in one. The\nlaunch forms below are for trusted checkouts only.\n\n## Launch forms\n\nMeasured against real binaries: `claude` 2.1.285, `codex` 0.134.0,\n`opencode` 1.19.0. Run inside the isolated worktree `$WT` with the brief at\n`$PROMPT`; every form writes a log next to the work and echoes the PID.\n\n```bash\n# Claude: --print is non-interactive (no PTY); prompt via stdin; worker-scoped identity\ncd \"$WT\"\nnohup env CLAUDE_CONFIG_DIR=\"$HOME/.claude-worker\" \\\n  claude --permission-mode bypassPermissions --print \\\n  <\"$PROMPT\" >worker.log 2>&1 &\necho \"claude worker pid: $!\"\n```\n\n```bash\n# Codex: exec is non-interactive; isolated auth home; approval off for\n# unattended runs, sandbox scoped to the workspace\ncd \"$WT\"\nnohup env -u CODEX_API_KEY -u CODEX_ACCESS_TOKEN -u OPENAI_API_KEY \\\n  CODEX_HOME=\"$HOME/.codex-worker\" codex exec - \\\n  --sandbox workspace-write -a never \\\n  <\"$PROMPT\" >worker.log 2>&1 &\necho \"codex worker pid: $!\"\n```\n\n```bash\n# opencode: run is non-interactive; piped stdin starts the session (measured:\n# the control run without a message errors with \"You must provide a message\n# or a command\"); worker-scoped credentials dir\ncd \"$WT\"\nnohup env XDG_DATA_HOME=\"$HOME/.opencode-worker-share\" \\\n  opencode run <\"$PROMPT\" >worker.log 2>&1 &\necho \"opencode worker pid: $!\"\n```\n\nPermission surface, as shipped:\n\n- `claude --permission-mode` choices: `acceptEdits`, `auto`,\n  `bypassPermissions`, `manual`, `dontAsk`, `plan`. `bypassPermissions` is the\n  worker stance but runs unsandboxed.\n- `codex -s, --sandbox` values: `read-only`, `workspace-write`,\n  `danger-full-access`; `--dangerously-bypass-approvals-and-sandbox` says of\n  itself that it is intended solely for environments that are externally\n  sandboxed — hold it for containers you own.\n- `opencode run` surfaces no permission flag; restrict its workers to projects\n  you are authorized on.\n\nThese are one-shot forms. An interactive worker variant expects a real TTY —\nwrap it in `script -qec \"<cmd>\" /dev/null` under the same `nohup` shell.\n\n## Scratch worker (not project work)\n\nFor a throwaway experiment in an empty directory, the git preparation does not\napply — there is no canonical remote and no history worth protecting:\n\n```bash\nSCRATCH=$(mktemp -d)\ngit -C \"$SCRATCH\" init\nPROMPT=$(mktemp -t codex-scratch-brief.XXXXXX)\nprintf 'Build X.\\n<done-criteria and report format>\\n' >\"$PROMPT\"\ncd \"$SCRATCH\"\nnohup env -u CODEX_API_KEY -u CODEX_ACCESS_TOKEN -u OPENAI_API_KEY \\\n  CODEX_HOME=\"$HOME/.codex-worker\" codex exec - \\\n  --sandbox workspace-write <\"$PROMPT\" >worker.log 2>&1 &\necho \"scratch codex pid: $!  scratch dir: $SCRATCH\"\n```\n\n## Long issue-to-PR work\n\n1. Create or reuse a tracker issue as the durable spec.\n2. The worker brief includes: issue URL, repo, canonical remote and default\n   branch, target base branch + SHA, isolated worktree, working branch, the\n   expected PR, the proof expected (tests or CI), and where completion is\n   reported.\n3. Include the Git-preparation receipt, then direct the worker: implement,\n   test, run review until no accepted actionable findings, open the PR.\n4. Return the issue URL and the PID/session id immediately — the spawn itself\n   is the deliverable, not the eventual result.\n5. Monitor the process; escalate the failure, do not absorb it.\n\n## Reporting and closure discipline\n\n- On spawn: what started, where (worktree path), PID or session id.\n- On milestone, worker question, error, or finish: a short status.\n- On kill: the reason.\n- Otherwise quiet — do not narrate every file write.\n- Before reporting any worker result as done, verify it yourself in the\n  worktree: run the test suite, read the diff. A worker saying \"done\" is a\n  claim, not a result. Weigh it the way you weigh any reviewer's claim, and\n  package the diff for a fresh-context review before merging.\n\n## Related skills (in this repo)\n\n- `using-git-worktrees` — the mechanics of the isolated worktree the receipt\n  references.\n- `dispatching-parallel-agents` — several short independent problems may not\n  need heavyweight CLI workers; match the instrument to the job.\n- `requesting-code-review` — package a worker's diff for fresh-context review\n  before merge.\n- `code-review-reception` — weigh reviewer and worker claims on technical\n  merit.\n- `finishing-a-development-branch` — the endgame of a worker's working branch.\n- `verification-before-completion` — what counts as evidence before you call\n  worker output done.\n- `coding-development` — index of when a background worker fits the broader\n  flow.",
+      "content": "---\nname: background-coding-agents\ndescription: Use when a task is too big or too long to sit through — multi-hour feature builds, large refactors, PR reviews, issue-to-PR loops, or several long jobs at once — and the work should happen in unattended one-shot worker sessions of separate coding-agent CLIs (Anthropic's `claude`, OpenAI's `codex`, or `opencode`) in isolated worktrees, with per-agent auth isolation, prompt files and proof receipts. Not for small edits or read-only lookups — do those inline.\nversion: 1.0.0\nauthor: adapted from openclaw/openclaw (OpenClaw Foundation, MIT)\nlicense: MIT\nplatforms: [linux, macos, windows]\n---\n\n# Background coding agents\n\n## Overview\n\nA worker is a one-shot, non-interactive run of a separate coding-agent CLI —\n`claude` (Anthropic), `codex` (OpenAI) or `opencode` — spawned as a background\nprocess, briefed once in advance, and left alone until the process reports.\nDelegate to a worker only what justifies the setup: background feature builds,\nPR reviews, large refactors, issue-to-PR loops. Do not delegate small edits or\nread-only lookups; those are faster done inline, and an over-permissioned\nautonomous session on a trivial task is pure risk.\n\nEverything below exists to keep a broadly-empowered autonomous session from\ngoing wrong: an isolated worktree, a per-worker auth home, a prompt file, a\ncompletion signal someone actually watches, and a receipt to audit afterwards.\n\n## Install and authenticate (once, in the foreground)\n\n- `claude` — `npm install -g @anthropic-ai/claude-code`. Non-interactive form:\n  `claude --print` (`-p`), prompt passed as an argument or via stdin.\n  Worker-scoped identity (measured): `CLAUDE_CONFIG_DIR=\"$HOME/.claude-worker\"`\n  relocates the whole config — a fresh dir reports \"Not logged in\" and gets its\n  own `.claude.json`; authorize it once with `claude auth login` (or\n  `claude setup-token` for a long-lived token), in the foreground.\n- `codex` — `npm install -g @openai/codex`; requires Node >= 24 (npm refuses\n  older node with `EBADDEVENGINES`). Non-interactive form: `codex exec`, which\n  reads the prompt from stdin when it is missing or a lone `-`.\n  `codex exec resume --last` continues the most recent session.\n- `opencode` — `curl -fsSL https://opencode.ai/install | bash` (installer drops\n  the binary in `~/.opencode/bin`) or `npm install -g opencode-ai`\n  (Node >= 24). Non-interactive form: `opencode run`, which reads the prompt\n  from stdin; `--session <id>` / `-c` resume one. Credentials live in\n  `$XDG_DATA_HOME/opencode/auth.json` (default `~/.local/share/opencode/auth.json`);\n  point `XDG_DATA_HOME` at a worker-only dir to isolate them (measured:\n  `opencode auth list` reads the relocated path).\n\nIsolate every worker's identity from your own login — codex via `CODEX_HOME`,\nclaude via `CLAUDE_CONFIG_DIR`, opencode via `XDG_DATA_HOME`. The login is an\ninteractive foreground step, never backgrounded. Codex example (it scopes both\nthe credential file and the keyring by `CODEX_HOME`):\n\n```bash\nCODEX_WORKER_HOME=\"$HOME/.codex-worker\"\nmkdir -p \"$CODEX_WORKER_HOME\"\nif ! env -u CODEX_API_KEY -u CODEX_ACCESS_TOKEN -u OPENAI_API_KEY \\\n  CODEX_HOME=\"$CODEX_WORKER_HOME\" codex login status >/dev/null 2>&1; then\n  printf 'Codex worker login required for %s\\n' \"$CODEX_WORKER_HOME\"\n  env -u CODEX_API_KEY -u CODEX_ACCESS_TOKEN -u OPENAI_API_KEY \\\n    CODEX_HOME=\"$CODEX_WORKER_HOME\" codex login --device-auth\nfi\n```\n\n## Hard rules for every launch\n\n- **Background it.** Spawn behind your agent's background-process facility or\n  `nohup ... &`, and record the PID and log paths. Never babysit a foreground\n  worker session, never poll in a loop.\n- **One prompt, one file.** A worker cannot ask you questions mid-run. Write\n  the whole brief before spawning: goal, stack and layout, build/test commands,\n  constraints, done-criteria, output format.\n- **Isolated worktree only.** Never the primary checkout, and never the\n  checkout of the shell setup or tooling the launching agent itself runs\n  inside — agent state, config and your own running session live there.\n- **Real completion signal.** Wire a notify-on-exit or a log line you actually\n  watch. Do not rely on ambient heartbeats, system events, or the worker\n  remembering to report.\n- **Monitor the real process.** Poll status, read its log, write to its stdin\n  only through the process interface. Kill only with cause, and record why; do\n  not kill a slow-but-advancing worker before its deadline.\n- **A failed or hung worker is respawned or escalated — never silently\n  hand-coded.** Doing it yourself hides exactly the failure the delegation\n  was supposed to surface.\n- If the requester named a specific agent, use that agent.\n\n## The prompt file\n\nHand the brief to the worker through a file; the worker reads it from stdin:\n\n```bash\nPROMPT=$(mktemp -t codex-brief.XXXXXX)\ncat >\"$PROMPT\" <<'EOF'\n<goal>\n<stack and layout: entrypoints, tests, build commands>\n<constraints: keep the public API, don't touch the migrations, ...>\n<done-criteria: exact tests/checks to pass>\n<report format: files changed, commands run, open questions>\nEOF\nprintf 'prompt file: %s\\n' \"$PROMPT\"\n```\n\nIf the launching process tool spawns and writes stdin separately, substitute\nthe printed path at launch time.\n\n## Git preparation — mandatory before any repo-modifying work\n\n1. Establish the target repository, then pick its canonical remote: `upstream`\n   when it exists and matches the target, else `origin`. Resolve the canonical\n   default branch dynamically. Take the target base from an explicit task\n   branch or authoritative PR metadata; for other shared branches prove the\n   tracked base. If the repository, remote or base cannot be proven, stop.\n2. Classify the source ref as trusted or untrusted before any checkout or\n   worktree creation.\n3. New work: `git fetch --prune <canonical>` immediately before creating an\n   isolated worktree on a new branch from `<canonical>/<targetBase>`.\n4. Verify the worktree's initial HEAD equals the fetched target-base SHA.\n   Record: canonical remote, default branch, base branch, base SHA, worktree\n   path, working branch.\n5. Existing PR or shared branch: fetch the canonical target base and the\n   source branch immediately before creating the worktree from the fetched\n   source, record that starting SHA, report its divergence from the refreshed\n   base, and do not rebase, merge, reset, force-push or otherwise rewrite\n   shared history unasked.\n6. Launch the worker in the isolated worktree, never the primary checkout.\n\nAppend this receipt to the worker prompt with real values:\n\n```text\nGit preparation (mandatory before edits):\n- canonical remote: <canonicalRemote>\n- canonical default branch: <canonicalDefaultBranch>\n- target base branch: <targetBaseBranch>\n- fetched target base SHA: <targetBaseSha>\n- preparation mode: <new work | existing PR/shared branch>\n- checkout trust: trusted\n- prepared source ref: <canonicalRemote/targetBaseBranch | fetched trusted source ref>\n- prepared start SHA: <preparedStartSha>\n- isolated worktree: <worktreePath>\n- working branch: <workingBranch>\n\nBefore editing, verify the current directory is the isolated worktree and its\ninitial HEAD equals <preparedStartSha>. Never edit the primary checkout.\nImmediately before the final push, run `git fetch --prune <canonicalRemote>`\nand `git merge-base --is-ancestor <canonicalRemote>/<targetBaseBranch> HEAD`.\nIf the ancestry check fails, update the branch onto the latest target base,\nrerun the check, and only then push without force.\n```\n\n## Trust classification\n\nContributor-controlled refs — PR branches and patches from strangers — are\nuntrusted. Materialize them only inside the project's approved sandboxed\nreview workflow, and never launch a permission-bypassed worker in one. The\nlaunch forms below are for trusted checkouts only.\n\n## Launch forms\n\nMeasured against real binaries: `claude` 2.1.285, `codex` 0.134.0,\n`opencode` 1.19.0. Run inside the isolated worktree `$WT` with the brief at\n`$PROMPT`; every form writes a log next to the work and echoes the PID.\n\n```bash\n# Claude: --print is non-interactive (no PTY); prompt via stdin; worker-scoped identity\ncd \"$WT\"\nnohup env CLAUDE_CONFIG_DIR=\"$HOME/.claude-worker\" \\\n  claude --permission-mode bypassPermissions --print \\\n  <\"$PROMPT\" >worker.log 2>&1 &\necho \"claude worker pid: $!\"\n```\n\n```bash\n# Codex: exec is non-interactive; isolated auth home; approval off for\n# unattended runs, sandbox scoped to the workspace\ncd \"$WT\"\nnohup env -u CODEX_API_KEY -u CODEX_ACCESS_TOKEN -u OPENAI_API_KEY \\\n  CODEX_HOME=\"$HOME/.codex-worker\" codex exec - \\\n  --sandbox workspace-write -a never \\\n  <\"$PROMPT\" >worker.log 2>&1 &\necho \"codex worker pid: $!\"\n```\n\n```bash\n# opencode: run is non-interactive; piped stdin starts the session (measured:\n# the control run without a message errors with \"You must provide a message\n# or a command\"); worker-scoped credentials dir\ncd \"$WT\"\nnohup env XDG_DATA_HOME=\"$HOME/.opencode-worker-share\" \\\n  opencode run <\"$PROMPT\" >worker.log 2>&1 &\necho \"opencode worker pid: $!\"\n```\n\nPermission surface, as shipped:\n\n- `claude --permission-mode` choices: `acceptEdits`, `auto`,\n  `bypassPermissions`, `manual`, `dontAsk`, `plan`. `bypassPermissions` is the\n  worker stance but runs unsandboxed.\n- `codex -s, --sandbox` values: `read-only`, `workspace-write`,\n  `danger-full-access`; `--dangerously-bypass-approvals-and-sandbox` says of\n  itself that it is intended solely for environments that are externally\n  sandboxed — hold it for containers you own.\n- `opencode run` surfaces no permission flag; restrict its workers to projects\n  you are authorized on.\n\nThese are one-shot forms. An interactive worker variant expects a real TTY —\nwrap it in `script -qec \"<cmd>\" /dev/null` under the same `nohup` shell.\n\n## Scratch worker (not project work)\n\nFor a throwaway experiment in an empty directory, the git preparation does not\napply — there is no canonical remote and no history worth protecting:\n\n```bash\nSCRATCH=$(mktemp -d)\ngit -C \"$SCRATCH\" init\nPROMPT=$(mktemp -t codex-scratch-brief.XXXXXX)\nprintf 'Build X.\\n<done-criteria and report format>\\n' >\"$PROMPT\"\ncd \"$SCRATCH\"\nnohup env -u CODEX_API_KEY -u CODEX_ACCESS_TOKEN -u OPENAI_API_KEY \\\n  CODEX_HOME=\"$HOME/.codex-worker\" codex exec - \\\n  --sandbox workspace-write <\"$PROMPT\" >worker.log 2>&1 &\necho \"scratch codex pid: $!  scratch dir: $SCRATCH\"\n```\n\n## Long issue-to-PR work\n\n1. Create or reuse a tracker issue as the durable spec.\n2. The worker brief includes: issue URL, repo, canonical remote and default\n   branch, target base branch + SHA, isolated worktree, working branch, the\n   expected PR, the proof expected (tests or CI), and where completion is\n   reported.\n3. Include the Git-preparation receipt, then direct the worker: implement,\n   test, run review until no accepted actionable findings, open the PR.\n4. Return the issue URL and the PID/session id immediately — the spawn itself\n   is the deliverable, not the eventual result.\n5. Monitor the process; escalate the failure, do not absorb it.\n\n## Reporting and closure discipline\n\n- On spawn: what started, where (worktree path), PID or session id.\n- On milestone, worker question, error, or finish: a short status.\n- On kill: the reason.\n- Otherwise quiet — do not narrate every file write.\n- Before reporting any worker result as done, verify it yourself in the\n  worktree: run the test suite, read the diff. A worker saying \"done\" is a\n  claim, not a result. Weigh it the way you weigh any reviewer's claim, and\n  package the diff for a fresh-context review before merging.\n\n## Related skills (in this repo)\n\n- `using-git-worktrees` — the mechanics of the isolated worktree the receipt\n  references.\n- `dispatching-parallel-agents` — several short independent problems may not\n  need heavyweight CLI workers; match the instrument to the job.\n- `requesting-code-review` — package a worker's diff for fresh-context review\n  before merge.\n- `code-review-reception` — weigh reviewer and worker claims on technical\n  merit.\n- `finishing-a-development-branch` — the endgame of a worker's working branch.\n- `verification-before-completion` — what counts as evidence before you call\n  worker output done.\n- `coding-development` — index of when a background worker fits the broader\n  flow.",
+      "frontmatter": {
+        "name": "background-coding-agents",
+        "description": "Use when a task is too big or too long to sit through — multi-hour feature builds, large refactors, PR reviews, issue-to-PR loops, or several long jobs at once — and the work should happen in unattended one-shot worker sessions of separate coding-agent CLIs (Anthropic's `claude`, OpenAI's `codex`, or `opencode`) in isolated worktrees, with per-agent auth isolation, prompt files and proof receipts. Not for small edits or read-only lookups — do those inline.",
+        "version": "1.0.0",
+        "author": "adapted from openclaw/openclaw (OpenClaw Foundation, MIT)",
+        "license": "MIT",
+        "platforms": [
+          "linux",
+          "macos",
+          "windows"
+        ]
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 12352,
+          "kind": "markdown"
+        }
+      ],
+      "bytes": 12352,
+      "treeHash": "7bfc9638c1a04a72dd44254a0c801ee48ceaebfcf01add6fc160b2a1e32069e1",
+      "safety": {
+        "level": "review",
+        "scannedFiles": 1,
+        "codeFiles": 0,
+        "findings": [
+          {
+            "severity": "medium",
+            "file": "SKILL.md",
+            "line": 38,
+            "match": "- `opencode` — `curl -fsSL https://opencode.ai/install | bash` (installer drops",
+            "note": "Pipes a remote download directly into a shell."
+          },
+          {
+            "severity": "info",
+            "file": "SKILL.md",
+            "line": 38,
+            "match": "- `opencode` — `curl -fsSL https://opencode.ai/install | bash` (installer drops",
+            "note": "References a URL."
+          }
+        ]
+      },
+      "invocation": "auto",
+      "profileIds": [
+        "ship",
+        "opencode"
+      ],
+      "requiresResolved": [],
+      "installCommand": "pnpm loadout install background-coding-agents --agent all --global"
+    },
+    {
+      "id": "dispatching-parallel-agents",
+      "name": "Dispatching Parallel Agents",
+      "summary": "Fan out independent problems to focused agents in one batch, then integrate and verify the result.",
+      "why": "Parallelism is only useful when the work is actually independent. This skill splits by domain, dispatches every lane together, and makes integration and verification the parent agent’s job.",
+      "useWhen": [
+        "Two or more failures or subsystems are independent.",
+        "Sequential work would waste wall-clock time.",
+        "You can give each lane a clean boundary and a checkable result."
+      ],
+      "notFor": "Coupled changes that share files or state, or a single problem that needs one coherent context.",
+      "category": "build",
+      "tier": "specialist",
+      "source": {
+        "id": "h190k",
+        "repo": "H190K/agent-skills-hub",
+        "url": "https://github.com/H190K/agent-skills-hub",
+        "author": "Hasan Albehadili (H190K)",
+        "license": "MIT",
+        "licensePath": "LICENSE",
+        "commit": "c7d7fd7",
+        "defaultBranch": "main",
+        "whyTrust": "OpenCode-first, commit-pinned skills with measured tool behavior, pure markdown, and no scripts.",
+        "homepage": "https://github.com/H190K/agent-skills-hub"
+      },
+      "requires": [],
+      "pairsWith": [
+        "background-coding-agents",
+        "code-review",
+        "show-me-your-work"
+      ],
+      "profiles": [
+        "opencode"
+      ],
+      "tags": [
+        "parallel",
+        "subagents",
+        "fan-out"
+      ],
+      "signal": "From the OpenCode-first H190K pack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active",
+      "sourcePath": "skills/dispatching-parallel-agents",
+      "description": "Use when 2+ problems are independent — different failing test files, unrelated subsystems, separate bugs — and working them sequentially wastes time; spawn one focused agent per domain, dispatch all of them in one batch, then integrate and verify together.",
+      "body": "# Dispatching Parallel Agents\n\n## Overview\n\nYou delegate work to fresh agents with isolated context. Each agent receives exactly the context you construct for it — never your session's history — which keeps it focused and keeps your own context free for coordination instead of execution.\n\nWhen several unrelated failures exist (different test files, different subsystems, different bugs), investigating them sequentially wastes time. Each investigation is independent and can happen concurrently.\n\n**Core principle:** one agent per independent problem domain; every dispatch issued in the same batch, so they run concurrently.\n\n## When to Use\n\n- 3+ test files failing with different root causes.\n- Multiple subsystems broken independently.\n- Each problem can be understood without context from the others.\n- No shared state between investigations — same files would be touched nowhere, or only at well-separated seams.\n\n**Don't use when:**\n\n- The failures are related (fixing one may fix the others) — investigate together first.\n- The work requires understanding the whole system at once.\n- Agents would interfere: editing the same files, running tests that lock the same resources, or relying on each other's output.\n- The problem is still exploratory — you cannot scope a domain you have not identified yet.\n\n## The Pattern\n\n### 1. Identify independent domains\n\nGroup the failures by what is actually broken, not by file name alone:\n\n- `agent-tool-abort.test.ts`: timeout handling in the abort flow\n- `batch-completion.test.ts`: event structure of batch completion\n- `tool-approval.test.ts`: approval race conditions\n\nEach domain is independent: fixing batch events does not touch abort timeouts. If two domains turn out to share a root cause, merge them into one task — parallel agents on the same bug produce conflicting fixes.\n\n### 2. Craft focused tasks\n\nEach agent's task must carry four things:\n\n- **Specific scope** — one test file or subsystem. \"Fix all the tests\" produces a wandering agent.\n- **Clear goal** — make these tests pass, stated as the acceptance condition.\n- **Constraints** — what the agent must not touch (\"do not change production code outside this module\", \"do not delete tests to make them pass\").\n- **Expected output** — what comes back: root cause found, what was changed, files touched.\n\nThe context is constructed, not inherited. Paste the real error messages and test names into the task; an agent that must go find its own context re-does your investigation from zero.\n\n### 3. Dispatch in one batch\n\nIssue every dispatch in the same response so the agents run concurrently. One dispatch per response is sequential and gains you nothing.\n\n```\nAgent 1: fix the agent-tool-abort tests (paste the 3 failing test names + errors)\nAgent 2: fix the batch-completion tests (paste the 2 failing test names + errors)\nAgent 3: fix the tool-approval tests (paste the failing test + error)\n```\n\nThree is a sound default fan-out. More agents means more integration cost and more conflicting suggestions, not wider coverage; keep the fan-out proportional to the number of genuinely independent domains.\n\n### 4. Review and integrate\n\nWhen the agents return:\n\n1. **Read each summary** — what changed, and why.\n2. **Check for conflicts** — did two agents edit the same code? Their summaries alone do not answer this; `git diff` does. Overlapping edits are resolved by you, in the open.\n3. **Run the full suite** — each agent verified its own slice; only a suite run verifies the combination. A green slice over a red suite means integration, not implementation, broke.\n4. **Spot-check** — agents make systematic errors (deleting a test instead of fixing it, stubbing a check). Sample the diffs, not just the summaries.\n\n## Agent Prompt Shape\n\nGood tasks are focused, self-contained, and specific about output:\n\n```text\nFix the 3 failing tests in src/agents/tool_abort.test.ts:\n\n1. \"should abort tool with partial output capture\" — expects 'interrupted at' in message\n2. \"should handle mixed completed and aborted tools\" — fast tool aborted instead of completed\n3. \"should track pending tool count\" — expects 3 results but gets 0\n\nThese are timing/race-condition issues. Your task:\n\n1. Read the test file; understand what each test verifies.\n2. Identify the root cause — timing issues or actual bugs?\n3. Fix by replacing arbitrary timeouts with event-based waiting, fixing the\n   abort implementation if it is wrong, or adjusting a test that asserts\n   changed behavior. Do NOT just increase timeouts to make tests pass.\n4. Do not modify files outside src/agents/.\n\nReturn: root cause per test, and the diff summary.\n```\n\n## Common Mistakes\n\n| Too broad | Right |\n|-----------|-------|\n| \"Fix all the tests\" | \"Fix the 3 tests in tool_abort.test.ts\" |\n| \"Fix the race condition\" (no context) | Paste the error messages and test names |\n| No constraints — agent refactors everything | \"Do NOT change production code outside this module\" |\n| \"Fix it\" — no defined output | \"Return root cause + diff summary\" |\n\n## Real Example\n\nSix test failures across three files after a major refactor. The domains are\nindependent: abort timeouts, batch event structure, approval execution counts.\n\nDispatched three agents, one per file, each with its failing tests and error\noutput. Results:\n\n- Agent 1: replaced fixed timeouts with event-based waiting.\n- Agent 2: fixed an event-structure bug (identifier recorded in the wrong field).\n- Agent 3: added a wait for async execution before asserting the count.\n\nAll three fixes touched disjoint code. Full suite after integration: green on\nthe first run — the parallel split held.\n\n## Verification Checklist\n\n- [ ] One task per independent domain, not per test.\n- [ ] Every task carries scope, goal, constraints, and expected output.\n- [ ] All dispatches issued in one batch.\n- [ ] Integration checked with `git diff`, not agent summaries alone.\n- [ ] Full suite run after integrating, and spot-checked at least one diff against summary claims.",
+      "content": "---\nname: dispatching-parallel-agents\ndescription: Use when 2+ problems are independent — different failing test files, unrelated subsystems, separate bugs — and working them sequentially wastes time; spawn one focused agent per domain, dispatch all of them in one batch, then integrate and verify together.\nversion: 1.0.0\nauthor: adapted from obra/superpowers (MIT)\nlicense: MIT\nplatforms: [linux, macos, windows]\n---\n\n# Dispatching Parallel Agents\n\n## Overview\n\nYou delegate work to fresh agents with isolated context. Each agent receives exactly the context you construct for it — never your session's history — which keeps it focused and keeps your own context free for coordination instead of execution.\n\nWhen several unrelated failures exist (different test files, different subsystems, different bugs), investigating them sequentially wastes time. Each investigation is independent and can happen concurrently.\n\n**Core principle:** one agent per independent problem domain; every dispatch issued in the same batch, so they run concurrently.\n\n## When to Use\n\n- 3+ test files failing with different root causes.\n- Multiple subsystems broken independently.\n- Each problem can be understood without context from the others.\n- No shared state between investigations — same files would be touched nowhere, or only at well-separated seams.\n\n**Don't use when:**\n\n- The failures are related (fixing one may fix the others) — investigate together first.\n- The work requires understanding the whole system at once.\n- Agents would interfere: editing the same files, running tests that lock the same resources, or relying on each other's output.\n- The problem is still exploratory — you cannot scope a domain you have not identified yet.\n\n## The Pattern\n\n### 1. Identify independent domains\n\nGroup the failures by what is actually broken, not by file name alone:\n\n- `agent-tool-abort.test.ts`: timeout handling in the abort flow\n- `batch-completion.test.ts`: event structure of batch completion\n- `tool-approval.test.ts`: approval race conditions\n\nEach domain is independent: fixing batch events does not touch abort timeouts. If two domains turn out to share a root cause, merge them into one task — parallel agents on the same bug produce conflicting fixes.\n\n### 2. Craft focused tasks\n\nEach agent's task must carry four things:\n\n- **Specific scope** — one test file or subsystem. \"Fix all the tests\" produces a wandering agent.\n- **Clear goal** — make these tests pass, stated as the acceptance condition.\n- **Constraints** — what the agent must not touch (\"do not change production code outside this module\", \"do not delete tests to make them pass\").\n- **Expected output** — what comes back: root cause found, what was changed, files touched.\n\nThe context is constructed, not inherited. Paste the real error messages and test names into the task; an agent that must go find its own context re-does your investigation from zero.\n\n### 3. Dispatch in one batch\n\nIssue every dispatch in the same response so the agents run concurrently. One dispatch per response is sequential and gains you nothing.\n\n```\nAgent 1: fix the agent-tool-abort tests (paste the 3 failing test names + errors)\nAgent 2: fix the batch-completion tests (paste the 2 failing test names + errors)\nAgent 3: fix the tool-approval tests (paste the failing test + error)\n```\n\nThree is a sound default fan-out. More agents means more integration cost and more conflicting suggestions, not wider coverage; keep the fan-out proportional to the number of genuinely independent domains.\n\n### 4. Review and integrate\n\nWhen the agents return:\n\n1. **Read each summary** — what changed, and why.\n2. **Check for conflicts** — did two agents edit the same code? Their summaries alone do not answer this; `git diff` does. Overlapping edits are resolved by you, in the open.\n3. **Run the full suite** — each agent verified its own slice; only a suite run verifies the combination. A green slice over a red suite means integration, not implementation, broke.\n4. **Spot-check** — agents make systematic errors (deleting a test instead of fixing it, stubbing a check). Sample the diffs, not just the summaries.\n\n## Agent Prompt Shape\n\nGood tasks are focused, self-contained, and specific about output:\n\n```text\nFix the 3 failing tests in src/agents/tool_abort.test.ts:\n\n1. \"should abort tool with partial output capture\" — expects 'interrupted at' in message\n2. \"should handle mixed completed and aborted tools\" — fast tool aborted instead of completed\n3. \"should track pending tool count\" — expects 3 results but gets 0\n\nThese are timing/race-condition issues. Your task:\n\n1. Read the test file; understand what each test verifies.\n2. Identify the root cause — timing issues or actual bugs?\n3. Fix by replacing arbitrary timeouts with event-based waiting, fixing the\n   abort implementation if it is wrong, or adjusting a test that asserts\n   changed behavior. Do NOT just increase timeouts to make tests pass.\n4. Do not modify files outside src/agents/.\n\nReturn: root cause per test, and the diff summary.\n```\n\n## Common Mistakes\n\n| Too broad | Right |\n|-----------|-------|\n| \"Fix all the tests\" | \"Fix the 3 tests in tool_abort.test.ts\" |\n| \"Fix the race condition\" (no context) | Paste the error messages and test names |\n| No constraints — agent refactors everything | \"Do NOT change production code outside this module\" |\n| \"Fix it\" — no defined output | \"Return root cause + diff summary\" |\n\n## Real Example\n\nSix test failures across three files after a major refactor. The domains are\nindependent: abort timeouts, batch event structure, approval execution counts.\n\nDispatched three agents, one per file, each with its failing tests and error\noutput. Results:\n\n- Agent 1: replaced fixed timeouts with event-based waiting.\n- Agent 2: fixed an event-structure bug (identifier recorded in the wrong field).\n- Agent 3: added a wait for async execution before asserting the count.\n\nAll three fixes touched disjoint code. Full suite after integration: green on\nthe first run — the parallel split held.\n\n## Verification Checklist\n\n- [ ] One task per independent domain, not per test.\n- [ ] Every task carries scope, goal, constraints, and expected output.\n- [ ] All dispatches issued in one batch.\n- [ ] Integration checked with `git diff`, not agent summaries alone.\n- [ ] Full suite run after integrating, and spot-checked at least one diff against summary claims.",
+      "frontmatter": {
+        "name": "dispatching-parallel-agents",
+        "description": "Use when 2+ problems are independent — different failing test files, unrelated subsystems, separate bugs — and working them sequentially wastes time; spawn one focused agent per domain, dispatch all of them in one batch, then integrate and verify together.",
+        "version": "1.0.0",
+        "author": "adapted from obra/superpowers (MIT)",
+        "license": "MIT",
+        "platforms": [
+          "linux",
+          "macos",
+          "windows"
+        ]
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 6459,
+          "kind": "markdown"
+        }
+      ],
+      "bytes": 6459,
+      "treeHash": "86ba1bd1af5b5ffe1b54d74c93f205d610da81d6ca922c5781669c0b0a2054e3",
+      "safety": {
+        "level": "low",
+        "scannedFiles": 1,
+        "codeFiles": 0,
+        "findings": []
+      },
+      "invocation": "auto",
+      "profileIds": [
+        "opencode"
+      ],
+      "requiresResolved": [],
+      "installCommand": "pnpm loadout install dispatching-parallel-agents --agent all --global"
+    },
+    {
+      "id": "trace-mcp",
+      "name": "Trace MCP",
+      "summary": "Precomputed code intelligence over MCP: symbols, outlines, call and import graphs, impact, quality gates, and security scans.",
+      "why": "Reading files one at a time is a poor interface for a large repo. Trace serves a precomputed graph, so an agent can ask structural questions without loading the tree into context. The skill covers registration, presets, and the batching doctrine.",
+      "useWhen": [
+        "You need symbol search, call graphs, or change impact on a large codebase.",
+        "An agent is spending too much context reading files to understand structure.",
+        "You want quality or security gates exposed as MCP tools."
+      ],
+      "notFor": "Small repos where reading the relevant files is faster, or a one-off grep.",
+      "category": "systems",
+      "tier": "specialist",
+      "source": {
+        "id": "h190k",
+        "repo": "H190K/agent-skills-hub",
+        "url": "https://github.com/H190K/agent-skills-hub",
+        "author": "Hasan Albehadili (H190K)",
+        "license": "MIT",
+        "licensePath": "LICENSE",
+        "commit": "c7d7fd7",
+        "defaultBranch": "main",
+        "whyTrust": "OpenCode-first, commit-pinned skills with measured tool behavior, pure markdown, and no scripts.",
+        "homepage": "https://github.com/H190K/agent-skills-hub"
+      },
+      "requires": [],
+      "pairsWith": [
+        "how",
+        "codebase-design",
+        "mcp-builder"
+      ],
+      "profiles": [
+        "opencode",
+        "systems"
+      ],
+      "tags": [
+        "mcp",
+        "code-intelligence",
+        "graphs"
+      ],
+      "setup": "Register trace-mcp as a stdio MCP server. The skill documents the presets and the load-tools-then-batch call order.",
+      "signal": "From the OpenCode-first H190K pack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active",
+      "sourcePath": "skills/trace-mcp",
+      "description": "Use when an agent needs precomputed code intelligence over a repo without reading files — symbol search, file outlines, call/import graphs, test coverage, change-impact analysis, quality gates, security scans — via the trace-mcp MCP server (stdio). Covers registration, the presets/deferral tool surface, the load-tools-then-batch call doctrine, symbol-id format, and the silent full/standard preset failure.",
+      "body": "# Trace — precomputed code intelligence, served over MCP\n\n## Overview\n\n`trace-mcp` indexes a repository into a local SQLite code graph (files, symbols,\nimport/call/test-cover edges, coupling snapshots per commit) and serves that graph over\nMCP so an agent can *ask* instead of *read*: symbol search, outlines, call graphs,\ncoverage, change-impact, security and quality answers in one tool call. Its server\ndescribes itself (measured, 3.38.0): *\"Precomputed code graph for AI agents … served\ninstead of raw file reads. Not a distributed-tracing or logging server.\"*\n\nEvery behavior below was measured against a real installed build ([nikolai-vysotskyi/trace-mcp](https://github.com/nikolai-vysotskyi/trace-mcp),\n`npm i -g trace-mcp`, v3.38.0, Node 22; upstream MIT) on a 4-file fixture; re-measure\nversion-specific claims with `trace --help` and a `tools/list` before relying on them. This\nskill is original text from the observed binary, not upstream documentation.\n\n## Install\n\n```bash\n# requires Node >= 22 (package engines: \">=22.0.0\")\nnpm install -g trace-mcp\ntrace --version          # trace & trace-mcp are two bins from the same dist/cli.js\n```\n\nGotchas (measured, npm 12 + v3.38.0):\n\n- **npm blocks the package's native postinstalls by default** (`npm warn install-scripts`\n  for `@parcel/watcher`, `onnxruntime-node`, `protobufjs`). The core verify path works\n  regardless: `add`, `index`, `serve` (stdio), `check`, `scan-security` all ran fine on a\n  script-blocked install. The watcher builds when allowed:\n  `npm config set allow-scripts=trace-mcp,@parcel/watcher,onnxruntime-node,protobufjs --location=user`\n  then re-run `npm i -g trace-mcp`.\n- **One telemetry ping per day by default** (anonymous: version, OS, client, counts). Disable\n  with `TRACE_MCP_TELEMETRY=off` env, or `telemetry.usage_ping: false` in `~/.trace/.config.json`.\n- First run creates its data home in `~/.trace/` (`.config.json`, `registry.json`,\n  `index/*.db`, `decisions.db`, `topology.db`, `activity.db`, `sessions/`, daemon files).\n  Some printed help strings say `~/.trace-mcp/...` — that path does not exist; the actual\n  home is `~/.trace/`.\n\n## Register and index\n\n```bash\ncd your-repo\ntrace add . --json       # detect root, create DB, register, index immediately\ntrace list               # registered projects + DB health + last indexed\ntrace index -f .         # full reindex (plain `trace index [dir]` = incremental)\ntrace doctor             # registry/DB integrity + competing-tool check\ntrace prune              # audit index DBs — dry-run by default, --apply to delete\ntrace remove . --force   # unregister + delete DB (see gotcha below)\n```\n\nMeasured on a 4-file fixture: `add --json` reported `status: registered`, the DB path\n`~/.trace/index/<name>-<8-hex>.db`, and indexing stats (files indexed/skipped/errors,\ndurationMs) plus resolved edges — ES-module imports, TS/JS call edges, `test_covers`\nedges, coupling snapshots keyed to the current commit SHA. The per-project config file is\n`.trace-mcp.json` (its error help suggests `include`/`exclude` globs there).\n\nGotchas:\n\n- `trace remove` prompts interactively (default answer **No**); pass `--force` for scripts.\n  `--keep-db` unregisters while keeping the DB; `--json` for machine output.\n- `trace prune` is dry-run by default — a script that intends deletion needs `--apply`.\n- `trace add` fails-closed on overlaps unless `--allow-overlap` (a registered root that\n  contains, or is contained by, another registered root).\n\n## Wire the MCP server\n\nStdio transport: `trace serve`. Register it in any MCP client with a generic config:\n\n```json\n{\n  \"command\": \"trace\",\n  \"args\": [\"serve\"],\n  \"env\": { \"TRACE_MCP_TELEMETRY\": \"off\" }\n}\n```\n\nThe vendor ships `trace init` / `trace setup-hooks` for one-time global setup against its\nown list of MCP clients, hooks and instruction files — run `trace init --dry-run` first\nand use its `--skip-mcp-client` / `--skip-hooks` / `--skip-claude-md` / `--skip-app`\nskips to keep it from writing to agent configs. Nothing here requires it: `serve` works\nas a plain stdio server.\n\nOne-shot drive (works for probes and CI):\n\n```bash\nprintf '%s\\n%s\\n%s\\n' \\\n '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"initialize\",\"params\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{},\"clientInfo\":{\"name\":\"probe\",\"version\":\"0.0.1\"}}}' \\\n '{\"jsonrpc\":\"2.0\",\"method\":\"notifications/initialized\"}' \\\n '{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/list\",\"params\":{}}' \\\n | timeout 60 trace serve\n```\n\nMeasured: `serverInfo` = `{name: \"trace\", version: \"3.38.0\", title: \"Trace — Code Intelligence\"}`;\nthe server shuts down cleanly on `stdin-end` (its log says so). For a deterministic\nlocal-only session (no background daemon), set `TRACE_MCP_NO_DAEMON=1`.\n\n## Tool surface: presets and the deferral gate\n\n`tools/list` on the default preset (29 tools, measured) includes the always-on core:\n`search`, `search_text`, `get_outline`, `get_symbol`, `get_call_graph`, `find_usages`,\n`get_change_impact`, `get_context_bundle`, `get_coverage_report`, `get_diagnostics`,\n`get_feature_context`, `get_task_context`, `suggest_queries`, `get_index_health`,\n`get_project_map`, `get_preset_info`, plus meta/infra: `batch`, `load_tools`,\n`plan_turn`, `get_session_*`, `remember_decision`/`query_decisions`/`invalidate_decision`,\n`register_edit`, `get_real_savings`, `get_usage_trends`.\n\nPresets (`--preset` on `serve`, or env `TRACE_MCP_PRESET=...`, or config\n`tools.preset`), tools measured in `tools/list` on the same session:\n\n| preset       | tools/list measured |\n|--------------|---------------------|\n| default/minimal | 29 |\n| router       | 10 (meta-only: batch, plan_turn, load_tools, preset/savings/analytics info) |\n| state        | 20 |\n| design       | 21 |\n| perf         | 35 |\n| security     | 36 |\n| review       | 33 |\n| dev          | 44 |\n| architecture | 42 |\n| standard     | **no response** |\n| full         | **no response** |\n\nGotchas (all measured, v3.38.0):\n\n- **`full` and `standard` presets never answer `tools/list`** — silently, no error logged,\n  through *both* the flag and the env channel, while every other preset answers in the\n  same one-shot drive. Treat `standard`/`full` as broken in this version; use a working\n  preset + deferral (below) instead.\n- `get_preset_info` reports its own `toolCount` numbers (minimal 20, standard 52, review\n  24, ...) — these *disagree* with `tools/list` on every preset, because always-on infra\n  tools (`batch`, session analytics, decision memory, ...) ride along in every preset.\n  Trust the measured `tools/list`, not the advertised count.\n- The default preset carries **~134 deferred tools**. `get_preset_info` lists them\n  (`deferred_tools`): `reindex`, `embed_repo`, `verify_index`, `repair_index`,\n  `get_related_symbols`, `get_tests_for`, `get_implementations`, `get_api_surface`,\n  `get_type_hierarchy`, `get_import_graph`, `get_untested_symbols`, `get_dataflow`,\n  `taint_analysis`, `generate_sbom`, `apply_rename`, `remove_dead_code`, `graph_query`,\n  `traverse_graph`, `get_code_owners`, `get_dead_code`, `scan_security`,\n  `detect_antipatterns`, `predict_bugs`, session/decision/memory tools, ... (list from\n  `load_tools` with no arguments).\n\n### The call doctrine: load_tools, then batch\n\nDeferred tools behave differently from always-on tools (all measured):\n\n1. `tools/call` on a deferred tool that was not loaded: JSON-RPC error\n   `-32601 \"Tool ... is not available in this session's tool preset\"`.\n2. `tools/call` `load_tools` with `{\"tools\": [\"get_import_graph\", \"get_tests_for\"]}`\n   (or `{\"preset\": \"review\"}`) answers `{\"loaded\": [...], \"deferred_tools\": [...],\n   \"hint\": ...}`.\n3. Even after `load_tools` replies **loaded**, a *direct* `tools/call` of that tool still\n   fails `-32601`, and `tools/list` still shows 29 tools — the activation is visible to the\n   server's router, not to the standard tool surface.\n4. **The working path is `batch`**: call the activated tool through `batch`'s\n   `calls` array. This also works for always-on tools — it is the one reliable round-trip\n   mechanism in a one-shot or tool-list-caching client.\n\n```json\n{\"jsonrpc\":\"2.0\",\"id\":10,\"method\":\"tools/call\",\"params\":{\n  \"name\":\"batch\",\"arguments\":{\"calls\":[\n    {\"tool\":\"get_import_graph\",\"args\":{\"file_path\":\"src/index.js\"}},\n    {\"tool\":\"get_outline\",\"args\":{\"path\":\"src/utils/orders.js\"}}\n  ]}}}\n```\n\nMeasured `batch` response: `{\"batch_results\":[{\"tool\":\"get_import_graph\",\"result\":{...}},\n{\"tool\":\"get_outline\",\"result\":{...}}],\"total\":2}` — import graph rows carry\n`source`/`target`/`specifiers`.\n\nValidation nuance worth knowing: invalid arguments fail *before* the availability gate, so\na wrong-args call to a disabled tool returns a zod argument error (e.g. `expected string,\nreceived undefined at file_path`) instead of `-32601`. Do not read that as success — fix\nthe args and mind the gate (3).\n\n## Core queries that work as advertised\n\nSymbol ids have the form `path/file.ts::Name#kind` (e.g.\n`src/index.js::checkout#function`; a JS module body is `...::__module__#namespace`). Get\nthem from `search` or `get_outline` first.\n\n- `search` `{\"query\":\"createOrder\"}` — full-text over **symbol names/signatures**. Measured:\n  returns `items[]` with `symbol_id`, `kind`, `signature`, `file:line`, `score`,\n  `_freshness`, plus a verdict. A natural-language query (`\"order total discount\"`) returns\n  zero items with `verdict:\"not_found\"` and an anti-retry suggestion (\"Do not retry with\n  similar terms … use fuzzy=true or use search_text\"). Sub-word fuzzy is on by default to a\n  degree: searching `discount` still hit `apply_discount`.\n- `search_text` `{\"query\":\"MAX_ITEMS\"}` — raw content match: per-file `hits[]` with\n  `line`, `column`, `context` (the matched line prefixed `> 3:`), `language`, totals, and\n  `truncated`/`timed_out` flags.\n- `get_outline` `{\"path\":\"src/index.js\"}` — symbols of one file: `symbolId`, `kind`,\n  `signature`, `lineStart`/`lineEnd`; freshness metadata and a batch optimization hint.\n- `get_symbol` `{\"symbol_id\":\"src/utils/orders.js::createOrder#function\"}` (or `fqn`);\n  `get_call_graph` `{\"symbol\":\"src/index.js::checkout\"}` — errors are structured:\n  `{\"error\":{\"code\":\"NOT_FOUND\",\"message\":\"'unknown' is not in the index\",\"help\":\"Symbol\n  IDs have the form `path/to/file.ts::Name#kind` …\"}}`. `NOT_FOUND` and\n  `VALIDATION_ERROR` are the codes to expect; help strings point at the right next step.\n- `get_change_impact`, `find_usages`, `get_coverage_report` (`test_covers` edges),\n  `get_diagnostics`, `get_context_bundle` — same pattern: locate a symbol via `search`,\n  then query.\n\n## CLI utilities beyond the server\n\n- `trace check` — quality gates against the index; **exit 0 = pass, 1 = fail** (the only\n  CI-friendly exit contract measured). Defaults on the fixture printed four gates\n  (cyclomatic complexity 3 ≤ 30, circular imports 0, tech-debt grade D ≤ D, security\n  critical findings 0) and `Result: PASS`.\n- `trace scan-security` — OWASP-style scan; JSON out (`files_scanned`, `findings[]`,\n  `summary` by severity, `suppressed_low_confidence`).\n- `trace ci-report` — change-impact report for a PR/branch. `trace benchmark [path]` —\n  token-waste estimator. `trace savings` — measured token-savings ledger (needs ~25\n  instrumented calls before it reports).\n- Daemon: `trace daemon start|stop|restart` (hidden from `--help`; it appears in the\n  auto-spawn log line). Stdio sessions auto-spawn a background daemon by default; a\n  daemon run measured `node .../bin/trace-mcp serve-http --port 3741` at ~341 MB RSS.\n  `trace daemon stop` also sweeps stray daemons **and disables auto-spawn** (\"stdio\n  sessions will run local-only ... Re-enable with daemon start\").\n- `trace upgrade` — runs migrations + reindex after an npm version bump.\n\n## Gotchas, consolidated\n\n1. `full`/`standard` presets: `tools/list` never returns (silent) in 3.38.0 — avoid.\n2. Deferred tools: direct `tools/call` fails `-32601` even after `load_tools` says loaded —\n   call them through `batch`, and do not trust `tools/list` to grow.\n3. `preset_info` `toolCount` ≠ measured `tools/list` on every preset.\n4. `search()` is symbol-keyword search, not semantic search — natural-language queries\n   return a `verdict: not_found` with an explicit do-not-retry suggestion; use\n   `search_text` for content, `fuzzy: true` for loose symbol names. (Embedding-based\n   features exist — `embed_repo`, `check_embedding_drift` in the deferred list — but were\n   not measured on the script-blocked install.)\n5. Native postinstalls are script-gated by npm 12; core flow works without them, but\n   plan for the allow-scripts set when a feature needs them.\n6. Config/data home is `~/.trace/`; strings naming `~/.trace-mcp/` are stale. The CLI's\n   top banner (\"for Laravel/Vue/Inertia/Nuxt\") is also stale relative to the package's own\n   description (88 framework integrations, 81 languages).\n7. `trace remove` prompts (default No) — `--force` in scripts; `trace prune` is dry-run\n   until `--apply`; `check`/`scan-security` are safe read-only.\n\n## Cleanup\n\n```bash\ntrace remove . --force   # per project\ntrace daemon stop        # kill the daemon + stop auto-spawn\nnpm rm -g trace-mcp      # remove the binary\n```\n\n`~/.trace/` holds the remaining state (registry, config, DBs); delete it manually if a\nfull reset is wanted (the uninstall leaves it in place).\n\n## See also\n\n`skills/mcporter` — drive this (or any) MCP server from the shell with one-shot calls and\nselector syntax instead of hand-rolled JSON-RPC.",
+      "content": "---\nname: trace-mcp\ndescription: Use when an agent needs precomputed code intelligence over a repo without reading files — symbol search, file outlines, call/import graphs, test coverage, change-impact analysis, quality gates, security scans — via the trace-mcp MCP server (stdio). Covers registration, the presets/deferral tool surface, the load-tools-then-batch call doctrine, symbol-id format, and the silent full/standard preset failure.\nversion: 1.0.0\nauthor: H190K (original; upstream Nikolai Vysotskyi/trace-mcp, MIT; behavior verified live)\nlicense: MIT\nplatforms: [linux, macos, windows]\n---\n\n# Trace — precomputed code intelligence, served over MCP\n\n## Overview\n\n`trace-mcp` indexes a repository into a local SQLite code graph (files, symbols,\nimport/call/test-cover edges, coupling snapshots per commit) and serves that graph over\nMCP so an agent can *ask* instead of *read*: symbol search, outlines, call graphs,\ncoverage, change-impact, security and quality answers in one tool call. Its server\ndescribes itself (measured, 3.38.0): *\"Precomputed code graph for AI agents … served\ninstead of raw file reads. Not a distributed-tracing or logging server.\"*\n\nEvery behavior below was measured against a real installed build ([nikolai-vysotskyi/trace-mcp](https://github.com/nikolai-vysotskyi/trace-mcp),\n`npm i -g trace-mcp`, v3.38.0, Node 22; upstream MIT) on a 4-file fixture; re-measure\nversion-specific claims with `trace --help` and a `tools/list` before relying on them. This\nskill is original text from the observed binary, not upstream documentation.\n\n## Install\n\n```bash\n# requires Node >= 22 (package engines: \">=22.0.0\")\nnpm install -g trace-mcp\ntrace --version          # trace & trace-mcp are two bins from the same dist/cli.js\n```\n\nGotchas (measured, npm 12 + v3.38.0):\n\n- **npm blocks the package's native postinstalls by default** (`npm warn install-scripts`\n  for `@parcel/watcher`, `onnxruntime-node`, `protobufjs`). The core verify path works\n  regardless: `add`, `index`, `serve` (stdio), `check`, `scan-security` all ran fine on a\n  script-blocked install. The watcher builds when allowed:\n  `npm config set allow-scripts=trace-mcp,@parcel/watcher,onnxruntime-node,protobufjs --location=user`\n  then re-run `npm i -g trace-mcp`.\n- **One telemetry ping per day by default** (anonymous: version, OS, client, counts). Disable\n  with `TRACE_MCP_TELEMETRY=off` env, or `telemetry.usage_ping: false` in `~/.trace/.config.json`.\n- First run creates its data home in `~/.trace/` (`.config.json`, `registry.json`,\n  `index/*.db`, `decisions.db`, `topology.db`, `activity.db`, `sessions/`, daemon files).\n  Some printed help strings say `~/.trace-mcp/...` — that path does not exist; the actual\n  home is `~/.trace/`.\n\n## Register and index\n\n```bash\ncd your-repo\ntrace add . --json       # detect root, create DB, register, index immediately\ntrace list               # registered projects + DB health + last indexed\ntrace index -f .         # full reindex (plain `trace index [dir]` = incremental)\ntrace doctor             # registry/DB integrity + competing-tool check\ntrace prune              # audit index DBs — dry-run by default, --apply to delete\ntrace remove . --force   # unregister + delete DB (see gotcha below)\n```\n\nMeasured on a 4-file fixture: `add --json` reported `status: registered`, the DB path\n`~/.trace/index/<name>-<8-hex>.db`, and indexing stats (files indexed/skipped/errors,\ndurationMs) plus resolved edges — ES-module imports, TS/JS call edges, `test_covers`\nedges, coupling snapshots keyed to the current commit SHA. The per-project config file is\n`.trace-mcp.json` (its error help suggests `include`/`exclude` globs there).\n\nGotchas:\n\n- `trace remove` prompts interactively (default answer **No**); pass `--force` for scripts.\n  `--keep-db` unregisters while keeping the DB; `--json` for machine output.\n- `trace prune` is dry-run by default — a script that intends deletion needs `--apply`.\n- `trace add` fails-closed on overlaps unless `--allow-overlap` (a registered root that\n  contains, or is contained by, another registered root).\n\n## Wire the MCP server\n\nStdio transport: `trace serve`. Register it in any MCP client with a generic config:\n\n```json\n{\n  \"command\": \"trace\",\n  \"args\": [\"serve\"],\n  \"env\": { \"TRACE_MCP_TELEMETRY\": \"off\" }\n}\n```\n\nThe vendor ships `trace init` / `trace setup-hooks` for one-time global setup against its\nown list of MCP clients, hooks and instruction files — run `trace init --dry-run` first\nand use its `--skip-mcp-client` / `--skip-hooks` / `--skip-claude-md` / `--skip-app`\nskips to keep it from writing to agent configs. Nothing here requires it: `serve` works\nas a plain stdio server.\n\nOne-shot drive (works for probes and CI):\n\n```bash\nprintf '%s\\n%s\\n%s\\n' \\\n '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"initialize\",\"params\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{},\"clientInfo\":{\"name\":\"probe\",\"version\":\"0.0.1\"}}}' \\\n '{\"jsonrpc\":\"2.0\",\"method\":\"notifications/initialized\"}' \\\n '{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/list\",\"params\":{}}' \\\n | timeout 60 trace serve\n```\n\nMeasured: `serverInfo` = `{name: \"trace\", version: \"3.38.0\", title: \"Trace — Code Intelligence\"}`;\nthe server shuts down cleanly on `stdin-end` (its log says so). For a deterministic\nlocal-only session (no background daemon), set `TRACE_MCP_NO_DAEMON=1`.\n\n## Tool surface: presets and the deferral gate\n\n`tools/list` on the default preset (29 tools, measured) includes the always-on core:\n`search`, `search_text`, `get_outline`, `get_symbol`, `get_call_graph`, `find_usages`,\n`get_change_impact`, `get_context_bundle`, `get_coverage_report`, `get_diagnostics`,\n`get_feature_context`, `get_task_context`, `suggest_queries`, `get_index_health`,\n`get_project_map`, `get_preset_info`, plus meta/infra: `batch`, `load_tools`,\n`plan_turn`, `get_session_*`, `remember_decision`/`query_decisions`/`invalidate_decision`,\n`register_edit`, `get_real_savings`, `get_usage_trends`.\n\nPresets (`--preset` on `serve`, or env `TRACE_MCP_PRESET=...`, or config\n`tools.preset`), tools measured in `tools/list` on the same session:\n\n| preset       | tools/list measured |\n|--------------|---------------------|\n| default/minimal | 29 |\n| router       | 10 (meta-only: batch, plan_turn, load_tools, preset/savings/analytics info) |\n| state        | 20 |\n| design       | 21 |\n| perf         | 35 |\n| security     | 36 |\n| review       | 33 |\n| dev          | 44 |\n| architecture | 42 |\n| standard     | **no response** |\n| full         | **no response** |\n\nGotchas (all measured, v3.38.0):\n\n- **`full` and `standard` presets never answer `tools/list`** — silently, no error logged,\n  through *both* the flag and the env channel, while every other preset answers in the\n  same one-shot drive. Treat `standard`/`full` as broken in this version; use a working\n  preset + deferral (below) instead.\n- `get_preset_info` reports its own `toolCount` numbers (minimal 20, standard 52, review\n  24, ...) — these *disagree* with `tools/list` on every preset, because always-on infra\n  tools (`batch`, session analytics, decision memory, ...) ride along in every preset.\n  Trust the measured `tools/list`, not the advertised count.\n- The default preset carries **~134 deferred tools**. `get_preset_info` lists them\n  (`deferred_tools`): `reindex`, `embed_repo`, `verify_index`, `repair_index`,\n  `get_related_symbols`, `get_tests_for`, `get_implementations`, `get_api_surface`,\n  `get_type_hierarchy`, `get_import_graph`, `get_untested_symbols`, `get_dataflow`,\n  `taint_analysis`, `generate_sbom`, `apply_rename`, `remove_dead_code`, `graph_query`,\n  `traverse_graph`, `get_code_owners`, `get_dead_code`, `scan_security`,\n  `detect_antipatterns`, `predict_bugs`, session/decision/memory tools, ... (list from\n  `load_tools` with no arguments).\n\n### The call doctrine: load_tools, then batch\n\nDeferred tools behave differently from always-on tools (all measured):\n\n1. `tools/call` on a deferred tool that was not loaded: JSON-RPC error\n   `-32601 \"Tool ... is not available in this session's tool preset\"`.\n2. `tools/call` `load_tools` with `{\"tools\": [\"get_import_graph\", \"get_tests_for\"]}`\n   (or `{\"preset\": \"review\"}`) answers `{\"loaded\": [...], \"deferred_tools\": [...],\n   \"hint\": ...}`.\n3. Even after `load_tools` replies **loaded**, a *direct* `tools/call` of that tool still\n   fails `-32601`, and `tools/list` still shows 29 tools — the activation is visible to the\n   server's router, not to the standard tool surface.\n4. **The working path is `batch`**: call the activated tool through `batch`'s\n   `calls` array. This also works for always-on tools — it is the one reliable round-trip\n   mechanism in a one-shot or tool-list-caching client.\n\n```json\n{\"jsonrpc\":\"2.0\",\"id\":10,\"method\":\"tools/call\",\"params\":{\n  \"name\":\"batch\",\"arguments\":{\"calls\":[\n    {\"tool\":\"get_import_graph\",\"args\":{\"file_path\":\"src/index.js\"}},\n    {\"tool\":\"get_outline\",\"args\":{\"path\":\"src/utils/orders.js\"}}\n  ]}}}\n```\n\nMeasured `batch` response: `{\"batch_results\":[{\"tool\":\"get_import_graph\",\"result\":{...}},\n{\"tool\":\"get_outline\",\"result\":{...}}],\"total\":2}` — import graph rows carry\n`source`/`target`/`specifiers`.\n\nValidation nuance worth knowing: invalid arguments fail *before* the availability gate, so\na wrong-args call to a disabled tool returns a zod argument error (e.g. `expected string,\nreceived undefined at file_path`) instead of `-32601`. Do not read that as success — fix\nthe args and mind the gate (3).\n\n## Core queries that work as advertised\n\nSymbol ids have the form `path/file.ts::Name#kind` (e.g.\n`src/index.js::checkout#function`; a JS module body is `...::__module__#namespace`). Get\nthem from `search` or `get_outline` first.\n\n- `search` `{\"query\":\"createOrder\"}` — full-text over **symbol names/signatures**. Measured:\n  returns `items[]` with `symbol_id`, `kind`, `signature`, `file:line`, `score`,\n  `_freshness`, plus a verdict. A natural-language query (`\"order total discount\"`) returns\n  zero items with `verdict:\"not_found\"` and an anti-retry suggestion (\"Do not retry with\n  similar terms … use fuzzy=true or use search_text\"). Sub-word fuzzy is on by default to a\n  degree: searching `discount` still hit `apply_discount`.\n- `search_text` `{\"query\":\"MAX_ITEMS\"}` — raw content match: per-file `hits[]` with\n  `line`, `column`, `context` (the matched line prefixed `> 3:`), `language`, totals, and\n  `truncated`/`timed_out` flags.\n- `get_outline` `{\"path\":\"src/index.js\"}` — symbols of one file: `symbolId`, `kind`,\n  `signature`, `lineStart`/`lineEnd`; freshness metadata and a batch optimization hint.\n- `get_symbol` `{\"symbol_id\":\"src/utils/orders.js::createOrder#function\"}` (or `fqn`);\n  `get_call_graph` `{\"symbol\":\"src/index.js::checkout\"}` — errors are structured:\n  `{\"error\":{\"code\":\"NOT_FOUND\",\"message\":\"'unknown' is not in the index\",\"help\":\"Symbol\n  IDs have the form `path/to/file.ts::Name#kind` …\"}}`. `NOT_FOUND` and\n  `VALIDATION_ERROR` are the codes to expect; help strings point at the right next step.\n- `get_change_impact`, `find_usages`, `get_coverage_report` (`test_covers` edges),\n  `get_diagnostics`, `get_context_bundle` — same pattern: locate a symbol via `search`,\n  then query.\n\n## CLI utilities beyond the server\n\n- `trace check` — quality gates against the index; **exit 0 = pass, 1 = fail** (the only\n  CI-friendly exit contract measured). Defaults on the fixture printed four gates\n  (cyclomatic complexity 3 ≤ 30, circular imports 0, tech-debt grade D ≤ D, security\n  critical findings 0) and `Result: PASS`.\n- `trace scan-security` — OWASP-style scan; JSON out (`files_scanned`, `findings[]`,\n  `summary` by severity, `suppressed_low_confidence`).\n- `trace ci-report` — change-impact report for a PR/branch. `trace benchmark [path]` —\n  token-waste estimator. `trace savings` — measured token-savings ledger (needs ~25\n  instrumented calls before it reports).\n- Daemon: `trace daemon start|stop|restart` (hidden from `--help`; it appears in the\n  auto-spawn log line). Stdio sessions auto-spawn a background daemon by default; a\n  daemon run measured `node .../bin/trace-mcp serve-http --port 3741` at ~341 MB RSS.\n  `trace daemon stop` also sweeps stray daemons **and disables auto-spawn** (\"stdio\n  sessions will run local-only ... Re-enable with daemon start\").\n- `trace upgrade` — runs migrations + reindex after an npm version bump.\n\n## Gotchas, consolidated\n\n1. `full`/`standard` presets: `tools/list` never returns (silent) in 3.38.0 — avoid.\n2. Deferred tools: direct `tools/call` fails `-32601` even after `load_tools` says loaded —\n   call them through `batch`, and do not trust `tools/list` to grow.\n3. `preset_info` `toolCount` ≠ measured `tools/list` on every preset.\n4. `search()` is symbol-keyword search, not semantic search — natural-language queries\n   return a `verdict: not_found` with an explicit do-not-retry suggestion; use\n   `search_text` for content, `fuzzy: true` for loose symbol names. (Embedding-based\n   features exist — `embed_repo`, `check_embedding_drift` in the deferred list — but were\n   not measured on the script-blocked install.)\n5. Native postinstalls are script-gated by npm 12; core flow works without them, but\n   plan for the allow-scripts set when a feature needs them.\n6. Config/data home is `~/.trace/`; strings naming `~/.trace-mcp/` are stale. The CLI's\n   top banner (\"for Laravel/Vue/Inertia/Nuxt\") is also stale relative to the package's own\n   description (88 framework integrations, 81 languages).\n7. `trace remove` prompts (default No) — `--force` in scripts; `trace prune` is dry-run\n   until `--apply`; `check`/`scan-security` are safe read-only.\n\n## Cleanup\n\n```bash\ntrace remove . --force   # per project\ntrace daemon stop        # kill the daemon + stop auto-spawn\nnpm rm -g trace-mcp      # remove the binary\n```\n\n`~/.trace/` holds the remaining state (registry, config, DBs); delete it manually if a\nfull reset is wanted (the uninstall leaves it in place).\n\n## See also\n\n`skills/mcporter` — drive this (or any) MCP server from the shell with one-shot calls and\nselector syntax instead of hand-rolled JSON-RPC.",
+      "frontmatter": {
+        "name": "trace-mcp",
+        "description": "Use when an agent needs precomputed code intelligence over a repo without reading files — symbol search, file outlines, call/import graphs, test coverage, change-impact analysis, quality gates, security scans — via the trace-mcp MCP server (stdio). Covers registration, the presets/deferral tool surface, the load-tools-then-batch call doctrine, symbol-id format, and the silent full/standard preset failure.",
+        "version": "1.0.0",
+        "author": "H190K (original; upstream Nikolai Vysotskyi/trace-mcp, MIT; behavior verified live)",
+        "license": "MIT",
+        "platforms": [
+          "linux",
+          "macos",
+          "windows"
+        ]
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 14140,
+          "kind": "markdown"
+        }
+      ],
+      "bytes": 14140,
+      "treeHash": "da8e9b4484d1665fe6a1cd6ade2f2d264aebcf2d134be9a06df8a092801dba61",
+      "safety": {
+        "level": "low",
+        "scannedFiles": 1,
+        "codeFiles": 0,
+        "findings": [
+          {
+            "severity": "info",
+            "file": "SKILL.md",
+            "line": 21,
+            "match": "Every behavior below was measured against a real installed build ([nikolai-vysotskyi/trace-mcp](https://github.com/nikolai-vysotskyi/trace-mcp),",
+            "note": "References a URL."
+          }
+        ]
+      },
+      "invocation": "auto",
+      "profileIds": [
+        "systems",
+        "opencode"
+      ],
+      "requiresResolved": [],
+      "installCommand": "pnpm loadout install trace-mcp --agent all --global"
     }
   ]
 }

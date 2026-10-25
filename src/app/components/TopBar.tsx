@@ -1,7 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
-import { Command, Menu, Search, Sun, Moon, Github } from "lucide-react";
+import { Command, Menu, Search, Github } from "lucide-react";
 import { catalog } from "../lib/catalog";
-import type { Theme } from "../lib/hooks";
 
 const LABELS: Record<string, string> = {
   "/": "Atlas",
@@ -11,23 +10,13 @@ const LABELS: Record<string, string> = {
   "/method": "Method",
 };
 
-export function TopBar({
-  onMenu,
-  onSearch,
-  theme,
-  onToggleTheme,
-}: {
-  onMenu: () => void;
-  onSearch: () => void;
-  theme: Theme;
-  onToggleTheme: () => void;
-}) {
+export function TopBar({ onMenu, onSearch }: { onMenu: () => void; onSearch: () => void }) {
   const location = useLocation();
   const segment = location.pathname.split("/").filter(Boolean)[0];
   const base = segment ? `/${segment}` : "/";
   const label = location.pathname.startsWith("/skill/")
     ? "Skill"
-    : (LABELS[base] ?? "Foundry");
+    : (LABELS[base] ?? "Loadout");
 
   return (
     <header className="sticky top-0 z-30 border-b border-[var(--line)] bg-[color-mix(in_srgb,var(--paper)_88%,transparent)] backdrop-blur-md">
@@ -43,7 +32,7 @@ export function TopBar({
 
         <div className="hidden min-w-0 items-center gap-2 sm:flex">
           <Link to="/" className="mono text-[9px] text-[color:var(--muted)] hover:text-[color:var(--ink)]">
-            Foundry
+            Loadout
           </Link>
           <span className="text-[color:var(--line-strong)]">/</span>
           <span className="mono truncate text-[9px] text-[color:var(--ink)]">{label}</span>
@@ -60,15 +49,6 @@ export function TopBar({
             <span className="kbd">⌘</span>
             <span className="kbd">K</span>
           </span>
-        </button>
-
-        <button
-          type="button"
-          onClick={onToggleTheme}
-          className="grid h-9 w-9 shrink-0 place-items-center rounded-lg border border-[var(--line)] text-[color:var(--muted)] hover:text-[color:var(--ink)]"
-          aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}
-        >
-          {theme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
         </button>
 
         <a

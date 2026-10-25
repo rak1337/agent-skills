@@ -82,8 +82,8 @@ function printSkill(skill: CatalogSkill): void {
 
 const program = new Command();
 program
-  .name("skf")
-  .description("Skill Foundry: a curated, versioned skill library for coding agents.")
+  .name("loadout")
+  .description("Loadout: a curated, versioned skill library for coding agents.")
   .version(VERSION);
 
 program
@@ -139,7 +139,7 @@ program
     const catalog = ensureCatalog();
     const skill = catalog.skills.find((entry) => entry.id === id);
     if (!skill) {
-      console.error(`Unknown skill "${id}". Run: pnpm skf list`);
+      console.error(`Unknown skill "${id}". Run: pnpm loadout list`);
       process.exit(1);
     }
     if (options.json) {
@@ -260,7 +260,7 @@ program
     }
     if (!rows.length) {
       console.log("No managed installs found.");
-      console.log(pc.dim(`Manifest: ${options.global ? "~/.skillfoundry/manifest.json" : ".skillfoundry/manifest.json"}`));
+      console.log(pc.dim(`Manifest: ${options.global ? "~/.loadout/manifest.json" : ".loadout/manifest.json"}`));
       return;
     }
     console.log(

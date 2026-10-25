@@ -157,6 +157,18 @@
       "defaultBranch": "main",
       "whyTrust": "An evidence-first reverse-engineering MCP that spans binaries, Electron, .NET, Android, and runtime behavior.",
       "homepage": "https://rea.tools"
+    },
+    {
+      "id": "h190k",
+      "repo": "H190K/agent-skills-hub",
+      "url": "https://github.com/H190K/agent-skills-hub",
+      "author": "Hasan Albehadili (H190K)",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "commit": "c7d7fd7",
+      "defaultBranch": "main",
+      "whyTrust": "OpenCode-first, commit-pinned skills with measured tool behavior, pure markdown, and no scripts.",
+      "homepage": "https://github.com/H190K/agent-skills-hub"
     }
   ]
 }

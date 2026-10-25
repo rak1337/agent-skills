@@ -11,9 +11,9 @@ pnpm catalog:build      # regenerate src/generated/catalog.json and registry/ven
 pnpm dev                # local UI
 pnpm check              # typecheck + vitest + registry validation
 pnpm build              # catalog + static UI
-pnpm screenshot         # desktop, mobile, dark screenshots
-./bin/skf list
-./bin/skf doctor --global
+pnpm screenshot         # dark desktop and mobile screenshots
+./bin/loadout list
+./bin/loadout doctor --global
 ```
 
 Run `pnpm check` before claiming a change is done. Run `pnpm build` when the catalog or UI changes.
@@ -59,14 +59,18 @@ Read [`docs/refresh.md`](docs/refresh.md) and [`docs/curation.md`](docs/curation
 refresh. The short version:
 
 ```bash
-./bin/skf refresh --check
+./bin/loadout refresh --check
 # read reports/latest.json and the changed SKILL.md files
-./bin/skf refresh --apply
+./bin/loadout refresh --apply
 pnpm catalog:build
 pnpm check
 ```
 
 Never apply a source where a curated path disappeared. Record the deprecation decision instead.
+
+For a weekly pass, use [`docs/weekly.md`](docs/weekly.md). The same prompt is valid in Claude Code,
+Codex, DeepSeek Harness, and OpenCode. Run `./scripts/weekly.sh`; it checks, tests, and reports, but
+never applies or pushes.
 
 ## UI rules
 
@@ -75,7 +79,7 @@ Never apply a source where a curated path disappeared. Record the deprecation de
   emoji, no icon soup.
 - Keep the type hierarchy: Bricolage for display, Inter Tight for UI, JetBrains Mono for metadata.
 - Every interactive element needs a visible focus state and an accessible name.
-- Maintain the light and dark themes. The dark feature panels use `--panel`, not `--ink`.
+- The UI is dark-only. There is no light mode or theme toggle. Feature panels use `--panel`, not `--ink`.
 - Animations are short and purposeful. Respect `prefers-reduced-motion`.
 - Copy should be plain. Run the `unslop` rules over new prose.
 

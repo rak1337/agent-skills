@@ -1,7 +1,7 @@
 node_modules/
 dist/
 .cache/
-.skillfoundry/
+.loadout/
 .DS_Store
 *.log
 .env

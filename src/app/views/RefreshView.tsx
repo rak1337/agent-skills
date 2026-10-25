@@ -14,12 +14,12 @@ import type { RefreshReport } from "@/lib/refresh";
 import { catalog, formatDate } from "../lib/catalog";
 import { CopyButton } from "../components/CopyButton";
 
-const REFRESH_PROMPT = `You are the curator for Skill Foundry. Read docs/refresh.md first.
+const REFRESH_PROMPT = `You are the curator for Loadout. Read docs/refresh.md first.
 
-1. Run \`pnpm skf refresh --check\` and read reports/latest.json.
+1. Run \`pnpm loadout refresh --check\` and read reports/latest.json.
 2. For every source with drift, read the upstream diff. Check the changed SKILL.md and its scripts.
 3. Apply the rubric in docs/curation.md. Decide one of: keep, update, watch, deprecate.
-4. If a skill should change, run \`pnpm skf refresh --apply\` and review the vendored diff.
+4. If a skill should change, run \`pnpm loadout refresh --apply\` and review the vendored diff.
 5. Update registry/skills.json (why, useWhen, notFor, lastReviewed, status).
 6. Run \`pnpm catalog:build\`, \`pnpm check\`, and screenshot the affected UI.
 7. Report what changed, what was rejected, and what is now deprecated.
