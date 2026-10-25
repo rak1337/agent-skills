@@ -1,11 +1,11 @@
 import { createHashRouter, RouterProvider } from "react-router-dom";
 import { AppShell } from "./components/AppShell";
-import { AtlasView } from "./views/AtlasView";
-import { IndexView } from "./views/IndexView";
+import { SkillsView } from "./views/SkillsView";
 import { SkillView } from "./views/SkillView";
-import { LoadoutsView } from "./views/LoadoutsView";
-import { RefreshView } from "./views/RefreshView";
-import { MethodView } from "./views/MethodView";
+import { PacksView } from "./views/PacksView";
+import { WorkflowView } from "./views/WorkflowView";
+import { UpdatesView } from "./views/UpdatesView";
+import { AboutView } from "./views/AboutView";
 import { NotFoundView } from "./views/NotFoundView";
 
 const router = createHashRouter([
@@ -13,12 +13,13 @@ const router = createHashRouter([
     path: "/",
     element: <AppShell />,
     children: [
-      { index: true, element: <AtlasView /> },
-      { path: "library", element: <IndexView /> },
+      { index: true, element: <SkillsView /> },
+      { path: "skills", element: <SkillsView /> },
       { path: "skill/:id", element: <SkillView /> },
-      { path: "loadouts", element: <LoadoutsView /> },
-      { path: "refresh", element: <RefreshView /> },
-      { path: "method", element: <MethodView /> },
+      { path: "packs", element: <PacksView /> },
+      { path: "workflow", element: <WorkflowView /> },
+      { path: "updates", element: <UpdatesView /> },
+      { path: "about", element: <AboutView /> },
       { path: "*", element: <NotFoundView /> },
     ],
   },

@@ -47,7 +47,7 @@ describe("install", () => {
     const link = join(root, ".agents", "skills", "tdd");
     expect(result.installed).toHaveLength(1);
     expect(existsSync(link)).toBe(true);
-    expect(existsSync(join(root, ".loadout", "manifest.json"))).toBe(true);
+    expect(existsSync(join(root, ".agent-skills", "manifest.json"))).toBe(true);
 
     const rows = status({ global: false, project: root });
     expect(rows).toEqual([expect.objectContaining({ skill: "tdd", health: "ok" })]);
@@ -55,7 +55,7 @@ describe("install", () => {
     remove({ skills: ["tdd"], global: false, project: root, force: false, dryRun: false });
     expect(existsSync(link)).toBe(false);
     const manifest = JSON.parse(
-      readFileSync(join(root, ".loadout", "manifest.json"), "utf8"),
+      readFileSync(join(root, ".agent-skills", "manifest.json"), "utf8"),
     ) as { installs: Record<string, unknown> };
     expect(Object.keys(manifest.installs)).toHaveLength(0);
   });

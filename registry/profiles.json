@@ -3,7 +3,7 @@
   "profiles": [
     {
       "id": "default",
-      "name": "Daily Driver",
+      "name": "Default",
       "shorthand": "12 skills",
       "description": "The always-on set: align, set a quality bar, build with tests, debug, review, write clearly, keep evidence, design well, draw the system, drive a browser, and find what is missing.",
       "useWhen": "Every project. This is the set installed when you run the default command.",
@@ -20,6 +20,28 @@
         "archify",
         "agent-browser",
         "find-skills"
+      ]
+    },
+    {
+      "id": "workflow",
+      "name": "Workflow",
+      "shorthand": "13 skills",
+      "description": "The engineering loop: align, plan, build, verify, review, and ship, with the evidence trail.",
+      "useWhen": "Use when you want one repeatable path through a non-trivial change instead of picking skills ad hoc.",
+      "skills": [
+        "grilling",
+        "constraint-driven-development",
+        "spec-driven-development",
+        "tdd",
+        "incremental-implementation",
+        "diagnosing-bugs",
+        "doubt-driven-development",
+        "code-review",
+        "security-and-hardening",
+        "unslop",
+        "show-me-your-work",
+        "file-pr",
+        "babysit-pr"
       ]
     },
     {

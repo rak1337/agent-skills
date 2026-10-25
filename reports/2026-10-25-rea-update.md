@@ -15,9 +15,9 @@ digest only applies to the same inspected profile. No script, tool contract, or 
 **Procedure:**
 
 ```bash
-pnpm loadout refresh --check --source rea
+pnpm agent-skills refresh --check --source rea
 # read the changed reference and the upstream commit
-pnpm loadout refresh --apply --source rea
+pnpm agent-skills refresh --apply --source rea
 pnpm catalog:build
 pnpm check
 ```

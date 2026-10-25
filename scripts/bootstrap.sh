@@ -6,8 +6,8 @@ pnpm install
 pnpm catalog:build
 
 # Change the agent list to match the tools you use.
-./bin/loadout install --profile default --agent all --global
+./bin/agent-skills install --profile default --agent all --global
 
 echo ""
-echo "Installed the Daily Driver. Check it with:"
-echo "  ./bin/loadout status --global"
+echo "Installed the default pack. Check it with:"
+echo "  ./bin/agent-skills status --global"

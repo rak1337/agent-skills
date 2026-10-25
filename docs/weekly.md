@@ -28,7 +28,7 @@ report, and applies the written rubric.
 1. Pulls `origin` if one exists, fast-forward only.
 2. Installs dependencies.
 3. Rebuilds the catalog.
-4. Runs `./bin/loadout refresh --check`.
+4. Runs `./bin/agent-skills refresh --check`.
 5. Runs `pnpm check`.
 6. Prints the report path.
 
@@ -63,7 +63,7 @@ A changed `description` is a trigger change. Recheck overlaps before keeping it 
 ## Apply
 
 ```bash
-./bin/loadout refresh --apply
+./bin/agent-skills refresh --apply
 pnpm catalog:build
 pnpm check
 ```

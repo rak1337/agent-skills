@@ -1,4 +1,3 @@
-import "@fontsource-variable/bricolage-grotesque";
 import "@fontsource-variable/inter-tight";
 import "@fontsource-variable/jetbrains-mono";
 import { StrictMode } from "react";

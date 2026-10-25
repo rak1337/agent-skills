@@ -82,13 +82,13 @@ function printSkill(skill: CatalogSkill): void {
 
 const program = new Command();
 program
-  .name("loadout")
-  .description("Loadout: a curated, versioned skill library for coding agents.")
+  .name("agent-skills")
+  .description("agent-skills: skills and a workflow for coding agents.")
   .version(VERSION);
 
 program
   .command("list")
-  .description("List curated skills.")
+  .description("List skills.")
   .argument("[query]", "Optional text filter.")
   .option("--category <id>", "Filter by category.")
   .option("--tier <tier>", "Filter by tier.")
@@ -139,7 +139,7 @@ program
     const catalog = ensureCatalog();
     const skill = catalog.skills.find((entry) => entry.id === id);
     if (!skill) {
-      console.error(`Unknown skill "${id}". Run: pnpm loadout list`);
+      console.error(`Unknown skill "${id}". Run: pnpm agent-skills list`);
       process.exit(1);
     }
     if (options.json) {
@@ -260,7 +260,7 @@ program
     }
     if (!rows.length) {
       console.log("No managed installs found.");
-      console.log(pc.dim(`Manifest: ${options.global ? "~/.loadout/manifest.json" : ".loadout/manifest.json"}`));
+      console.log(pc.dim(`Manifest: ${options.global ? "~/.agent-skills/manifest.json" : ".agent-skills/manifest.json"}`));
       return;
     }
     console.log(

@@ -110,7 +110,7 @@ async function githubMeta(repo: string): Promise<{
     const response = await fetch(`https://api.github.com/repos/${repo}`, {
       headers: {
         Accept: "application/vnd.github+json",
-        "User-Agent": "loadout-refresh",
+        "User-Agent": "agent-skills-refresh",
       },
       signal: AbortSignal.timeout(15_000),
     });
@@ -131,7 +131,7 @@ async function githubMeta(repo: string): Promise<{
 }
 
 function downloadSource(source: Source, commit: string): string {
-  const root = mkdtempSync(join(tmpdir(), "loadout-"));
+  const root = mkdtempSync(join(tmpdir(), "agent-skills-"));
   const tarball = join(root, "source.tar.gz");
   const response = execFileSync(
     "curl",
@@ -170,7 +170,7 @@ export async function runRefresh(options: {
   const notes: string[] = [];
 
   for (const source of selected) {
-    const curated = skills.filter((skill) => skill.source.id === source.id);
+    const selected = skills.filter((skill) => skill.source.id === source.id);
     const pinned = source.commit;
     const meta = await githubMeta(source.repo);
     let upstream: string | null = null;
@@ -185,7 +185,7 @@ export async function runRefresh(options: {
         status: "error",
         ...meta,
         error: error instanceof Error ? error.message : String(error),
-        skills: curated.map((skill) => ({
+        skills: selected.map((skill) => ({
           id: skill.id,
           source: source.id,
           path: skill.source.path,
@@ -206,7 +206,7 @@ export async function runRefresh(options: {
         upstream,
         status: "current",
         ...meta,
-        skills: curated.map((skill) => ({
+        skills: selected.map((skill) => ({
           id: skill.id,
           source: source.id,
           path: skill.source.path,
@@ -238,7 +238,7 @@ export async function runRefresh(options: {
 
     const skillChecks: SkillCheck[] = [];
     let blocked = false;
-    for (const skill of curated) {
+    for (const skill of selected) {
       const before = join(ROOT, "vendor", source.id, skill.id);
       const after = join(extracted, skill.source.path);
       if (!existsSync(after)) {
@@ -366,7 +366,7 @@ export function seedReport(): RefreshReport {
       deprecationCandidates: 0,
     },
     applied: [],
-    notes: ["Seeded from pinned upstream commits. Run `pnpm loadout refresh --check`."],
+    notes: ["Seeded from pinned upstream commits. Run `pnpm agent-skills refresh --check`."],
   };
 }
 

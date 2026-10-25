@@ -9,7 +9,7 @@ const cli = join(root, "src", "cli", "index.ts");
 const tsx = join(root, "node_modules", ".bin", "tsx");
 
 if (!existsSync(tsx)) {
-  console.error("loadout: dependencies are not installed. Run `pnpm install` first.");
+  console.error("agent-skills: dependencies are not installed. Run `pnpm install` first.");
   process.exit(1);
 }
 

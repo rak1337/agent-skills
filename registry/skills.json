@@ -28,7 +28,8 @@
       "profiles": [
         "default",
         "architect",
-        "product"
+        "product",
+        "workflow"
       ],
       "tags": [
         "requirements",
@@ -66,7 +67,8 @@
       "profiles": [
         "default",
         "product",
-        "ship"
+        "ship",
+        "workflow"
       ],
       "tags": [
         "quality-bar",
@@ -104,7 +106,8 @@
       ],
       "profiles": [
         "product",
-        "architect"
+        "architect",
+        "workflow"
       ],
       "tags": [
         "spec",
@@ -181,7 +184,8 @@
       "profiles": [
         "default",
         "product",
-        "ship"
+        "ship",
+        "workflow"
       ],
       "tags": [
         "testing",
@@ -219,7 +223,8 @@
       ],
       "profiles": [
         "product",
-        "ship"
+        "ship",
+        "workflow"
       ],
       "tags": [
         "slices",
@@ -257,7 +262,8 @@
       "profiles": [
         "default",
         "product",
-        "ship"
+        "ship",
+        "workflow"
       ],
       "tags": [
         "debugging",
@@ -295,7 +301,8 @@
       "profiles": [
         "default",
         "ship",
-        "secure"
+        "secure",
+        "workflow"
       ],
       "tags": [
         "adversarial-review",
@@ -482,7 +489,8 @@
         "default",
         "product",
         "ship",
-        "secure"
+        "secure",
+        "workflow"
       ],
       "tags": [
         "review",
@@ -558,7 +566,8 @@
       "profiles": [
         "ship",
         "secure",
-        "product"
+        "product",
+        "workflow"
       ],
       "tags": [
         "security",
@@ -930,7 +939,8 @@
       "profiles": [
         "default",
         "product",
-        "meta"
+        "meta",
+        "workflow"
       ],
       "tags": [
         "writing",
@@ -1006,7 +1016,8 @@
       "profiles": [
         "default",
         "ship",
-        "meta"
+        "meta",
+        "workflow"
       ],
       "tags": [
         "evidence",
@@ -1191,7 +1202,8 @@
         "unslop"
       ],
       "profiles": [
-        "ship"
+        "ship",
+        "workflow"
       ],
       "tags": [
         "pr",
@@ -1229,7 +1241,8 @@
         "git-workflow-and-versioning"
       ],
       "profiles": [
-        "ship"
+        "ship",
+        "workflow"
       ],
       "tags": [
         "ci",

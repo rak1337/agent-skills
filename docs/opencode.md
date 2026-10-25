@@ -12,13 +12,13 @@ is shared by Codex, Cursor, OpenCode, and DeepSeek Harness.
 ## Install
 
 ```bash
-./bin/loadout install --profile opencode --agent opencode --global
+./bin/agent-skills install --profile opencode --agent opencode --global
 ```
 
 Or use the shared path:
 
 ```bash
-./bin/loadout install --profile opencode --agent codex --global
+./bin/agent-skills install --profile opencode --agent codex --global
 ```
 
 `codex` writes to `~/.agents/skills`, which OpenCode also reads.
@@ -60,4 +60,4 @@ registration before the skill can do anything.
 
 OpenCode's value is the native `skill` tool, not a different skill format. A catalog that works in
 Claude Code and Codex should work here unchanged. If a skill needs an OpenCode-only instruction, it
-does not belong in the default loadout.
+does not belong in the default pack.

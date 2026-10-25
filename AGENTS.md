@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This repository is a curated skill library with a browser UI, a local installer, and a manual
+This repository is a selected skill library with a browser UI, a local installer, and a manual
 refresh pipeline. Treat it as a product, not a scrapbook.
 
 ## Commands
@@ -12,8 +12,8 @@ pnpm dev                # local UI
 pnpm check              # typecheck + vitest + registry validation
 pnpm build              # catalog + static UI
 pnpm screenshot         # dark desktop and mobile screenshots
-./bin/loadout list
-./bin/loadout doctor --global
+./bin/agent-skills list
+./bin/agent-skills doctor --global
 ```
 
 Run `pnpm check` before claiming a change is done. Run `pnpm build` when the catalog or UI changes.
@@ -21,9 +21,9 @@ Run `pnpm screenshot` when a visual change could affect layout.
 
 ## Source of truth
 
-- `registry/skills.json`: curated metadata, rationale, profiles, lifecycle state.
+- `registry/skills.json`: selected metadata, rationale, profiles, lifecycle state.
 - `registry/sources.json`: upstream repositories, pins, licenses.
-- `registry/categories.json`, `registry/profiles.json`: navigation and loadouts.
+- `registry/categories.json`, `registry/profiles.json`: navigation and packs.
 - `vendor/<source>/<skill>/`: vendored upstream content. Do not hand-edit it.
 - `src/generated/catalog.json`: generated. Do not hand-edit it.
 - `reports/latest.json`: last refresh report. Do not fabricate a run.
@@ -42,6 +42,7 @@ skill body. Fix the mismatch at the source, never by editing generated output.
 5. **Never overwrite an unmanaged skill** in an agent directory. The installer skips it.
 6. **Do not add a dependency for a problem the platform already solves.** This is a local-first tool.
 7. **Do not put secrets, tokens, or private repository URLs in the catalog or reports.**
+8. **This catalog is AI-generated.** Do not describe it as hand-curated. Keep the disclosure in the README, About page, and footer accurate.
 
 ## Adding or changing a skill
 
@@ -50,7 +51,7 @@ skill body. Fix the mismatch at the source, never by editing generated output.
    and the tier from evidence. Do not copy marketing copy.
 3. Add the skill folder under `vendor/<source>/<id>/`.
 4. Run `pnpm catalog:build` and `pnpm check`.
-5. Add it to a profile only if it belongs in a loadout. `tier: "core"` means it is in `default`.
+5. Add it to a profile only if it belongs in a pack. `tier: "core"` means it is in `default`.
 6. If the skill has a setup step, put it in `setup` and show it in the UI.
 
 ## Refreshing
@@ -59,14 +60,14 @@ Read [`docs/refresh.md`](docs/refresh.md) and [`docs/curation.md`](docs/curation
 refresh. The short version:
 
 ```bash
-./bin/loadout refresh --check
+./bin/agent-skills refresh --check
 # read reports/latest.json and the changed SKILL.md files
-./bin/loadout refresh --apply
+./bin/agent-skills refresh --apply
 pnpm catalog:build
 pnpm check
 ```
 
-Never apply a source where a curated path disappeared. Record the deprecation decision instead.
+Never apply a source where a selected path disappeared. Record the deprecation decision instead.
 
 For a weekly pass, use [`docs/weekly.md`](docs/weekly.md). The same prompt is valid in Claude Code,
 Codex, DeepSeek Harness, and OpenCode. Run `./scripts/weekly.sh`; it checks, tests, and reports, but
@@ -74,10 +75,10 @@ never applies or pushes.
 
 ## UI rules
 
-- The UI is an editorial index, not a SaaS dashboard. Use the existing tokens in `src/styles.css`.
+- The UI is a clean index, not a SaaS dashboard. Use the existing tokens in `src/styles.css`.
 - No purple gradient, no generic glass cards, no all-caps eyebrow on every section, no decorative
   emoji, no icon soup.
-- Keep the type hierarchy: Bricolage for display, Inter Tight for UI, JetBrains Mono for metadata.
+- Keep the type hierarchy: Inter Tight for display and UI, JetBrains Mono for commands and metadata.
 - Every interactive element needs a visible focus state and an accessible name.
 - The UI is dark-only. There is no light mode or theme toggle. Feature panels use `--panel`, not `--ink`.
 - Animations are short and purposeful. Respect `prefers-reduced-motion`.

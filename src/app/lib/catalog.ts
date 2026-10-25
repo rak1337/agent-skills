@@ -38,20 +38,6 @@ export const STATUS_LABEL: Record<string, string> = {
   archived: "Archived",
 };
 
-export const AGENT_OPTIONS = [
-  { id: "all", name: "Every agent" },
-  { id: "claude-code", name: "Claude Code" },
-  { id: "codex", name: "Codex" },
-  { id: "cursor", name: "Cursor" },
-  { id: "opencode", name: "OpenCode" },
-  { id: "dsh", name: "DeepSeek" },
-] as const;
-
-export function accentFor(skill: Pick<CatalogSkill, "category"> | string): string {
-  const id = typeof skill === "string" ? skill : skill.category;
-  return ACCENT[id] ?? "var(--ink)";
-}
-
 export function profileFor(id: string): Profile | undefined {
   return profiles.find((profile) => profile.id === id);
 }
@@ -76,23 +62,6 @@ export function formatDate(value: string): string {
     month: "short",
     year: "numeric",
   }).format(date);
-}
-
-export function installCommand(options: {
-  profile?: string;
-  skillIds?: string[];
-  agent?: string;
-  global?: boolean;
-}): string {
-  const parts = ["pnpm loadout install"];
-  if (options.skillIds && options.skillIds.length > 0) {
-    parts.push(...options.skillIds);
-  } else if (options.profile) {
-    parts.push("--profile", options.profile);
-  }
-  if (options.agent && options.agent !== "all") parts.push("--agent", options.agent);
-  if (options.global) parts.push("--global");
-  return parts.join(" ");
 }
 
 export function isDefault(skill: CatalogSkill): boolean {

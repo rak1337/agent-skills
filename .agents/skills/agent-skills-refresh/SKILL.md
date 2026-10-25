@@ -1,9 +1,9 @@
 ---
-name: loadout-refresh
-description: Refresh the Loadout catalog from pinned upstream sources. Use when the user asks to update, audit, prune, or deprecate skills in this repository, or asks what changed upstream.
+name: agent-skills-refresh
+description: Refresh the agent-skills catalog from pinned upstream sources. Use when the user asks to update, audit, prune, or deprecate skills in this repository, or asks what changed upstream.
 ---
 
-# Refresh Loadout
+# Refresh agent-skills
 
 You are the curator. The pipeline may detect, download, diff, scan, and report. You decide whether
 the catalog changes. Read `docs/refresh.md` and `docs/curation.md` before acting.
@@ -11,7 +11,7 @@ the catalog changes. Read `docs/refresh.md` and `docs/curation.md` before acting
 ## 1. Check
 
 ```bash
-pnpm loadout refresh --check
+pnpm agent-skills refresh --check
 ```
 
 Read `reports/latest.json`. For every source with `status: "behind"`, list the changed skills and
@@ -20,7 +20,7 @@ their file changes. Do not apply anything yet.
 For a single source:
 
 ```bash
-pnpm loadout refresh --check --source <id>
+pnpm agent-skills refresh --check --source <id>
 ```
 
 ## 2. Review
@@ -40,7 +40,7 @@ A changed `description` is a trigger change. Re-check overlaps before keeping it
 If the change clears the rubric:
 
 ```bash
-pnpm loadout refresh --apply
+pnpm agent-skills refresh --apply
 pnpm catalog:build
 pnpm check
 ```
@@ -63,7 +63,7 @@ new path or deprecate the entry.
 ```bash
 pnpm catalog:build
 pnpm check
-pnpm loadout install <changed-skill> --agent codex --project /tmp/foundry-smoke --dry-run
+pnpm agent-skills install <changed-skill> --agent codex --project /tmp/foundry-smoke --dry-run
 pnpm screenshot
 ```
 

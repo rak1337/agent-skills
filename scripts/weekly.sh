@@ -10,7 +10,7 @@ pnpm install
 pnpm catalog:build
 
 set +e
-./bin/loadout refresh --check
+./bin/agent-skills refresh --check
 refresh_status=$?
 set -e
 
@@ -19,5 +19,5 @@ pnpm check
 echo ""
 echo "Weekly check complete."
 echo "Report: reports/latest.json"
-echo "Read the diff before applying: ./bin/loadout refresh --apply"
+echo "Read the diff before applying: ./bin/agent-skills refresh --apply"
 exit "$refresh_status"

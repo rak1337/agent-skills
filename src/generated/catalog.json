@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-25T17:35:05.069Z",
+  "generatedAt": "2026-10-25T18:17:05.359Z",
   "stats": {
     "total": 46,
     "active": 46,
@@ -99,7 +99,7 @@
   "profiles": [
     {
       "id": "default",
-      "name": "Daily Driver",
+      "name": "Default",
       "shorthand": "12 skills",
       "description": "The always-on set: align, set a quality bar, build with tests, debug, review, write clearly, keep evidence, design well, draw the system, drive a browser, and find what is missing.",
       "useWhen": "Every project. This is the set installed when you run the default command.",
@@ -116,6 +116,28 @@
         "archify",
         "agent-browser",
         "find-skills"
+      ]
+    },
+    {
+      "id": "workflow",
+      "name": "Workflow",
+      "shorthand": "13 skills",
+      "description": "The engineering loop: align, plan, build, verify, review, and ship, with the evidence trail.",
+      "useWhen": "Use when you want one repeatable path through a non-trivial change instead of picking skills ad hoc.",
+      "skills": [
+        "grilling",
+        "constraint-driven-development",
+        "spec-driven-development",
+        "tdd",
+        "incremental-implementation",
+        "diagnosing-bugs",
+        "doubt-driven-development",
+        "code-review",
+        "security-and-hardening",
+        "unslop",
+        "show-me-your-work",
+        "file-pr",
+        "babysit-pr"
       ]
     },
     {
@@ -456,7 +478,8 @@
       "profiles": [
         "default",
         "architect",
-        "product"
+        "product",
+        "workflow"
       ],
       "tags": [
         "requirements",
@@ -498,10 +521,11 @@
       "invocation": "auto",
       "profileIds": [
         "default",
+        "workflow",
         "architect"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install grilling --agent all --global"
+      "installCommand": "pnpm agent-skills install grilling --agent all --global"
     },
     {
       "id": "constraint-driven-development",
@@ -537,7 +561,8 @@
       "profiles": [
         "default",
         "product",
-        "ship"
+        "ship",
+        "workflow"
       ],
       "tags": [
         "quality-bar",
@@ -601,10 +626,11 @@
       "invocation": "auto",
       "profileIds": [
         "default",
+        "workflow",
         "product"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install constraint-driven-development --agent all --global"
+      "installCommand": "pnpm agent-skills install constraint-driven-development --agent all --global"
     },
     {
       "id": "spec-driven-development",
@@ -640,7 +666,8 @@
       ],
       "profiles": [
         "product",
-        "architect"
+        "architect",
+        "workflow"
       ],
       "tags": [
         "spec",
@@ -676,13 +703,14 @@
       },
       "invocation": "auto",
       "profileIds": [
+        "workflow",
         "product",
         "architect"
       ],
       "requiresResolved": [
         "grilling"
       ],
-      "installCommand": "pnpm loadout install spec-driven-development --agent all --global"
+      "installCommand": "pnpm agent-skills install spec-driven-development --agent all --global"
     },
     {
       "id": "planning-and-task-breakdown",
@@ -762,7 +790,7 @@
         "grilling",
         "spec-driven-development"
       ],
-      "installCommand": "pnpm loadout install planning-and-task-breakdown --agent all --global"
+      "installCommand": "pnpm agent-skills install planning-and-task-breakdown --agent all --global"
     },
     {
       "id": "tdd",
@@ -798,7 +826,8 @@
       "profiles": [
         "default",
         "product",
-        "ship"
+        "ship",
+        "workflow"
       ],
       "tags": [
         "testing",
@@ -858,11 +887,12 @@
       "invocation": "auto",
       "profileIds": [
         "default",
+        "workflow",
         "product",
         "ship"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install tdd --agent all --global"
+      "installCommand": "pnpm agent-skills install tdd --agent all --global"
     },
     {
       "id": "incremental-implementation",
@@ -898,7 +928,8 @@
       ],
       "profiles": [
         "product",
-        "ship"
+        "ship",
+        "workflow"
       ],
       "tags": [
         "slices",
@@ -942,6 +973,7 @@
       },
       "invocation": "auto",
       "profileIds": [
+        "workflow",
         "product"
       ],
       "requiresResolved": [
@@ -949,7 +981,7 @@
         "planning-and-task-breakdown",
         "spec-driven-development"
       ],
-      "installCommand": "pnpm loadout install incremental-implementation --agent all --global"
+      "installCommand": "pnpm agent-skills install incremental-implementation --agent all --global"
     },
     {
       "id": "diagnosing-bugs",
@@ -985,7 +1017,8 @@
       "profiles": [
         "default",
         "product",
-        "ship"
+        "ship",
+        "workflow"
       ],
       "tags": [
         "debugging",
@@ -1039,10 +1072,11 @@
       },
       "invocation": "auto",
       "profileIds": [
-        "default"
+        "default",
+        "workflow"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install diagnosing-bugs --agent all --global"
+      "installCommand": "pnpm agent-skills install diagnosing-bugs --agent all --global"
     },
     {
       "id": "doubt-driven-development",
@@ -1078,7 +1112,8 @@
       "profiles": [
         "default",
         "ship",
-        "secure"
+        "secure",
+        "workflow"
       ],
       "tags": [
         "adversarial-review",
@@ -1115,11 +1150,12 @@
       "invocation": "auto",
       "profileIds": [
         "default",
+        "workflow",
         "ship",
         "secure"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install doubt-driven-development --agent all --global"
+      "installCommand": "pnpm agent-skills install doubt-driven-development --agent all --global"
     },
     {
       "id": "codebase-design",
@@ -1206,7 +1242,7 @@
         "architect"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install codebase-design --agent all --global"
+      "installCommand": "pnpm agent-skills install codebase-design --agent all --global"
     },
     {
       "id": "improve-codebase-architecture",
@@ -1313,7 +1349,7 @@
         "domain-modeling",
         "grilling"
       ],
-      "installCommand": "pnpm loadout install improve-codebase-architecture --agent all --global"
+      "installCommand": "pnpm agent-skills install improve-codebase-architecture --agent all --global"
     },
     {
       "id": "api-and-interface-design",
@@ -1386,7 +1422,7 @@
         "architect"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install api-and-interface-design --agent all --global"
+      "installCommand": "pnpm agent-skills install api-and-interface-design --agent all --global"
     },
     {
       "id": "domain-modeling",
@@ -1475,7 +1511,7 @@
         "architect"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install domain-modeling --agent all --global"
+      "installCommand": "pnpm agent-skills install domain-modeling --agent all --global"
     },
     {
       "id": "code-review",
@@ -1512,7 +1548,8 @@
         "default",
         "product",
         "ship",
-        "secure"
+        "secure",
+        "workflow"
       ],
       "tags": [
         "review",
@@ -1554,12 +1591,13 @@
       "invocation": "auto",
       "profileIds": [
         "default",
+        "workflow",
         "product",
         "ship",
         "secure"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install code-review --agent all --global"
+      "installCommand": "pnpm agent-skills install code-review --agent all --global"
     },
     {
       "id": "code-simplification",
@@ -1644,7 +1682,7 @@
       "requiresResolved": [
         "code-review"
       ],
-      "installCommand": "pnpm loadout install code-simplification --agent all --global"
+      "installCommand": "pnpm agent-skills install code-simplification --agent all --global"
     },
     {
       "id": "security-and-hardening",
@@ -1680,7 +1718,8 @@
       "profiles": [
         "ship",
         "secure",
-        "product"
+        "product",
+        "workflow"
       ],
       "tags": [
         "security",
@@ -1779,12 +1818,13 @@
       },
       "invocation": "auto",
       "profileIds": [
+        "workflow",
         "product",
         "ship",
         "secure"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install security-and-hardening --agent all --global"
+      "installCommand": "pnpm agent-skills install security-and-hardening --agent all --global"
     },
     {
       "id": "performance-optimization",
@@ -1861,7 +1901,7 @@
       "invocation": "auto",
       "profileIds": [],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install performance-optimization --agent all --global"
+      "installCommand": "pnpm agent-skills install performance-optimization --agent all --global"
     },
     {
       "id": "web-design-guidelines",
@@ -1948,7 +1988,7 @@
         "design"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install web-design-guidelines --agent all --global"
+      "installCommand": "pnpm agent-skills install web-design-guidelines --agent all --global"
     },
     {
       "id": "emil-design-eng",
@@ -2031,7 +2071,7 @@
         "design"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install emil-design-eng --agent all --global"
+      "installCommand": "pnpm agent-skills install emil-design-eng --agent all --global"
     },
     {
       "id": "animate",
@@ -2116,7 +2156,7 @@
         "design"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install animate --agent all --global"
+      "installCommand": "pnpm agent-skills install animate --agent all --global"
     },
     {
       "id": "review-animations",
@@ -2207,7 +2247,7 @@
       "requiresResolved": [
         "emil-design-eng"
       ],
-      "installCommand": "pnpm loadout install review-animations --agent all --global"
+      "installCommand": "pnpm agent-skills install review-animations --agent all --global"
     },
     {
       "id": "mobile-native",
@@ -2283,7 +2323,7 @@
       "requiresResolved": [
         "emil-design-eng"
       ],
-      "installCommand": "pnpm loadout install mobile-native --agent all --global"
+      "installCommand": "pnpm agent-skills install mobile-native --agent all --global"
     },
     {
       "id": "break-ui",
@@ -2374,7 +2414,7 @@
       "requiresResolved": [
         "emil-design-eng"
       ],
-      "installCommand": "pnpm loadout install break-ui --agent all --global"
+      "installCommand": "pnpm agent-skills install break-ui --agent all --global"
     },
     {
       "id": "frontend-design",
@@ -2461,7 +2501,7 @@
         "design"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install frontend-design --agent all --global"
+      "installCommand": "pnpm agent-skills install frontend-design --agent all --global"
     },
     {
       "id": "react-best-practices",
@@ -3196,7 +3236,7 @@
         "design"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install react-best-practices --agent all --global"
+      "installCommand": "pnpm agent-skills install react-best-practices --agent all --global"
     },
     {
       "id": "unslop",
@@ -3232,7 +3272,8 @@
       "profiles": [
         "default",
         "product",
-        "meta"
+        "meta",
+        "workflow"
       ],
       "tags": [
         "writing",
@@ -3270,11 +3311,12 @@
       },
       "profileIds": [
         "default",
+        "workflow",
         "product",
         "meta"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install unslop --agent all --global"
+      "installCommand": "pnpm agent-skills install unslop --agent all --global"
     },
     {
       "id": "how",
@@ -3368,7 +3410,7 @@
         "architect"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install how --agent all --global"
+      "installCommand": "pnpm agent-skills install how --agent all --global"
     },
     {
       "id": "show-me-your-work",
@@ -3404,7 +3446,8 @@
       "profiles": [
         "default",
         "ship",
-        "meta"
+        "meta",
+        "workflow"
       ],
       "tags": [
         "evidence",
@@ -3452,10 +3495,11 @@
       },
       "profileIds": [
         "default",
+        "workflow",
         "meta"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install show-me-your-work --agent all --global"
+      "installCommand": "pnpm agent-skills install show-me-your-work --agent all --global"
     },
     {
       "id": "writing-for-agents",
@@ -3539,7 +3583,7 @@
         "meta"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install writing-for-agents --agent all --global"
+      "installCommand": "pnpm agent-skills install writing-for-agents --agent all --global"
     },
     {
       "id": "documentation-and-adrs",
@@ -3616,7 +3660,7 @@
       "requiresResolved": [
         "domain-modeling"
       ],
-      "installCommand": "pnpm loadout install documentation-and-adrs --agent all --global"
+      "installCommand": "pnpm agent-skills install documentation-and-adrs --agent all --global"
     },
     {
       "id": "handoff",
@@ -3696,7 +3740,7 @@
         "meta"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install handoff --agent all --global"
+      "installCommand": "pnpm agent-skills install handoff --agent all --global"
     },
     {
       "id": "git-workflow-and-versioning",
@@ -3770,7 +3814,7 @@
         "ship"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install git-workflow-and-versioning --agent all --global"
+      "installCommand": "pnpm agent-skills install git-workflow-and-versioning --agent all --global"
     },
     {
       "id": "file-pr",
@@ -3804,7 +3848,8 @@
         "unslop"
       ],
       "profiles": [
-        "ship"
+        "ship",
+        "workflow"
       ],
       "tags": [
         "pr",
@@ -3840,10 +3885,11 @@
       },
       "invocation": "auto",
       "profileIds": [
+        "workflow",
         "ship"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install file-pr --agent all --global"
+      "installCommand": "pnpm agent-skills install file-pr --agent all --global"
     },
     {
       "id": "babysit-pr",
@@ -3879,7 +3925,8 @@
         "git-workflow-and-versioning"
       ],
       "profiles": [
-        "ship"
+        "ship",
+        "workflow"
       ],
       "tags": [
         "ci",
@@ -3928,12 +3975,13 @@
       },
       "invocation": "auto",
       "profileIds": [
+        "workflow",
         "ship"
       ],
       "requiresResolved": [
         "leaving-pr-comments"
       ],
-      "installCommand": "pnpm loadout install babysit-pr --agent all --global"
+      "installCommand": "pnpm agent-skills install babysit-pr --agent all --global"
     },
     {
       "id": "leaving-pr-comments",
@@ -4010,7 +4058,7 @@
         "ship"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install leaving-pr-comments --agent all --global"
+      "installCommand": "pnpm agent-skills install leaving-pr-comments --agent all --global"
     },
     {
       "id": "council",
@@ -4084,7 +4132,7 @@
         "ship"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install council --agent all --global"
+      "installCommand": "pnpm agent-skills install council --agent all --global"
     },
     {
       "id": "archify",
@@ -5476,7 +5524,7 @@
         "opencode"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install archify --agent all --global"
+      "installCommand": "pnpm agent-skills install archify --agent all --global"
     },
     {
       "id": "agent-browser",
@@ -5566,7 +5614,7 @@
         "opencode"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install agent-browser --agent all --global"
+      "installCommand": "pnpm agent-skills install agent-browser --agent all --global"
     },
     {
       "id": "mcp-builder",
@@ -5848,7 +5896,7 @@
         "systems"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install mcp-builder --agent all --global"
+      "installCommand": "pnpm agent-skills install mcp-builder --agent all --global"
     },
     {
       "id": "security-audit",
@@ -6139,7 +6187,7 @@
         "systems"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install security-audit --agent all --global"
+      "installCommand": "pnpm agent-skills install security-audit --agent all --global"
     },
     {
       "id": "rea",
@@ -6533,7 +6581,7 @@
         "systems"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install rea --agent all --global"
+      "installCommand": "pnpm agent-skills install rea --agent all --global"
     },
     {
       "id": "find-skills",
@@ -6631,7 +6679,7 @@
         "opencode"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install find-skills --agent all --global"
+      "installCommand": "pnpm agent-skills install find-skills --agent all --global"
     },
     {
       "id": "skill-creator",
@@ -6906,7 +6954,7 @@
       "requiresResolved": [
         "writing-for-agents"
       ],
-      "installCommand": "pnpm loadout install skill-creator --agent all --global"
+      "installCommand": "pnpm agent-skills install skill-creator --agent all --global"
     },
     {
       "id": "reflect",
@@ -7000,7 +7048,7 @@
         "meta"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install reflect --agent all --global"
+      "installCommand": "pnpm agent-skills install reflect --agent all --global"
     },
     {
       "id": "background-coding-agents",
@@ -7101,7 +7149,7 @@
         "opencode"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install background-coding-agents --agent all --global"
+      "installCommand": "pnpm agent-skills install background-coding-agents --agent all --global"
     },
     {
       "id": "dispatching-parallel-agents",
@@ -7182,7 +7230,7 @@
         "opencode"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install dispatching-parallel-agents --agent all --global"
+      "installCommand": "pnpm agent-skills install dispatching-parallel-agents --agent all --global"
     },
     {
       "id": "trace-mcp",
@@ -7274,7 +7322,7 @@
         "opencode"
       ],
       "requiresResolved": [],
-      "installCommand": "pnpm loadout install trace-mcp --agent all --global"
+      "installCommand": "pnpm agent-skills install trace-mcp --agent all --global"
     }
   ]
 }

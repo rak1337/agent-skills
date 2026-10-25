@@ -3,7 +3,7 @@ import remarkGfm from "remark-gfm";
 
 export function Markdown({ children }: { children: string }) {
   return (
-    <div className="prose-loadout">
+    <div className="prose-skills">
       <ReactMarkdown
         remarkPlugins={[remarkGfm]}
         components={{

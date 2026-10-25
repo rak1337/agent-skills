@@ -1,16 +1,16 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { ArrowRight, BookOpen, Compass, LayoutGrid, Package, RefreshCw, Search } from "lucide-react";
+import { ArrowRight, BookOpen, Compass, Package, RefreshCw, Search, Workflow } from "lucide-react";
 import { ACCENT, searchSkills, skills } from "../lib/catalog";
 import { useLockBody } from "../lib/hooks";
 import { cn } from "../lib/cn";
 
 const PAGES = [
-  { label: "Atlas", to: "/", icon: Compass, hint: "The overview" },
-  { label: "Index", to: "/library", icon: LayoutGrid, hint: `All ${skills.length} skills` },
-  { label: "Loadouts", to: "/loadouts", icon: Package, hint: "Pack for the job" },
-  { label: "Refresh", to: "/refresh", icon: RefreshCw, hint: "Update the library" },
-  { label: "Method", to: "/method", icon: BookOpen, hint: "How curation works" },
+  { label: "Skills", to: "/", icon: Compass, hint: `All ${skills.length} skills` },
+  { label: "Packs", to: "/packs", icon: Package, hint: "Named sets" },
+  { label: "Workflow", to: "/workflow", icon: Workflow, hint: "The engineering loop" },
+  { label: "Updates", to: "/updates", icon: RefreshCw, hint: "Upstream status" },
+  { label: "About", to: "/about", icon: BookOpen, hint: "Selection and disclosure" },
 ];
 
 export function CommandPalette({

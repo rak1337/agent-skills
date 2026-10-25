@@ -1,27 +1,27 @@
 # Install
 
-`loadout` installs plain Agent Skills folders into the directories each harness already scans. It does
+`agent-skills` installs plain Agent Skills folders into the directories each harness already scans. It does
 not patch prompts, start a server, or modify agent configuration.
 
 ## Commands
 
 ```bash
 # default profile, every supported agent, for the current user
-./bin/loadout install --global
+./bin/agent-skills install --global
 
 # one profile, one agent
-./bin/loadout install --profile design --agent cursor --global
+./bin/agent-skills install --profile design --agent cursor --global
 
 # named skills, current project
-./bin/loadout install tdd code-review --agent codex
+./bin/agent-skills install tdd code-review --agent codex
 
 # see the plan without writing
-./bin/loadout install --profile default --agent all --dry-run
+./bin/agent-skills install --profile default --agent all --dry-run
 
 # inspect and remove
-./bin/loadout status --global
-./bin/loadout doctor --global
-./bin/loadout remove --global
+./bin/agent-skills status --global
+./bin/agent-skills doctor --global
+./bin/agent-skills remove --global
 ```
 
 `install` defaults to the `default` profile, the `all` agent set, and the current project. Add
@@ -55,8 +55,8 @@ The default is a symlink from the agent directory to `vendor/<source>/<skill>` i
 
 The installer writes:
 
-- `~/.loadout/manifest.json` for global installs.
-- `<project>/.loadout/manifest.json` for project installs.
+- `~/.agent-skills/manifest.json` for global installs.
+- `<project>/.agent-skills/manifest.json` for project installs.
 
 Each entry records the skill, source, method, install time, tree hash, and agent. `remove` only
 touches paths in this manifest. An existing skill that this tool does not own is skipped, never
@@ -75,10 +75,10 @@ Code and Codex discover skills at session start. DeepSeek Harness watches its ro
 without a restart.
 
 **A skill appears twice.** You installed it into both a shared and an agent-specific directory.
-Remove one with `loadout remove --agent ...` or delete the redundant manifest entry. DeepSeek gives
+Remove one with `agent-skills remove --agent ...` or delete the redundant manifest entry. DeepSeek gives
 `~/.dsh/skills` priority over `~/.agents/skills`.
 
-**A symlink is broken.** You moved or cloned the repository. Re-run `./bin/loadout install ... --force`
+**A symlink is broken.** You moved or cloned the repository. Re-run `./bin/agent-skills install ... --force`
 from the new location, or remove and reinstall.
 
 **A copied skill shows as modified.** You edited it. Use `--force` to replace it with the pinned
@@ -93,5 +93,5 @@ version, or remove it from the manifest and keep your version.
 
 The skill page lists the setup when one is required.
 
-**Windows.** Symlinks may need Developer Mode or an elevated shell. `loadout` uses a junction for
+**Windows.** Symlinks may need Developer Mode or an elevated shell. The installer uses a junction for
 directories and falls back to `--copy` if symlink creation fails.

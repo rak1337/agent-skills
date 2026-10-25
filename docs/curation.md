@@ -1,4 +1,7 @@
-# Curation
+# Selection
+
+> This process is run by an AI agent. The catalog is not hand-curated. The agent researches,
+> scores, writes, pins, and scans each entry; a human can review the diff.
 
 The catalog is an edit, not an archive. Every entry costs context, maintenance, and trust. A skill
 has to earn all three.
@@ -17,7 +20,7 @@ has to earn all three.
 Tiers:
 
 - **Core (85+)**: in the default profile and the first twelve installed.
-- **Recommended (70+)**: part of at least one named loadout, or clearly best at a common job.
+- **Recommended (70+)**: part of at least one named pack, or clearly best at a common job.
 - **Specialist (55+)**: install on demand. Valuable, but narrow or tool-dependent.
 - **Reference (below 55 or structural)**: a vocabulary or dependency that another skill calls. It
   does not stand alone as a workflow.
@@ -59,7 +62,7 @@ The catalog deliberately does not install whole frameworks by default.
 | Archify | Diagram compiler | Primary for diagrams. It is not a Mermaid theme. |
 | `agent-browser` | Browser automation | Primary for browser work. `webapp-testing` is not also installed. |
 
-When two skills solve the same job, keep one in the default and put the other in a named loadout
+When two skills solve the same job, keep one in the default and put the other in a named pack
 only if it adds a distinct decision. A second skill that says the same thing in more words is cost
 without leverage.
 
@@ -103,8 +106,8 @@ Be skeptical of:
 ## Changing an entry
 
 1. Edit `registry/skills.json` (or `sources.json` for a pin).
-2. If the skill body changes, run `pnpm loadout refresh --check --source <id>`, read the diff, then
-   `pnpm loadout refresh --apply`.
+2. If the skill body changes, run `pnpm agent-skills refresh --check --source <id>`, read the diff, then
+   `pnpm agent-skills refresh --apply`.
 3. Re-score the rubric. Update `why`, `useWhen`, `notFor`, `lastReviewed`.
 4. Run `pnpm catalog:build`, `pnpm check`, and `pnpm screenshot`.
 5. In the pull request, state what changed, why it stays, and what would make it leave.

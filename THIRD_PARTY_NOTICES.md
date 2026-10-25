@@ -1,6 +1,6 @@
 # Third-party notices
 
-Loadout vendors the skill folders listed below. Each folder retains its upstream license. The canonical license text is in `vendor/<source>/LICENSE` and, where the upstream provides one, inside the skill folder.
+agent-skills vendors the skill folders listed below. Each folder retains its upstream license. The canonical license text is in `vendor/<source>/LICENSE` and, where the upstream provides one, inside the skill folder.
 
 | Source | Author | License | Pin |
 | --- | --- | --- | --- |
@@ -25,4 +25,4 @@ Loadout vendors the skill folders listed below. Each folder retains its upstream
 - `anthropics/skills` ships a per-skill `LICENSE.txt` under Apache-2.0. A copy is included at `vendor/anthropic/LICENSE` and inside each vendored Anthropic skill.
 - `backnotprop/pstack` is a standalone mirror of `cursor/plugins/pstack`, maintained by Lauren Tan. The mirror is pinned here for plain Agent Skills compatibility.
 - `morluto/rea` is used through its published MCP and skill; review the REA disclaimer before inspecting software you do not own or have authorization to examine.
-- No upstream material is relicensed by Loadout. The Apache-2.0 license at the repository root covers only Loadout's own code and metadata.
+- No upstream material is relicensed by agent-skills. The Apache-2.0 license at the repository root covers only agent-skills' own code and metadata.

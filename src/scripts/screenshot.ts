@@ -7,17 +7,17 @@ const OUT = "docs/screenshots";
 const CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 
 const PAGES = [
-  { name: "atlas", path: "/" },
-  { name: "index", path: "/#/library" },
+  { name: "skills", path: "/" },
   { name: "skill", path: "/#/skill/grilling" },
-  { name: "loadouts", path: "/#/loadouts" },
-  { name: "refresh", path: "/#/refresh" },
-  { name: "method", path: "/#/method" },
+  { name: "packs", path: "/#/packs" },
+  { name: "workflow", path: "/#/workflow" },
+  { name: "updates", path: "/#/updates" },
+  { name: "about", path: "/#/about" },
 ];
 
 mkdirSync(OUT, { recursive: true });
 for (const file of readdirSync(OUT)) {
-  if (file.endsWith("-dark.png")) rmSync(join(OUT, file));
+  if (file.endsWith(".png")) rmSync(join(OUT, file));
 }
 
 const browser = await chromium.launch({
@@ -45,10 +45,11 @@ for (const viewport of [
   for (const entry of PAGES) {
     await page.goto(`${BASE}${entry.path}`, { waitUntil: "networkidle", timeout: 30000 });
     await page.evaluate(() => document.fonts.ready);
-    await page.waitForTimeout(400);
+    await page.addStyleTag({ content: "header{position:static !important}" });
+    await page.waitForTimeout(300);
     await page.screenshot({
       path: join(OUT, `${entry.name}-${viewport.name}.png`),
-      fullPage: viewport.name !== "mobile",
+      fullPage: viewport.name !== "mobile" && entry.name !== "skills",
     });
   }
   await context.close();

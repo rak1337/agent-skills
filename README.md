@@ -1,221 +1,157 @@
-# Loadout
+# agent-skills
 
-**A curated, versioned skill library for coding agents.** One index, one installer, one refresh
-loop, and a deliberate answer to the question every skill list avoids: _why is this here?_
+Skills and a workflow for coding agents.
 
-![Loadout atlas](docs/screenshots/atlas-desktop.png)
+[![GitHub](https://img.shields.io/badge/github-rak1337%2Fagent--skills-181717?style=flat-square&logo=github)](https://github.com/rak1337/agent-skills)
 
-Repository: [github.com/rak1337/agent-skills](https://github.com/rak1337/agent-skills)
+**46 skills from 14 sources, plus a six-phase workflow.** Plain [Agent Skills](https://agentskills.io)
+that install into Claude Code, Codex, Cursor, OpenCode, and DeepSeek Harness. No runtime, no lock-in.
 
-Works with Claude Code, Codex, Cursor, OpenCode, and DeepSeek Harness. Skills are plain
-[Agent Skills](https://agentskills.io): a folder with a `SKILL.md`, optional scripts, and optional
-references. No runtime, no daemon, no lock-in.
+> **Disclosure:** this catalog was researched, selected, written, and is maintained by an AI agent.
+> It is not hand-curated. Every entry names its upstream source, commit, license, and scan. The
+> rubric and the refresh report are public. A human can review every diff.
 
-## What this is
+![agent-skills](docs/screenshots/skills-desktop.png)
 
-- **46 skills, 14 upstream sources, 12 in the default loadout.** Every entry is pinned to a commit,
-  licensed, and statically scanned.
-- **A composition, not a framework.** One primary skill per job, with the overlap decisions written
-  down in [`docs/curation.md`](docs/curation.md).
-- **A local-first installer.** `loadout` symlinks skills into the right directories for each agent. One
-  `git pull` updates every project. A manifest tracks what it owns.
-- **A manual refresh loop.** Detect upstream drift, diff it, audit it, decide, apply. No silent
-  auto-updates.
-- **A dark, browseable atlas.** Search, filter, inspect the full `SKILL.md`, compare sources, build
-  a loadout, and copy the exact install command. No light mode, no theme toggle.
-
-## Quick start
+## Install
 
 ```bash
 pnpm install
-pnpm catalog:build
-pnpm dev
-```
-
-Then open the URL Vite prints. The catalog is generated from `registry/` and `vendor/`.
-
-Install the default loadout for the agents you use:
-
-```bash
 ./scripts/bootstrap.sh
 ```
 
-Or run the installer directly:
+`bootstrap.sh` builds the catalog and installs the default pack for Claude Code, Codex, Cursor, and
+OpenCode. DeepSeek Harness reads the shared `~/.agents/skills` path. To install
+one pack or one agent:
 
 ```bash
-./bin/loadout install --profile default --agent all --global
+./bin/agent-skills install --profile default --global
+./bin/agent-skills install --agent claude-code --global
+./bin/agent-skills status --global
+./bin/agent-skills doctor --global
 ```
 
-Install for one agent, or into the current project:
+The installer symlinks `vendor/<source>/<skill>` into the directory each agent already scans. A
+manifest at `~/.agent-skills/manifest.json` tracks ownership. Existing unmanaged skills are skipped.
 
-```bash
-./bin/loadout install --profile default --agent claude-code --global
-./bin/loadout install tdd code-review --agent codex
-```
+## What is here
 
-Check what is installed and whether the links are healthy:
+- **Skills.** 46 entries, each pinned to a commit, licensed, and statically scanned.
+- **Packs.** Named subsets for a job: `default`, `workflow`, `product`, `architect`, `design`,
+  `ship`, `secure`, `systems`, `meta`, `opencode`.
+- **A workflow.** A six-phase loop that routes a non-trivial change through the installed skills.
+  See [`docs/workflow.md`](docs/workflow.md) and the local `agent-skills-workflow` skill.
+- **Updates.** A weekly check that diffs upstream, scans changes, and reports. Applying is reviewed.
+- **A local UI.** Search, packs, the full `SKILL.md`, source, and safety status. Dark-only.
 
-```bash
-./bin/loadout status --global
-./bin/loadout doctor --global
-```
+## The default pack
 
-Remove only what this tool installed:
+The default pack is the always-on set. It is deliberately small.
 
-```bash
-./bin/loadout remove --global
-```
-
-### Agent paths
-
-| Agent | Global | Project |
+| # | Skill | For |
 | --- | --- | --- |
-| Claude Code | `~/.claude/skills` | `.claude/skills` |
-| Codex | `~/.agents/skills` | `.agents/skills` |
-| Cursor | `~/.cursor/skills` | `.agents/skills` |
-| OpenCode | `~/.config/opencode/skills` | `.agents/skills` (also `.opencode/skills`) |
-| DeepSeek Harness | `~/.dsh/skills` | `.dsh/skills` |
-| Universal | `~/.config/agents/skills` | `.agents/skills` |
+| 01 | `grilling` | Resolve the design tree before code. |
+| 02 | `constraint-driven-development` | Turn the quality bar into a written contract. |
+| 03 | `tdd` | Red-green-refactor one vertical slice at a time. |
+| 04 | `diagnosing-bugs` | Build a failing signal before a fix. |
+| 05 | `doubt-driven-development` | Fresh-context adversarial review while it is cheap. |
+| 06 | `code-review` | Standards and spec, in parallel. |
+| 07 | `emil-design-eng` | Interface polish and motion judgment. |
+| 08 | `unslop` | Cut AI tells from prose. |
+| 09 | `show-me-your-work` | Decision trail with evidence pointers. |
+| 10 | `archify` | Validated diagrams as standalone HTML. |
+| 11 | `agent-browser` | Browser work through a CLI, not a wrapper. |
+| 12 | `find-skills` | Discover a missing capability. |
 
-DeepSeek Harness also scans `~/.agents/skills`, so installing for Codex covers it. The installer
-deduplicates targets that resolve to the same directory.
+See the full list and filters in the app, or `./bin/agent-skills list`.
 
-## The Daily Driver
+## Workflow
 
-The default profile is the always-on set. It is deliberately small: twelve skills that cover the
-work before, during, and after code.
+The workflow is the part a list of skills cannot give you. It is a loop, not a framework:
 
-| # | Skill | What it is for |
-| --- | --- | --- |
-| 01 | [`grilling`](vendor/mattpocock/grilling/SKILL.md) | Map a plan as a design tree and resolve the frontier before code starts. |
-| 02 | [`constraint-driven-development`](vendor/addyosmani/constraint-driven-development/SKILL.md) | Turn the quality bar into a written, numeric contract and catch weakened checks. |
-| 03 | [`tdd`](vendor/mattpocock/tdd/SKILL.md) | Red-green-refactor one vertical slice at a time. |
-| 04 | [`diagnosing-bugs`](vendor/mattpocock/diagnosing-bugs/SKILL.md) | Build a tight failing signal before proposing a fix. |
-| 05 | [`doubt-driven-development`](vendor/addyosmani/doubt-driven-development/SKILL.md) | Fresh-context adversarial review while correction is still cheap. |
-| 06 | [`code-review`](vendor/mattpocock/code-review/SKILL.md) | Two-axis review: repo standards and the originating spec. |
-| 07 | [`emil-design-eng`](vendor/emilkowalski/emil-design-eng/SKILL.md) | Interface polish, motion judgment, and the details agents miss. |
-| 08 | [`unslop`](vendor/pstack/unslop/SKILL.md) | Cut AI tells from docs, PRs, UI copy, and release notes. |
-| 09 | [`show-me-your-work`](vendor/pstack/show-me-your-work/SKILL.md) | A TSV decision trail with evidence pointers for long or unattended runs. |
-| 10 | [`archify`](vendor/archify/archify/SKILL.md) | Validated architecture, sequence, ERD, timeline, and data-flow diagrams. |
-| 11 | [`agent-browser`](vendor/vercel-labs-browser/agent-browser/SKILL.md) | Browser automation with accessibility snapshots and reusable sessions. |
-| 12 | [`find-skills`](vendor/vercel-labs-skills/find-skills/SKILL.md) | Search the wider ecosystem when this library does not cover the task. |
+**Align → Plan → Build → Verify → Review → Ship**
 
-### Other loadouts
-
-| Profile | For | Skills |
-| --- | --- | --- |
-| `product` | The full feature lifecycle | 10 |
-| `architect` | Boundaries, modules, diagrams, explanation | 9 |
-| `design` | Visual direction, motion, mobile, edge cases | 8 |
-| `ship` | Review, security, commits, PR, CI, consensus, background workers | 10 |
-| `secure` | Auth, input, secrets, independent audit | 4 |
-| `systems` | Diagrams, browser, MCP, code intelligence, audits, reverse engineering | 6 |
-| `meta` | Discovery, authoring, evaluation, reflection | 7 |
-| `opencode` | Background workers, parallel dispatch, Trace MCP, diagrams, browser | 6 |
+Each phase names the installed skills to use and what “done” means. It works in Claude Code, Codex,
+DeepSeek Harness, and OpenCode because it is plain markdown and the same CLI.
 
 ```bash
-./bin/loadout install --profile architect --agent all --global
-./bin/loadout profiles
+./bin/agent-skills install --profile workflow --global
 ```
 
-## Why this selection
+Read [`docs/workflow.md`](docs/workflow.md). The local skill is at
+[`.agents/skills/agent-skills-workflow/SKILL.md`](.agents/skills/agent-skills-workflow/SKILL.md).
 
-There is no single best skill pack. There are excellent skills at different layers, and installing
-all of them creates duplicate triggers and conflicting process. The library picks a primary per job:
+## Updates
 
-- **Matt Pocock** for small, composable planning, TDD, debugging, review, and agent-writing
-  discipline.
-- **Addy Osmani** for the production lifecycle: quality contracts, specs, API design, hardening,
-  performance, and decision records.
-- **Lauren Tan (poteto)** for prose quality, evidence trails, and reflection. The standalone pstack
-  skills are used rather than the whole Cursor-first stack.
-- **Emil Kowalski** for design engineering: motion, mobile feel, and edge-case UI.
-- **Anthropic** for aesthetic direction, MCP servers, and skill authoring.
-- **Vercel** for Web Interface Guidelines and React performance.
-- **Theo Browne's tstack** for problem-first PRs, CI babysitting, and council review.
-- **H190K** for OpenCode-native orchestration: background workers across Claude/Codex/OpenCode,
-  parallel dispatch, and Trace MCP.
-- **tt-a1i/archify**, **Vercel agent-browser**, **Cloudflare security-audit**, and **REA** for
-  systems work that needs a real tool, not another prompt.
-
-Deliberately excluded as defaults: Superpowers and pstack's `poteto-mode` are complete methodologies
-with auto-triggering and heavy context. Excellent when you want one system, wrong as an invisible
-layer under another one. See [`docs/curation.md`](docs/curation.md) for the full comparison.
-
-## Refresh
-
-The refresh bot is a playbook, not a daemon.
-
-```bash
-./bin/loadout refresh --check              # compare every source with its pin
-./bin/loadout refresh --source mattpocock  # one source
-./bin/loadout refresh --apply              # apply reviewed changes and rebuild
-```
-
-The check writes `reports/latest.json` and `reports/refresh-YYYY-MM-DD.md`. It does not change the
-catalog. `--apply` copies only reviewed skill folders, updates the source pin, and rebuilds the
-catalog. A skill whose upstream path disappeared is reported as a deprecation candidate and the pin
-is left alone.
-
-Paste this into Claude, Codex, or DeepSeek when you want a refresh:
-
-```text
-You are the curator for Loadout. Read docs/refresh.md first.
-Run `pnpm loadout refresh --check`, inspect every diff, apply the rubric in docs/curation.md,
-then update or deprecate. Do not auto-merge a skill because it is popular.
-```
-
-The full workflow, including rollback, discovery, and the deprecation gate, is in
-[`docs/refresh.md`](docs/refresh.md). Candidates under evaluation live in
-[`docs/watchlist.md`](docs/watchlist.md).
-
-### Weekly
-
-The same loop works in Claude Code, Codex, DeepSeek Harness, and OpenCode:
+The weekly loop is one command:
 
 ```bash
 ./scripts/weekly.sh
 ```
 
-It pulls, rebuilds, checks every source, and runs the tests. It never applies or pushes. Paste the
-single prompt in [`docs/weekly.md`](docs/weekly.md), review the report, then apply. The
-OpenCode-specific setup and skill profile are in [`docs/opencode.md`](docs/opencode.md).
+It pulls, rebuilds, checks all 14 sources, and runs the tests. It never applies and never pushes. If
+there is drift, review the report, then:
 
-## Repository layout
-
-```text
-registry/           curated metadata, sources, profiles, categories, vendor lock
-vendor/             pinned upstream skill folders, grouped by source
-src/app/            the atlas UI
-src/cli/            the `loadout` CLI
-src/lib/            registry, hashing, safety, install, refresh
-src/scripts/        catalog build, validation, refresh, screenshots
-scripts/            bootstrap and local setup helpers
-reports/            latest and dated refresh reports
-docs/               curation, refresh, weekly, opencode, install, screenshots
+```bash
+./bin/agent-skills refresh --apply
+pnpm catalog:build
+pnpm check
 ```
+
+Paste the prompt in [`docs/weekly.md`](docs/weekly.md) into Codex, Claude Code, DeepSeek, or
+OpenCode. It is the same job in every harness. Current status: **14 checked, 14 current, 0 errors**.
+
+The candidate list and rejected alternatives are in [`docs/watchlist.md`](docs/watchlist.md).
+
+## OpenCode
+
+OpenCode reads the same format and scans `.opencode/skills`, `.claude/skills`, `.agents/skills`, and
+the home equivalents. The `opencode` pack adds cross-agent workers, parallel dispatch, and Trace MCP.
+See [`docs/opencode.md`](docs/opencode.md). The same workflow and refresh skill are available through
+`.agents/skills`.
+
+## How entries are selected
+
+The agent applies a 100-point rubric: specificity, trigger quality, evidence, maintenance, safety,
+and cost. Tiers: core, recommended, specialist, reference. A weak signal moves an entry to `watch`; a
+skill that no longer earns its slot is deprecated with a reason or replacement, never silently
+deleted.
+
+- Rubric: [`docs/curation.md`](docs/curation.md)
+- Refresh and rollback: [`docs/refresh.md`](docs/refresh.md)
+- Install paths: [`docs/install.md`](docs/install.md)
+- Workflow: [`docs/workflow.md`](docs/workflow.md)
+- Watchlist: [`docs/watchlist.md`](docs/watchlist.md)
 
 ## Development
 
 ```bash
+pnpm dev            # local UI
 pnpm check          # typecheck + tests + registry validation
-pnpm build          # regenerate catalog, build the static UI
-pnpm screenshot     # capture dark desktop and mobile screenshots
+pnpm build          # catalog + static UI
+pnpm screenshot     # dark desktop and mobile screenshots
 ```
 
 The static build is in `dist/`. It uses a hash router, so it works from a plain file server or a
 subdirectory.
 
-## Safety
+## Layout
 
-Skills are instructions, not trusted code. The static scan checks for remote pipe-to-shell, `eval`,
-credential-shaped reads, process spawning, and broad filesystem deletes. It is a preflight, not a
-sandbox. Read the `SKILL.md` before installing anything from the wider ecosystem.
-
-Report a problem with the scan or the catalog in `SECURITY.md`.
+```text
+registry/       skills, sources, profiles, categories, vendor lock
+vendor/         pinned upstream skill folders
+src/app/        the UI
+src/cli/        the `agent-skills` CLI
+src/lib/        registry, hashing, safety, install, refresh
+src/scripts/    catalog build, validation, refresh, screenshots
+scripts/        bootstrap and weekly helpers
+reports/        latest and dated update reports
+docs/           selection, updates, workflow, install, OpenCode
+```
 
 ## License
 
-Loadout's own code and metadata are Apache-2.0. Each vendored skill keeps its upstream license.
-See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) and the `LICENSE` file in each
-`vendor/<source>/` directory.
+agent-skills' own code and metadata are Apache-2.0. Each vendored skill keeps its upstream license.
+See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+
+Maintained by an AI agent. Repository: [rak1337/agent-skills](https://github.com/rak1337/agent-skills).

@@ -304,7 +304,7 @@ export function doctor(options: { global: boolean; project?: string }): DoctorRe
       continue;
     }
     if (!existsSync(path)) {
-      errors.push(`${path}: missing; run pnpm loadout install ${record.skill} --force`);
+      errors.push(`${path}: missing; run pnpm agent-skills install ${record.skill} --force`);
       continue;
     }
     if (record.method === "symlink") {

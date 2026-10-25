@@ -1,15 +1,15 @@
 {
-  "name": "loadout",
+  "name": "agent-skills",
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "A curated, versioned skill library for coding agents, with a local installer, refresh pipeline, and browseable atlas.",
+  "description": "Skills and a workflow for coding agents, with a local installer and a weekly update loop.",
   "license": "Apache-2.0",
   "engines": {
     "node": ">=22.20"
   },
   "bin": {
-    "loadout": "./bin/loadout.mjs"
+    "agent-skills": "./bin/agent-skills.mjs"
   },
   "scripts": {
     "dev": "vite",
@@ -18,15 +18,14 @@
     "catalog:build": "tsx src/scripts/build-catalog.ts",
     "check": "tsc --noEmit && vitest run && tsx src/scripts/validate.ts",
     "test": "vitest run",
-    "loadout": "tsx src/cli/index.ts",
     "refresh": "tsx src/scripts/refresh.ts",
     "doctor": "tsx src/cli/index.ts doctor",
     "screenshot": "tsx src/scripts/screenshot.ts",
     "refresh:seed": "tsx src/scripts/seed-report.ts",
-    "weekly": "bash scripts/weekly.sh"
+    "weekly": "bash scripts/weekly.sh",
+    "agent-skills": "tsx src/cli/index.ts"
   },
   "dependencies": {
-    "@fontsource-variable/bricolage-grotesque": "^5.2.8",
     "@fontsource-variable/inter-tight": "^5.2.8",
     "@fontsource-variable/jetbrains-mono": "^5.2.8",
     "clsx": "^2.1.1",
