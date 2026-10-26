@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-25T18:29:22.145Z",
+  "generatedAt": "2026-10-26T18:57:35.518Z",
   "sources": [
     {
       "id": "mattpocock",
@@ -553,6 +553,51 @@
       "treeHash": "b958beb4e89a524215b7a5b5f2aa3e0d8b49ba516b74b5fcd704b1d48addad67",
       "bytes": 5554003,
       "files": 83,
+      "safety": "low"
+    },
+    {
+      "id": "sol-loop",
+      "source": "t3dotgg",
+      "path": "skills/sol-loop",
+      "treeHash": "ee15b470e3cb1a3df522c804ea9fe265c595cb5e230865f047840687195d6dda",
+      "bytes": 5127,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "full-send",
+      "source": "t3dotgg",
+      "path": "skills/full-send",
+      "treeHash": "d68bfb4263f0fa40482374d3d77235c78899cfb4d339fb3e2735084d538365ea",
+      "bytes": 5600,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "full-stop",
+      "source": "t3dotgg",
+      "path": "skills/full-stop",
+      "treeHash": "a80d6ff05955d4436778159c255397f6fe7090cb03e235bc27fea09c8bceaa7e",
+      "bytes": 2336,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "takeover",
+      "source": "t3dotgg",
+      "path": "skills/takeover",
+      "treeHash": "eaa2e43572cb2d71898a7c3305d0cf877375895a6e036518f33e133bf4859ea7",
+      "bytes": 2064,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "modernize",
+      "source": "t3dotgg",
+      "path": "skills/modernize",
+      "treeHash": "253f5814152822d116386413e4b246db6413e825e22bf6b70ad94c9fc92f9d21",
+      "bytes": 4783,
+      "files": 2,
       "safety": "low"
     }
   ]

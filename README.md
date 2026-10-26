@@ -27,8 +27,8 @@ One pack or one agent:
 
 ## What is here
 
-- 52 skills from 14 source repos.
-- 10 packs, including `default`, `workflow`, and `opencode`.
+- 57 skills from 14 source repos.
+- 11 packs, including `default`, `workflow`, `opencode`, and `tstack`.
 - A six-phase workflow: align, plan, build, verify, review, ship.
 - A weekly update loop.
 

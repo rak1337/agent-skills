@@ -185,6 +185,24 @@
         "archify",
         "find-skills"
       ]
+    },
+    {
+      "id": "tstack",
+      "name": "tstack",
+      "shorthand": "9 skills",
+      "description": "The complete t3dotgg/tstack set: PR writing, CI babysitting, multi-model review, takeover, modernize, full send, and full stop.",
+      "useWhen": "You want the full PR shipping and review toolchain from a single upstream.",
+      "skills": [
+        "full-send",
+        "full-stop",
+        "sol-loop",
+        "file-pr",
+        "babysit-pr",
+        "leaving-pr-comments",
+        "takeover",
+        "modernize",
+        "council"
+      ]
     }
   ]
 }

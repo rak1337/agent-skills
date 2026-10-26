@@ -1203,7 +1203,8 @@
       ],
       "profiles": [
         "ship",
-        "workflow"
+        "workflow",
+        "tstack"
       ],
       "tags": [
         "pr",
@@ -1242,7 +1243,8 @@
       ],
       "profiles": [
         "ship",
-        "workflow"
+        "workflow",
+        "tstack"
       ],
       "tags": [
         "ci",
@@ -1277,7 +1279,8 @@
         "file-pr"
       ],
       "profiles": [
-        "ship"
+        "ship",
+        "tstack"
       ],
       "tags": [
         "comments",
@@ -1313,7 +1316,8 @@
       ],
       "profiles": [
         "ship",
-        "secure"
+        "secure",
+        "tstack"
       ],
       "tags": [
         "multi-model",
@@ -1966,6 +1970,201 @@
         "pdf"
       ],
       "signal": "Part of anthropics/skills",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "sol-loop",
+      "name": "Sol Loop",
+      "summary": "Loops a second model over a change until both agents agree it is correct.",
+      "why": "A single reviewer shares the author’s blind spots. This skill runs an independent second model on the diff, reconciles the findings, and repeats until both sides agree or the disagreement is explicit.",
+      "useWhen": [
+        "A change is important enough to justify a second model.",
+        "You want a review loop, not a single pass.",
+        "You have access to subagents on another provider."
+      ],
+      "notFor": "A one-line change, or a harness that cannot run a second model.",
+      "category": "ship",
+      "tier": "specialist",
+      "source": {
+        "id": "t3dotgg",
+        "path": "skills/sol-loop"
+      },
+      "requires": [],
+      "pairsWith": [
+        "council",
+        "code-review",
+        "doubt-driven-development"
+      ],
+      "profiles": [
+        "tstack"
+      ],
+      "tags": [
+        "review",
+        "multi-model",
+        "loop"
+      ],
+      "setup": "Needs a harness that can run subagents on a second provider.",
+      "signal": "Part of t3dotgg/tstack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "full-send",
+      "name": "Full Send",
+      "summary": "Takes a change through proof, review, PR, CI, and merge without a human in the loop.",
+      "why": "It is the complete unattended shipping path: prove the change, run a review loop, file the PR, babysit CI, and merge through the configured branch protection. The authority is explicit; it does not silently take it.",
+      "useWhen": [
+        "The user explicitly says “full send”.",
+        "The task is ready to ship and the repo has a protected default branch.",
+        "You can watch CI and review findings to completion."
+      ],
+      "notFor": "Any task without explicit permission to merge, a repo with no review path, or work whose correctness is still unsettled.",
+      "category": "ship",
+      "tier": "specialist",
+      "source": {
+        "id": "t3dotgg",
+        "path": "skills/full-send"
+      },
+      "requires": [
+        "sol-loop",
+        "file-pr",
+        "babysit-pr"
+      ],
+      "pairsWith": [
+        "full-stop",
+        "council",
+        "show-me-your-work"
+      ],
+      "profiles": [
+        "tstack"
+      ],
+      "tags": [
+        "autonomous",
+        "merge",
+        "pr"
+      ],
+      "setup": "Requires an authenticated gh CLI, a review loop, and explicit permission to merge.",
+      "signal": "Part of t3dotgg/tstack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "full-stop",
+      "name": "Full Stop",
+      "summary": "Runs the full-send workflow but stops with the PR ready for a human to merge.",
+      "why": "Same proof, review, PR, and CI discipline as full send, with merging explicitly removed. It is the safer unattended path for a repo that still wants a human merge gate.",
+      "useWhen": [
+        "The user says “full stop”.",
+        "The PR should be brought to merge-ready without being merged.",
+        "You want the full-send rigor but a human gate."
+      ],
+      "notFor": "A task that is not ready for a PR, or a request that explicitly asks for a merge without full send.",
+      "category": "ship",
+      "tier": "specialist",
+      "source": {
+        "id": "t3dotgg",
+        "path": "skills/full-stop"
+      },
+      "requires": [
+        "full-send"
+      ],
+      "pairsWith": [
+        "full-send",
+        "file-pr",
+        "babysit-pr"
+      ],
+      "profiles": [
+        "tstack"
+      ],
+      "tags": [
+        "autonomous",
+        "pr",
+        "handoff"
+      ],
+      "setup": "Requires an authenticated gh CLI and the full-send workflow.",
+      "signal": "Part of t3dotgg/tstack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "takeover",
+      "name": "Takeover",
+      "summary": "Finishes someone else’s PR, branch, or agent thread while preserving their credit.",
+      "why": "A handoff is not a rewrite. This skill reads the existing work, keeps the original author’s credit, updates it against the intended base, and carries it through the remaining PR steps.",
+      "useWhen": [
+        "You are asked to finish another person’s PR or branch.",
+        "An agent thread was abandoned mid-task.",
+        "The work needs modernizing and shipping without stealing authorship."
+      ],
+      "notFor": "A fresh change that has no prior author or branch to preserve.",
+      "category": "ship",
+      "tier": "specialist",
+      "source": {
+        "id": "t3dotgg",
+        "path": "skills/takeover"
+      },
+      "requires": [
+        "modernize",
+        "file-pr",
+        "babysit-pr",
+        "leaving-pr-comments"
+      ],
+      "pairsWith": [
+        "modernize",
+        "file-pr"
+      ],
+      "profiles": [
+        "tstack"
+      ],
+      "tags": [
+        "handoff",
+        "credit",
+        "pr"
+      ],
+      "setup": "Requires an authenticated gh CLI.",
+      "signal": "Part of t3dotgg/tstack",
+      "addedAt": "2026-10-25",
+      "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "modernize",
+      "name": "Modernize",
+      "summary": "Rebases an old PR and decides whether it should still exist.",
+      "why": "An old branch is not automatically valuable. This skill checks whether the original benefit still justifies the maintenance cost, updates it against the intended base, and either revives or retires it.",
+      "useWhen": [
+        "A PR or branch has gone stale.",
+        "You need to decide whether to revive or close old work.",
+        "A change needs rebasing without losing its intent."
+      ],
+      "notFor": "A current branch that is already based on the target, or a change whose value is already agreed.",
+      "category": "ship",
+      "tier": "specialist",
+      "source": {
+        "id": "t3dotgg",
+        "path": "skills/modernize"
+      },
+      "requires": [
+        "leaving-pr-comments"
+      ],
+      "pairsWith": [
+        "takeover",
+        "git-workflow-and-versioning"
+      ],
+      "profiles": [
+        "tstack"
+      ],
+      "tags": [
+        "rebase",
+        "stale",
+        "pr"
+      ],
+      "signal": "Part of t3dotgg/tstack",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
       "status": "active"
