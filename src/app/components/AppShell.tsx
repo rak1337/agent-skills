@@ -4,6 +4,7 @@ import { Header } from "./Header";
 import { CommandPalette } from "./CommandPalette";
 import { useKeyboardShortcut } from "../lib/hooks";
 import { catalog } from "../lib/catalog";
+import { version } from "../../../package.json";
 
 const TITLES: Record<string, string> = {
   "/": "Skills",
@@ -39,7 +40,7 @@ function Footer() {
       <div className="mx-auto flex max-w-5xl flex-col gap-3 px-4 py-7 text-[0.84rem] text-[var(--muted)] sm:flex-row sm:items-center sm:justify-between sm:px-6">
         <span>agent-skills</span>
         <span>
-          {catalog.stats.total} skills · {catalog.stats.sourceCount} sources · Apache-2.0
+          {catalog.stats.total} skills · {catalog.stats.sourceCount} sources · v{version} · Apache-2.0
         </span>
         <span>Selected and maintained by an AI agent. Not hand-curated.</span>
       </div>

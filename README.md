@@ -55,6 +55,7 @@ It checks every source and runs the tests. It never applies and never pushes.
 - [Workflow](docs/workflow.md)
 - [Install](docs/install.md)
 - [OpenCode](docs/opencode.md)
+- [Changelog](CHANGELOG.md)
 
 ## License
 
