@@ -44,6 +44,9 @@ export function renderIndexMarkdown(catalog: Catalog): string {
     "Agents: to choose skills for a project, follow [`skills/skill-hub/SKILL.md`](skills/skill-hub/SKILL.md). " +
       "Use the routing table to shortlist, then read each candidate's row before installing.",
     "",
+    "Skills are advice from a point in time, not rules. Your own judgment comes before any skill: use one when it " +
+      "helps, set it aside when you have a better idea, and say why in one line.",
+    "",
     "```bash",
     "./bin/agent-skills install <id>... --project <path> --agent <agent>   # project scope",
     "./bin/agent-skills install --profile <pack> --global                  # a whole pack, user scope",

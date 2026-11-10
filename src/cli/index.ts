@@ -349,7 +349,8 @@ program
       );
       console.log(
         `${report.summary.skillsChanged} skill folders changed · ` +
-          `${report.summary.deprecationCandidates} deprecation candidates`,
+          `${report.summary.deprecationCandidates} deprecation candidates · ` +
+          `${report.summary.untracked ?? 0} untracked upstream skills`,
       );
       if (report.applied.length) console.log(`applied: ${report.applied.join(", ")}`);
       console.log("report: reports/latest.json");

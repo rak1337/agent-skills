@@ -19,6 +19,27 @@ If there is no drift, report that and stop.
 That is the whole contract. The agent does not decide what is popular. It runs the script, reads the
 report, and applies the written rubric.
 
+## Schedule it
+
+In the Claude desktop app, create a scheduled task (Scheduled in the sidebar) that runs weekly from
+the repository root with the prompt above, plus the discovery step below. The maintainer's copy runs
+Mondays at 09:00 in Auto mode and pushes to `main` after review. It stops and reports, without
+applying, on a high-severity finding, a vanished skill path, a script with new network or
+credential access, a trigger change in a default-pack skill, or anything it is unsure about.
+
+Scheduled tasks run only while the app is open; a missed run starts on next launch. In other
+harnesses, use their scheduler or cron with the same prompt.
+
+## Discovery
+
+Each weekly run also looks for new skills:
+
+1. `refresh --check` lists `untracked` skill folders in sources that moved. These are candidates.
+2. Search skills.sh and the sources in [`watchlist.md`](watchlist.md) for gaps that came up in real
+   work.
+3. Score each candidate with the rubric in [`curation.md`](curation.md). Add strong ones to the
+   watchlist with a reason. Adding a new skill or source is a separate, reviewed change.
+
 ## What the script does
 
 ```bash

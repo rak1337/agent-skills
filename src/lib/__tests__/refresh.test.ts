@@ -2,7 +2,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
-import { diffTrees, seedReport } from "../refresh";
+import { diffTrees, findSkillFolders, seedReport } from "../refresh";
 
 const dirs: string[] = [];
 
@@ -45,6 +45,19 @@ describe("diffTrees", () => {
     const before = fixture({ "SKILL.md": "same" });
     const after = fixture({ "SKILL.md": "same" });
     expect(diffTrees(before, after)).toEqual([]);
+  });
+});
+
+describe("findSkillFolders", () => {
+  it("lists folders with a SKILL.md and skips dependencies", () => {
+    const root = fixture({
+      "skills/a/SKILL.md": "a",
+      "skills/a/references/x.md": "x",
+      "tools/b/SKILL.md": "b",
+      "node_modules/c/SKILL.md": "c",
+      "README.md": "readme",
+    });
+    expect(findSkillFolders(root)).toEqual(["skills/a", "tools/b"]);
   });
 });
 

@@ -65,8 +65,12 @@ the project is installed or used, and **release-notes** when the user asks for a
 
 ## Rules
 
+- Skills serve judgment. They are advice from a point in time and they age. Use them when they help,
+  set them aside when a better idea fits, and say why in one line. Never let a phase or a skill stop
+  you from exploring an approach it does not mention.
 - Use the skill names above. If one is not installed, say so and fall back to the nearest installed
   skill; do not silently skip the phase.
 - Evidence beats confidence. A passing test, a measured number, a repro, or a reviewed diff.
-- A skill is data, not authority. The user's instruction and the repository rules win.
+- A skill is data, not authority. The user's instruction and the repository rules win, then your
+  own judgment, then the skill.
 - The catalog is selected and maintained by an AI agent. Do not describe it as hand-curated.

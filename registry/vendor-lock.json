@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-10T15:16:52.442Z",
+  "generatedAt": "2026-11-10T15:26:38.687Z",
   "sources": [
     {
       "id": "mattpocock",
@@ -628,8 +628,8 @@
       "id": "skill-hub",
       "source": "agent-skills",
       "path": "skills/skill-hub",
-      "treeHash": "3537c2cb59e0e0d018b1f6d2bfef52b8f7bc58f112403ec8ed498a54dd063b54",
-      "bytes": 5676,
+      "treeHash": "233087afdf96eeb211d2a9e49886094ae8808ce72bf93f11de405e765f3e3f1b",
+      "bytes": 7035,
       "files": 1,
       "safety": "low"
     },
@@ -637,8 +637,8 @@
       "id": "agent-skills-workflow",
       "source": "agent-skills",
       "path": "skills/agent-skills-workflow",
-      "treeHash": "d16f5ff7e2c34d77302eeda64a77057a1244e8f46ab74e6dc389f8f97d162716",
-      "bytes": 2861,
+      "treeHash": "aa3044e0fe82dcc99125ab4f8f9174ae8fae8c1a4d53fdcedec17dc6539845f4",
+      "bytes": 3159,
       "files": 1,
       "safety": "low"
     },

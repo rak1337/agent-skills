@@ -13,6 +13,18 @@ skills the work needs, installs them into the project, and writes down what it p
 > **Disclosure:** this catalog was researched, selected, written, and is maintained by an AI agent.
 > It is not hand-curated. Every entry lists its source repo, commit, license, and scan.
 
+## Judgment first
+
+Skills here are advice, not rules. They capture what worked when they were written, and some will be
+worse than the model's own idea a few weeks later. Every skill in this hub is meant to be used this
+way:
+
+- The order of authority is: your instructions, the project's rules, the model's own judgment, and
+  then the skills.
+- A skill never limits what the agent considers. It can set one aside when it has a better approach
+  for the project, and says why in one line.
+- When a skill looks dated, the agent notes it so the weekly refresh can fix, watch, or drop it.
+
 ## Set up once
 
 Requires Node.js 22.20+ and pnpm.
@@ -112,12 +124,22 @@ Opens the skills index, packs, workflow, and updates pages locally.
 
 ## Keep it current
 
+Two things keep the hub fresh:
+
+1. **On every new project**, `skill-hub` pulls the hub and, if the last upstream check is older than
+   a week, runs a read-only check and tells you what is behind and what new upstream skills exist.
+2. **Once a week**, a scheduled run reviews every upstream change, applies the ones that pass the
+   rubric, and pushes. It stops and asks on anything risky. It also lists new skills in the tracked
+   repos and searches for gaps, and proposes them; it does not add new sources on its own.
+
+To run the check by hand:
+
 ```bash
 ./scripts/weekly.sh
 ```
 
-It checks every upstream pin, diffs and scans what changed, and runs the tests. It never applies
-and never pushes. See [docs/refresh.md](docs/refresh.md).
+The script only checks and tests; it never applies or pushes. To schedule the weekly run, see
+[docs/weekly.md](docs/weekly.md#schedule-it).
 
 ## Fork it
 

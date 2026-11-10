@@ -4,6 +4,14 @@ This repository is a skill hub: a selected skill library that other projects poi
 agent-readable index, a router skill, a browser UI, a local installer, and a manual refresh
 pipeline. Treat it as a product, not a scrapbook.
 
+## Judgment first
+
+Skills in this hub are advice from a point in time, not rules. The order of authority is the user's
+instructions, the project's rules, the model's own judgment, then skills. Write and select skills so
+they inform the agent without boxing it in: no "always" or "never" in our own skills unless it
+prevents real harm, and every skill says when not to use it. When a skill turns out worse than the
+agent's own approach, record that in the weekly report and set the skill to `watch`.
+
 ## Commands
 
 ```bash

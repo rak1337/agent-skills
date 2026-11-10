@@ -1,7 +1,9 @@
 # Refresh
 
-Refresh is a **manual decision loop**, not a cron job. The bot may detect, download, diff, scan,
-and report. A human or an accountable agent decides whether the catalog changes.
+Refresh is a **decision loop**. The tooling may detect, download, diff, scan, and report. A human
+or an accountable agent decides whether the catalog changes. The weekly scheduled run is that
+accountable agent: it reads every diff, applies only what passes the rubric, and stops on anything
+risky. See [`weekly.md`](weekly.md#schedule-it).
 
 ## Roles
 

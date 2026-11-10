@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+### Added
+- Judgment-first principle in the README, `AGENTS.md`, `INDEX.md`, `skill-hub`, and the workflow
+  skill: skills are dated advice, and the model's own judgment comes before them.
+- `skill-hub` checks hub freshness on every new project and runs a read-only upstream check when
+  the last one is over a week old.
+- `refresh --check` lists untracked skill folders in upstream sources as candidates.
+- `docs/weekly.md` documents the scheduled weekly run and the discovery step.
+
+
 ## 1.1.0 — 2026-11-10
 
 The library is now a skill hub: projects point at it, and the agent picks what each one needs.

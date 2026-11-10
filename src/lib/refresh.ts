@@ -44,6 +44,8 @@ export interface SourceCheck {
   stars: number | null;
   error?: string;
   skills: SkillCheck[];
+  /** Skill folders upstream that this catalog does not track yet. Candidates, not installs. */
+  untracked?: string[];
 }
 
 export interface RefreshReport {
@@ -58,6 +60,7 @@ export interface RefreshReport {
     errors: number;
     skillsChanged: number;
     deprecationCandidates: number;
+    untracked?: number;
   };
   applied: string[];
   notes: string[];
@@ -74,6 +77,17 @@ function hashes(dir: string): Map<string, string> {
     map.set(file, hashFile(join(dir, file)));
   }
   return map;
+}
+
+/** Every folder under root that holds a SKILL.md, as a repo-relative path. */
+export function findSkillFolders(root: string): string[] {
+  const out: string[] = [];
+  for (const file of listFiles(root)) {
+    if (!file.endsWith("/SKILL.md")) continue;
+    if (file.split("/").some((part) => part === "node_modules" || part.startsWith(".git"))) continue;
+    out.push(file.slice(0, -"/SKILL.md".length));
+  }
+  return out.sort();
 }
 
 export function diffTrees(before: string, after: string): FileChange[] {
@@ -289,6 +303,9 @@ export async function runRefresh(options: {
       status: didApply ? "current" : "behind",
       ...meta,
       skills: skillChecks,
+      untracked: findSkillFolders(extracted).filter(
+        (path) => !selected.some((skill) => skill.source.path === path),
+      ),
       error: blocked ? "One or more skill paths disappeared upstream; pin not applied." : undefined,
     });
     rmSync(extracted, { recursive: true, force: true });
@@ -319,6 +336,7 @@ export async function runRefresh(options: {
         (total, entry) => total + entry.skills.filter((skill) => skill.status === "removed").length,
         0,
       ),
+      untracked: checks.reduce((total, entry) => total + (entry.untracked?.length ?? 0), 0),
     },
     applied,
     notes,
@@ -406,6 +424,9 @@ export function writeReport(report: RefreshReport): void {
         const files = skill.files.map((file) => `${file.change} ${file.path}`).join(", ");
         return `- \`${skill.id}\`: **${skill.status}** (${skill.safety}) ${files}`;
       }),
+      ...(source.untracked?.length
+        ? ["", `Untracked upstream skills (candidates, not installed): ${source.untracked.map((path) => `\`${path}\``).join(", ")}`]
+        : []),
       "",
     ]),
     ...report.notes.map((note) => `- ${note}`),
