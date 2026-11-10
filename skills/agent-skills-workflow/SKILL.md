@@ -1,12 +1,17 @@
 ---
 name: agent-skills-workflow
-description: Use when starting a non-trivial coding task and you want the agent-skills engineering loop. Routes the work through the installed skills in six phases: align, plan, build, verify, review, ship. Works in Claude Code, Codex, DeepSeek Harness, and OpenCode.
+description: "Use when starting a non-trivial coding task and you want the agent-skills engineering loop. Routes the work through the installed skills in six phases (align, plan, build, verify, review, ship). Works in Claude Code, Codex, DeepSeek Harness, and OpenCode."
 ---
 
 # agent-skills workflow
 
 A lightweight loop over the installed skills. It is not a framework and it does not replace the
 task. Skip a phase only when you can say why in one line.
+
+## Before the loop: pick
+
+If the project has no `## Skills` section in `AGENTS.md` or `CLAUDE.md`, load **skill-hub** first.
+It picks the project-specific skills the phases below can draw on.
 
 ## Phase 1: Align
 
@@ -51,7 +56,8 @@ Load **code-review** and **security-and-hardening**.
 
 ## Phase 6: Ship
 
-Load **unslop**, **file-pr**, and **babysit-pr**.
+Load **unslop**, **file-pr**, and **babysit-pr**. Load **docs-writer** when the change alters how
+the project is installed or used, and **release-notes** when the user asks for a release.
 
 - Write the PR around the problem and the evidence, not an inventory of files.
 - Watch CI and review findings. Fix real issues, ignore noise.

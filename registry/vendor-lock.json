@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-27T06:01:35.113Z",
+  "generatedAt": "2026-11-10T15:02:40.643Z",
   "sources": [
     {
       "id": "mattpocock",
@@ -84,6 +84,30 @@
       "repo": "H190K/agent-skills-hub",
       "commit": "c7d7fd7",
       "license": "MIT"
+    },
+    {
+      "id": "titstack",
+      "repo": "ChrisTitusTech/titstack",
+      "commit": "bd3a1db",
+      "license": "MIT"
+    },
+    {
+      "id": "shadcn",
+      "repo": "shadcn/improve",
+      "commit": "cac56e1",
+      "license": "MIT"
+    },
+    {
+      "id": "kepano",
+      "repo": "kepano/obsidian-skills",
+      "commit": "3ccff53",
+      "license": "MIT"
+    },
+    {
+      "id": "agent-skills",
+      "repo": "rak1337/agent-skills",
+      "commit": "local",
+      "license": "Apache-2.0"
     }
   ],
   "skills": [
@@ -598,6 +622,267 @@
       "treeHash": "253f5814152822d116386413e4b246db6413e825e22bf6b70ad94c9fc92f9d21",
       "bytes": 4783,
       "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "skill-hub",
+      "source": "agent-skills",
+      "path": "skills/skill-hub",
+      "treeHash": "3537c2cb59e0e0d018b1f6d2bfef52b8f7bc58f112403ec8ed498a54dd063b54",
+      "bytes": 5676,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "agent-skills-workflow",
+      "source": "agent-skills",
+      "path": "skills/agent-skills-workflow",
+      "treeHash": "d16f5ff7e2c34d77302eeda64a77057a1244e8f46ab74e6dc389f8f97d162716",
+      "bytes": 2861,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "docs-writer",
+      "source": "agent-skills",
+      "path": "skills/docs-writer",
+      "treeHash": "3781d9308280fddd4c36c5dd3282a33472074e2ad786d0d2d4189aa91c357530",
+      "bytes": 3625,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "mermaid-diagrams",
+      "source": "agent-skills",
+      "path": "skills/mermaid-diagrams",
+      "treeHash": "c2bf5e1917fccb2af1d4e398adb17e5e7160d4e89e026a6c65c9356578bc1e40",
+      "bytes": 3908,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "release-notes",
+      "source": "agent-skills",
+      "path": "skills/release-notes",
+      "treeHash": "a1ecb6e3d51eb6c50d62b0211b64c9e4befd1d40cfb2067710bb0edf1440de9f",
+      "bytes": 3627,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "improve",
+      "source": "shadcn",
+      "path": "skills/improve",
+      "treeHash": "5ae48357cc892ed232e2bd29b686ba16903ba3465054a8376bae0ae9dc4ec35e",
+      "bytes": 44245,
+      "files": 4,
+      "safety": "low"
+    },
+    {
+      "id": "obsidian-markdown",
+      "source": "kepano",
+      "path": "skills/obsidian-markdown",
+      "treeHash": "dd1f743ff755f0b472ec73b4f1f451342f149b58d8556fb07874665ce988368c",
+      "bytes": 8615,
+      "files": 4,
+      "safety": "low"
+    },
+    {
+      "id": "obsidian-bases",
+      "source": "kepano",
+      "path": "skills/obsidian-bases",
+      "treeHash": "961677a303532498416463c804aa55bc9a4b58fd49fa39b4488654363d8c498f",
+      "bytes": 20565,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "json-canvas",
+      "source": "kepano",
+      "path": "skills/json-canvas",
+      "treeHash": "88737ed26c1485422688b8baf27029a6bd43540afcb15c8bd15ea212fffceec9",
+      "bytes": 14100,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "obsidian-cli",
+      "source": "kepano",
+      "path": "skills/obsidian-cli",
+      "treeHash": "58fec9d58ebc0c4ddbbdecf49a43fbdb2748b81729382708f84269fa84104564",
+      "bytes": 3183,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "defuddle",
+      "source": "kepano",
+      "path": "skills/defuddle",
+      "treeHash": "3d52ffc7f4e446cfd52270165364a5cb2746a0b1718e41301d884020124ca235",
+      "bytes": 831,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "knap",
+      "source": "kepano",
+      "path": "skills/knap",
+      "treeHash": "50c560c77d298dc7c0b5c4c434b77360f7c4f6996ee2f39391467a5decded4ba",
+      "bytes": 3942,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "wayfinder",
+      "source": "titstack",
+      "path": ".agents/skills/wayfinder",
+      "treeHash": "297f64675ef81add742fca9b962dd96ee03e90e52b26c0d721714e605135f67c",
+      "bytes": 6545,
+      "files": 5,
+      "safety": "low"
+    },
+    {
+      "id": "ai-project-manager",
+      "source": "titstack",
+      "path": ".agents/skills/ai-project-manager",
+      "treeHash": "77667dcf58fb84b4ce0ea1f27313865ccaa7f670211567f8895610dd0be040ba",
+      "bytes": 6487,
+      "files": 6,
+      "safety": "low"
+    },
+    {
+      "id": "bash-scripting",
+      "source": "titstack",
+      "path": ".agents/skills/bash-scripting",
+      "treeHash": "c26ee1f9d7abe57762e9621aab3185e7b2f8d29544e2613221e2b778e55b3c80",
+      "bytes": 3151,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "linux-sysadmin",
+      "source": "titstack",
+      "path": ".agents/skills/linux-sysadmin",
+      "treeHash": "5b97392ea6def7e1d3db11b0ddeeb4fae898ac7ef99fe26defdfb2b808dac8c3",
+      "bytes": 1895,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "podman-operator",
+      "source": "titstack",
+      "path": ".agents/skills/podman-operator",
+      "treeHash": "0231b75e1c76570b547646c70cc591f671a9e4ff375b88bf18e2129575c7cc43",
+      "bytes": 2190,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "homelab-admin",
+      "source": "titstack",
+      "path": ".agents/skills/homelab-admin",
+      "treeHash": "5e550e3e2fa2c6ac847bed59e37e77258eb32ed59f2e5d52e9fda48522002873",
+      "bytes": 1938,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "forgejo-maintainer",
+      "source": "titstack",
+      "path": ".agents/skills/forgejo-maintainer",
+      "treeHash": "03a203d85fe06e56a353b570fae8cb98693249638bc7ffcb0dff7e0b86f32c03",
+      "bytes": 2048,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "pr-readiness",
+      "source": "titstack",
+      "path": ".agents/skills/pr-readiness",
+      "treeHash": "d07d43468d108871fe6421a8c5963d862a7fcd0533cd13e11ef555af07adc51c",
+      "bytes": 8687,
+      "files": 3,
+      "safety": "low"
+    },
+    {
+      "id": "coderabbit-review",
+      "source": "titstack",
+      "path": ".agents/skills/code-review",
+      "treeHash": "b0c47e64939b37252cb51e6587bb139482fd746d463e19d3f9f9b224328fe1a0",
+      "bytes": 5739,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "coderabbit-autofix",
+      "source": "titstack",
+      "path": ".agents/skills/autofix",
+      "treeHash": "2624e51f82161b8e777ec48259ed7538d0ddfe5b6208d5dd68b7c9737da96bcc",
+      "bytes": 13025,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "hugo",
+      "source": "titstack",
+      "path": ".agents/skills/hugo",
+      "treeHash": "fd8c70ff922438cb8edf340a5f5edb0a5e4af4e9c9e75510b1af473ce1756bb6",
+      "bytes": 6648,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "mdbook",
+      "source": "titstack",
+      "path": ".agents/skills/mdbook",
+      "treeHash": "6aa9d0ae5324af83b752e041c2889d5a88831a9550c1afdb9799271cb84982f4",
+      "bytes": 133931,
+      "files": 19,
+      "safety": "low"
+    },
+    {
+      "id": "photocraft",
+      "source": "titstack",
+      "path": ".agents/skills/photocraft",
+      "treeHash": "4ee6195804b3894965ac39209ee612bf03e1332e22ed93d83f6a7a3491699d22",
+      "bytes": 3869,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "youtube-thumbnail",
+      "source": "titstack",
+      "path": ".agents/skills/youtube-thumbnail",
+      "treeHash": "90950d28edbe7f3cb3e80846e5463a2c74f0ac746c996b304fa16c7f220d62c9",
+      "bytes": 7397,
+      "files": 2,
+      "safety": "low"
+    },
+    {
+      "id": "dwm-titus",
+      "source": "titstack",
+      "path": ".agents/skills/dwm-titus",
+      "treeHash": "a52a25f7f72343d7b4111640af26e709e690bcd8eab27c210e058d10bc864765",
+      "bytes": 21207,
+      "files": 6,
+      "safety": "review"
+    },
+    {
+      "id": "dwm-titus-debug",
+      "source": "titstack",
+      "path": ".agents/skills/dwm-titus-debug",
+      "treeHash": "5488d4a232fe61b9acbb00976e512fa269c0a2672d8fcf48f972fb969b4a71a8",
+      "bytes": 8198,
+      "files": 3,
+      "safety": "low"
+    },
+    {
+      "id": "quickshell",
+      "source": "titstack",
+      "path": ".agents/skills/quickshell",
+      "treeHash": "535da04ba4a2b1b09fbf692cb0570841164daa3d27f25b7a1ad6974f4a3776ef",
+      "bytes": 16056,
+      "files": 6,
       "safety": "low"
     }
   ]

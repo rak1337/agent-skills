@@ -45,7 +45,7 @@ export function SkillView() {
   }
 
   const category = categoryById.get(skill.category);
-  const sourceUrl = `${skill.source.url}/tree/${skill.source.commit}/${skill.sourcePath}`;
+  const sourceUrl = `${skill.source.url}/tree/${skill.source.local ? skill.source.defaultBranch : skill.source.commit}/${skill.sourcePath}`;
   const command = `./bin/agent-skills install ${skill.id} -g`;
   const pairs = pairedSkills(skill);
 
@@ -215,7 +215,7 @@ export function SkillView() {
                 <div className="mt-2">
                   <Detail label="Repository">{skill.source.repo}</Detail>
                   <Detail label="Path">{skill.sourcePath}</Detail>
-                  <Detail label="Commit">{skill.source.commit}</Detail>
+                  <Detail label="Commit">{skill.source.local ? "written here" : skill.source.commit}</Detail>
                   <Detail label="License">{skill.source.license}</Detail>
                   <Detail label="Reviewed">{formatDate(skill.lastReviewed)}</Detail>
                 </div>

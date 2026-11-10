@@ -11,6 +11,7 @@ import type {
 } from "../lib/types.js";
 import {
   GENERATED_DIR,
+  ROOT,
   categoryMap,
   loadRegistry,
   readSkillFrontmatter,
@@ -18,6 +19,7 @@ import {
 } from "../lib/registry.js";
 import { describeFiles, treeHash } from "../lib/hash.js";
 import { scanSkill } from "../lib/safety.js";
+import { renderIndexJson, renderIndexMarkdown } from "../lib/index-doc.js";
 
 const TIER_ORDER: Tier[] = ["core", "recommended", "specialist", "reference"];
 
@@ -73,7 +75,7 @@ export function buildCatalog(): Catalog {
       invocation: manual ? "manual" : "auto",
       profileIds: profileIds.get(skill.id) ?? [],
       requiresResolved: resolveRequires(skill.id, byId),
-      installCommand: `pnpm agent-skills install ${skill.id} --agent all --global`,
+      installCommand: `./bin/agent-skills install ${skill.id} --agent all --global`,
     };
   });
 
@@ -109,6 +111,8 @@ export function buildCatalog(): Catalog {
     categories: registry.categories,
     profiles: registry.profiles,
     sources: registry.sources,
+    routes: registry.routes,
+    plugins: registry.plugins,
     skills,
   };
 }
@@ -135,7 +139,9 @@ export function writeCatalog(catalog: Catalog): void {
       safety: skill.safety.level,
     })),
   };
-  writeFileSync(join("registry", "vendor-lock.json"), JSON.stringify(lock, null, 2) + "\n");
+  writeFileSync(join(ROOT, "registry", "vendor-lock.json"), JSON.stringify(lock, null, 2) + "\n");
+  writeFileSync(join(ROOT, "INDEX.md"), renderIndexMarkdown(catalog));
+  writeFileSync(join(ROOT, "index.json"), JSON.stringify(renderIndexJson(catalog), null, 2) + "\n");
 }
 
 if (fileURLToPath(import.meta.url) === resolve(process.argv[1] ?? "")) {

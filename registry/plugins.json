@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "plugins": [
+    {
+      "id": "egm",
+      "name": "Elephant-Goldfish Model",
+      "repo": "google/elephant-goldfish-model",
+      "url": "https://github.com/google/elephant-goldfish-model",
+      "license": "Apache-2.0",
+      "commit": "6d2af49",
+      "summary": "Design-doc workflow: one agent drafts a spec with full context, then fresh subagents that never saw the conversation review it in five phases.",
+      "why": "Its seven skills read reviewer prompts and document standards from the plugin root, so they break when copied out one by one. Install the whole plugin through your harness instead of vendoring it here.",
+      "useWhen": [
+        "A feature needs a written design that other people or agents will build from.",
+        "You want a review that cannot be biased by the drafting conversation."
+      ],
+      "notFor": "Small changes with no design decisions, or harnesses that cannot start fresh subagents.",
+      "skills": ["egm-brainstorm", "egm-draft", "egm-review", "egm-resolve", "egm-review-loop", "egm-bootstrap", "egm-drift-report"],
+      "pairsWith": ["grilling", "spec-driven-development", "doubt-driven-development"],
+      "install": {
+        "claude-code": "claude plugin marketplace add google/elephant-goldfish-model && claude plugin install egm@egm",
+        "codex": "codex plugin marketplace add google/elephant-goldfish-model && codex plugin add egm@egm"
+      }
+    }
+  ]
+}

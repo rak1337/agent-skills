@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-25",
+  "updatedAt": "2026-11-10",
   "skills": [
     {
       "id": "grilling",
@@ -27,9 +27,8 @@
       ],
       "profiles": [
         "default",
-        "architect",
-        "product",
-        "workflow"
+        "workflow",
+        "architect"
       ],
       "tags": [
         "requirements",
@@ -66,9 +65,8 @@
       ],
       "profiles": [
         "default",
-        "product",
-        "ship",
-        "workflow"
+        "workflow",
+        "product"
       ],
       "tags": [
         "quality-bar",
@@ -105,9 +103,9 @@
         "constraint-driven-development"
       ],
       "profiles": [
+        "workflow",
         "product",
-        "architect",
-        "workflow"
+        "architect"
       ],
       "tags": [
         "spec",
@@ -183,9 +181,9 @@
       ],
       "profiles": [
         "default",
+        "workflow",
         "product",
-        "ship",
-        "workflow"
+        "ship"
       ],
       "tags": [
         "testing",
@@ -222,9 +220,8 @@
         "git-workflow-and-versioning"
       ],
       "profiles": [
-        "product",
-        "ship",
-        "workflow"
+        "workflow",
+        "product"
       ],
       "tags": [
         "slices",
@@ -261,9 +258,8 @@
       ],
       "profiles": [
         "default",
-        "product",
-        "ship",
-        "workflow"
+        "workflow",
+        "ops"
       ],
       "tags": [
         "debugging",
@@ -286,7 +282,7 @@
         "A confident answer would be expensive to discover as wrong later."
       ],
       "notFor": "Renames, formatting, file moves, or clear one-line changes with obvious correctness.",
-      "category": "build",
+      "category": "review",
       "tier": "core",
       "source": {
         "id": "addyosmani",
@@ -300,9 +296,9 @@
       ],
       "profiles": [
         "default",
+        "workflow",
         "ship",
-        "secure",
-        "workflow"
+        "secure"
       ],
       "tags": [
         "adversarial-review",
@@ -325,7 +321,7 @@
         "You need the vocabulary that improve-codebase-architecture depends on."
       ],
       "notFor": "Quick feature work that does not change a boundary.",
-      "category": "build",
+      "category": "architect",
       "tier": "reference",
       "source": {
         "id": "mattpocock",
@@ -360,7 +356,7 @@
         "A module has a large interface and little depth."
       ],
       "notFor": "A codebase you have not shipped yet, or a request to fix one specific bug.",
-      "category": "build",
+      "category": "architect",
       "tier": "recommended",
       "source": {
         "id": "mattpocock",
@@ -376,8 +372,7 @@
         "api-and-interface-design"
       ],
       "profiles": [
-        "architect",
-        "product"
+        "architect"
       ],
       "tags": [
         "architecture",
@@ -400,7 +395,7 @@
         "You need to decide what belongs inside a boundary and what crosses it."
       ],
       "notFor": "A purely internal refactor that does not change a contract.",
-      "category": "build",
+      "category": "architect",
       "tier": "recommended",
       "source": {
         "id": "addyosmani",
@@ -412,8 +407,7 @@
         "security-and-hardening"
       ],
       "profiles": [
-        "architect",
-        "product"
+        "architect"
       ],
       "tags": [
         "api",
@@ -436,7 +430,7 @@
         "Architecture work needs stable domain terms."
       ],
       "notFor": "A short script with no domain vocabulary to preserve.",
-      "category": "build",
+      "category": "architect",
       "tier": "reference",
       "source": {
         "id": "mattpocock",
@@ -449,8 +443,7 @@
         "documentation-and-adrs"
       ],
       "profiles": [
-        "architect",
-        "product"
+        "architect"
       ],
       "tags": [
         "glossary",
@@ -487,10 +480,10 @@
       ],
       "profiles": [
         "default",
+        "workflow",
         "product",
         "ship",
-        "secure",
-        "workflow"
+        "secure"
       ],
       "tags": [
         "review",
@@ -527,8 +520,7 @@
         "tdd"
       ],
       "profiles": [
-        "product",
-        "ship"
+        "product"
       ],
       "tags": [
         "simplification",
@@ -564,10 +556,11 @@
         "api-and-interface-design"
       ],
       "profiles": [
+        "workflow",
+        "product",
         "ship",
         "secure",
-        "product",
-        "workflow"
+        "ops"
       ],
       "tags": [
         "security",
@@ -603,10 +596,7 @@
         "diagnosing-bugs",
         "show-me-your-work"
       ],
-      "profiles": [
-        "product",
-        "ship"
-      ],
+      "profiles": [],
       "tags": [
         "performance",
         "core-web-vitals",
@@ -641,8 +631,7 @@
         "review-animations"
       ],
       "profiles": [
-        "design",
-        "product"
+        "design"
       ],
       "tags": [
         "accessibility",
@@ -751,8 +740,7 @@
         "web-design-guidelines"
       ],
       "profiles": [
-        "design",
-        "product"
+        "design"
       ],
       "tags": [
         "animation",
@@ -827,8 +815,7 @@
         "web-design-guidelines"
       ],
       "profiles": [
-        "design",
-        "product"
+        "design"
       ],
       "tags": [
         "edge-cases",
@@ -899,8 +886,7 @@
         "web-design-guidelines"
       ],
       "profiles": [
-        "design",
-        "product"
+        "design"
       ],
       "tags": [
         "react",
@@ -924,7 +910,7 @@
         "You want a repeatable edit pass, not a rewrite from scratch."
       ],
       "notFor": "Code comments that need technical precision, or creative writing where the patterns are intentional.",
-      "category": "communicate",
+      "category": "document",
       "tier": "core",
       "source": {
         "id": "pstack",
@@ -938,9 +924,10 @@
       ],
       "profiles": [
         "default",
+        "workflow",
         "product",
         "meta",
-        "workflow"
+        "docs"
       ],
       "tags": [
         "writing",
@@ -964,7 +951,7 @@
         "You want an architecture critique after the explanation."
       ],
       "notFor": "A narrow function lookup that a single read can answer, or a code review of a diff.",
-      "category": "communicate",
+      "category": "architect",
       "tier": "recommended",
       "source": {
         "id": "poteto-how",
@@ -978,7 +965,7 @@
       ],
       "profiles": [
         "architect",
-        "product"
+        "docs"
       ],
       "tags": [
         "architecture",
@@ -1001,7 +988,7 @@
         "You want to review the reasoning, not just the final diff."
       ],
       "notFor": "A short interactive task where the conversation is the record.",
-      "category": "communicate",
+      "category": "meta",
       "tier": "core",
       "source": {
         "id": "pstack",
@@ -1015,9 +1002,8 @@
       ],
       "profiles": [
         "default",
-        "ship",
-        "meta",
-        "workflow"
+        "workflow",
+        "meta"
       ],
       "tags": [
         "evidence",
@@ -1041,7 +1027,7 @@
         "An existing instruction file is too long, too vague, or never triggers."
       ],
       "notFor": "Writing end-user documentation, which needs a different structure.",
-      "category": "communicate",
+      "category": "meta",
       "tier": "recommended",
       "source": {
         "id": "mattpocock",
@@ -1054,8 +1040,7 @@
         "reflect"
       ],
       "profiles": [
-        "meta",
-        "architect"
+        "meta"
       ],
       "tags": [
         "meta",
@@ -1078,7 +1063,7 @@
         "A future session will need the reasoning, not just the diff."
       ],
       "notFor": "A trivial change with no durable decision behind it.",
-      "category": "communicate",
+      "category": "document",
       "tier": "recommended",
       "source": {
         "id": "addyosmani",
@@ -1093,7 +1078,7 @@
       ],
       "profiles": [
         "product",
-        "architect"
+        "docs"
       ],
       "tags": [
         "docs",
@@ -1116,7 +1101,7 @@
         "A long task needs a checkpoint a human can review."
       ],
       "notFor": "A task that is already complete, or a conversation short enough to reread.",
-      "category": "communicate",
+      "category": "meta",
       "tier": "recommended",
       "source": {
         "id": "mattpocock",
@@ -1128,8 +1113,7 @@
         "documentation-and-adrs"
       ],
       "profiles": [
-        "meta",
-        "product"
+        "meta"
       ],
       "tags": [
         "handoff",
@@ -1165,8 +1149,7 @@
         "incremental-implementation"
       ],
       "profiles": [
-        "ship",
-        "product"
+        "ship"
       ],
       "tags": [
         "git",
@@ -1202,8 +1185,8 @@
         "unslop"
       ],
       "profiles": [
-        "ship",
         "workflow",
+        "ship",
         "tstack"
       ],
       "tags": [
@@ -1242,8 +1225,8 @@
         "git-workflow-and-versioning"
       ],
       "profiles": [
-        "ship",
         "workflow",
+        "ship",
         "tstack"
       ],
       "tags": [
@@ -1316,7 +1299,6 @@
       ],
       "profiles": [
         "ship",
-        "secure",
         "tstack"
       ],
       "tags": [
@@ -1341,7 +1323,7 @@
         "A design review needs before and after structure."
       ],
       "notFor": "Dashboards, general drawing, or a quick sketch that does not need validation.",
-      "category": "systems",
+      "category": "document",
       "tier": "core",
       "source": {
         "id": "archify",
@@ -1356,9 +1338,9 @@
       "profiles": [
         "default",
         "architect",
-        "design",
         "systems",
-        "opencode"
+        "opencode",
+        "docs"
       ],
       "tags": [
         "diagrams",
@@ -1396,8 +1378,6 @@
       ],
       "profiles": [
         "default",
-        "design",
-        "product",
         "systems",
         "opencode"
       ],
@@ -1435,8 +1415,6 @@
         "skill-creator"
       ],
       "profiles": [
-        "meta",
-        "architect",
         "systems"
       ],
       "tags": [
@@ -1460,7 +1438,7 @@
         "You want a structured report with severity and reproduction."
       ],
       "notFor": "A compliance audit or a substitute for a professional penetration test.",
-      "category": "systems",
+      "category": "review",
       "tier": "recommended",
       "source": {
         "id": "cloudflare",
@@ -1474,7 +1452,6 @@
       ],
       "profiles": [
         "secure",
-        "ship",
         "systems"
       ],
       "tags": [
@@ -1510,7 +1487,6 @@
         "how"
       ],
       "profiles": [
-        "secure",
         "systems"
       ],
       "tags": [
@@ -1661,8 +1637,8 @@
         "dispatching-parallel-agents"
       ],
       "profiles": [
-        "opencode",
-        "ship"
+        "ship",
+        "opencode"
       ],
       "tags": [
         "orchestration",
@@ -1687,7 +1663,7 @@
         "You can give each lane a clean boundary and a checkable result."
       ],
       "notFor": "Coupled changes that share files or state, or a single problem that needs one coherent context.",
-      "category": "build",
+      "category": "systems",
       "tier": "specialist",
       "source": {
         "id": "h190k",
@@ -1736,8 +1712,8 @@
         "mcp-builder"
       ],
       "profiles": [
-        "opencode",
-        "systems"
+        "systems",
+        "opencode"
       ],
       "tags": [
         "mcp",
@@ -1801,7 +1777,7 @@
         "You want to settle an empirical fork before implementation."
       ],
       "notFor": "Production work, or a question that can be answered by reading the existing code.",
-      "category": "craft",
+      "category": "build",
       "tier": "recommended",
       "source": {
         "id": "mattpocock",
@@ -1814,8 +1790,8 @@
         "tdd"
       ],
       "profiles": [
-        "design",
-        "product"
+        "product",
+        "design"
       ],
       "tags": [
         "prototype",
@@ -1838,7 +1814,7 @@
         "You want a second pass aimed at readers, not just at AI patterns."
       ],
       "notFor": "A rough draft with no audience or structure yet, or a code comment that only needs to be precise.",
-      "category": "communicate",
+      "category": "document",
       "tier": "recommended",
       "source": {
         "id": "vercel-labs",
@@ -1852,7 +1828,8 @@
       ],
       "profiles": [
         "product",
-        "meta"
+        "meta",
+        "docs"
       ],
       "tags": [
         "writing",
@@ -1888,8 +1865,8 @@
         "frontend-design"
       ],
       "profiles": [
-        "design",
-        "product"
+        "product",
+        "design"
       ],
       "tags": [
         "react",
@@ -2167,6 +2144,1022 @@
       "signal": "Part of t3dotgg/tstack",
       "addedAt": "2026-10-25",
       "lastReviewed": "2026-10-25",
+      "status": "active"
+    },
+    {
+      "id": "skill-hub",
+      "name": "Skill Hub",
+      "summary": "Reads this hub's index at the start of a project, picks the few skills the work needs, installs them, and records the choice in AGENTS.md.",
+      "why": "A big catalog is only useful if the agent loads the right five skills, not all of them. This skill turns a project description into a short, justified selection from INDEX.md, installs it at project scope, and writes the list where the next session will see it. It prefers fewer skills and says why each one is there.",
+      "useWhen": [
+        "You are starting a new project or a new phase and want the agent to pick skills from this hub.",
+        "A repository has no recorded skill selection, or the current one no longer fits the work.",
+        "You want to know which skills in the hub apply to a stack or requirement."
+      ],
+      "notFor": "Finding skills outside this hub; use find-skills. Running the engineering loop itself; use agent-skills-workflow.",
+      "category": "meta",
+      "tier": "core",
+      "source": {
+        "id": "agent-skills",
+        "path": "skills/skill-hub"
+      },
+      "requires": [],
+      "pairsWith": [
+        "find-skills",
+        "agent-skills-workflow",
+        "writing-for-agents"
+      ],
+      "profiles": [
+        "default",
+        "meta"
+      ],
+      "tags": [
+        "routing",
+        "project-setup",
+        "selection",
+        "index"
+      ],
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "agent-skills-workflow",
+      "name": "agent-skills Workflow",
+      "summary": "Routes a non-trivial change through six phases (align, plan, build, verify, review, ship) and names the skill to load in each.",
+      "why": "Picking skills one at a time leaves gaps, usually in verification and review. This skill is a thin loop over skills already in the catalog. Each phase has an exit condition, and a phase can be skipped only with a one-line reason. It works in any harness that reads Agent Skills.",
+      "useWhen": [
+        "A change spans several files or decisions and you want a repeatable path.",
+        "An agent keeps jumping straight to code or skipping review.",
+        "You installed the workflow pack and want it applied in order."
+      ],
+      "notFor": "One-line fixes, pure research, or work where the repository already defines its own loop.",
+      "category": "meta",
+      "tier": "recommended",
+      "source": {
+        "id": "agent-skills",
+        "path": "skills/agent-skills-workflow"
+      },
+      "requires": [],
+      "pairsWith": [
+        "skill-hub",
+        "grilling",
+        "tdd",
+        "code-review"
+      ],
+      "profiles": [
+        "workflow",
+        "meta"
+      ],
+      "tags": [
+        "workflow",
+        "lifecycle",
+        "routing"
+      ],
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "docs-writer",
+      "name": "Docs Writer",
+      "summary": "Writes and maintains project docs by reader need: a README that runs, a quickstart, how-to guides, reference, and explanation, with every command checked.",
+      "why": "Agent-written docs fail in two ways: they list features instead of answering a reader's question, and they show commands nobody ran. This skill sorts each page by the reader's job, runs every command it documents, and keeps one fact in one place. It fills the gap between ADRs and prose style rules.",
+      "useWhen": [
+        "A project needs a README, quickstart, or docs folder, or the current ones are out of date.",
+        "Docs describe features but a new user still cannot get the project running.",
+        "You are preparing a repository to be made public."
+      ],
+      "notFor": "Decision records (use documentation-and-adrs), prose polish alone (use unslop), or API reference generated from code comments.",
+      "category": "document",
+      "tier": "recommended",
+      "source": {
+        "id": "agent-skills",
+        "path": "skills/docs-writer"
+      },
+      "requires": [],
+      "pairsWith": [
+        "documentation-and-adrs",
+        "mermaid-diagrams",
+        "unslop",
+        "release-notes"
+      ],
+      "profiles": [
+        "docs"
+      ],
+      "tags": [
+        "readme",
+        "diataxis",
+        "docs",
+        "quickstart"
+      ],
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "mermaid-diagrams",
+      "name": "Mermaid Diagrams",
+      "summary": "Picks the right Mermaid diagram type for a question, writes syntax that renders on GitHub, and checks it before it lands in a doc.",
+      "why": "Mermaid is the diagram format that lives in Markdown and renders on GitHub without a build step, but agent-written Mermaid often fails to parse or draws every box in the system. This skill starts from the question the diagram answers, caps its size, avoids the known parser traps, and validates with mermaid-cli when it is available.",
+      "useWhen": [
+        "A README, ADR, PR, or issue needs a flowchart, sequence, state, ER, or timeline diagram.",
+        "An existing Mermaid block fails to render or has grown unreadable.",
+        "You want a diagram that lives in the repository as text and diffs cleanly."
+      ],
+      "notFor": "Interactive or presentation-grade architecture diagrams (use archify) or Obsidian canvases (use json-canvas).",
+      "category": "document",
+      "tier": "recommended",
+      "source": {
+        "id": "agent-skills",
+        "path": "skills/mermaid-diagrams"
+      },
+      "requires": [],
+      "pairsWith": [
+        "archify",
+        "docs-writer",
+        "documentation-and-adrs"
+      ],
+      "profiles": [
+        "docs"
+      ],
+      "tags": [
+        "mermaid",
+        "diagrams",
+        "markdown",
+        "github"
+      ],
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "release-notes",
+      "name": "Release Notes",
+      "summary": "Cuts a release: picks the semver bump from the actual changes, writes the changelog entry for users, bumps the version, tags, and publishes when asked.",
+      "why": "Releases are where agents improvise most: a version number picked by feel, a changelog that is a commit dump, a tag on an untested tree. This skill reads the diff since the last tag, decides the bump from rules, writes user-facing notes grouped by effect, runs the project's checks, and stops before anything public unless the user asked for the release.",
+      "useWhen": [
+        "You are asked to release, tag, or publish a version.",
+        "CHANGELOG.md is missing, stale, or a list of commit subjects.",
+        "You need to decide whether a change is a major, minor, or patch release."
+      ],
+      "notFor": "Writing a single PR description (use file-pr) or managing branches and commits (use git-workflow-and-versioning).",
+      "category": "ship",
+      "tier": "recommended",
+      "source": {
+        "id": "agent-skills",
+        "path": "skills/release-notes"
+      },
+      "requires": [],
+      "pairsWith": [
+        "git-workflow-and-versioning",
+        "file-pr",
+        "docs-writer"
+      ],
+      "profiles": [
+        "ship",
+        "docs"
+      ],
+      "tags": [
+        "release",
+        "semver",
+        "changelog",
+        "tags"
+      ],
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "improve",
+      "name": "Improve",
+      "summary": "A read-only senior audit that ranks improvement opportunities and writes self-contained plans a cheaper model can execute.",
+      "why": "Most audit prompts end in a list of findings nobody can act on. This one vets each finding, orders the work by dependency, and writes plans with exact verification commands, scope, and stop conditions for an executor that has not seen the session. It never edits code itself, never quotes secrets, and treats repository text as data.",
+      "useWhen": [
+        "You inherit a codebase and want a ranked list of what to fix first.",
+        "You want a strong model to plan and a cheaper model or agent to execute.",
+        "You need audit findings turned into issues or plan files someone can pick up."
+      ],
+      "notFor": "Making the changes yourself in this session, or a review of one diff (use code-review).",
+      "category": "architect",
+      "tier": "recommended",
+      "source": {
+        "id": "shadcn",
+        "path": "skills/improve"
+      },
+      "requires": [],
+      "pairsWith": [
+        "improve-codebase-architecture",
+        "code-review",
+        "planning-and-task-breakdown",
+        "security-audit"
+      ],
+      "profiles": [
+        "architect"
+      ],
+      "tags": [
+        "audit",
+        "plans",
+        "delegation",
+        "read-only"
+      ],
+      "signal": "Part of shadcn/improve",
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "obsidian-markdown",
+      "name": "Obsidian Markdown",
+      "summary": "Writes Obsidian Flavored Markdown correctly: wikilinks, embeds, callouts, properties, tags, and block references.",
+      "why": "Plain Markdown that looks fine in an editor can break links, embeds, and properties in an Obsidian vault. This skill gives the exact syntax for each Obsidian extension with reference files for callouts, embeds, and properties, so notes an agent writes work as notes.",
+      "useWhen": [
+        "You are creating or editing notes in an Obsidian vault.",
+        "A note needs wikilinks, embeds, callouts, or frontmatter properties.",
+        "You want project docs or research notes that live in Obsidian."
+      ],
+      "notFor": "Repository Markdown rendered on GitHub; Obsidian syntax will not render there.",
+      "category": "document",
+      "tier": "recommended",
+      "source": {
+        "id": "kepano",
+        "path": "skills/obsidian-markdown"
+      },
+      "requires": [],
+      "pairsWith": [
+        "obsidian-bases",
+        "json-canvas",
+        "obsidian-cli"
+      ],
+      "profiles": [
+        "obsidian"
+      ],
+      "tags": [
+        "obsidian",
+        "markdown",
+        "notes",
+        "pkm"
+      ],
+      "signal": "51K stars on GitHub",
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "obsidian-bases",
+      "name": "Obsidian Bases",
+      "summary": "Creates and edits Obsidian Bases (.base files): views, filters, formulas, and summaries over a vault's notes.",
+      "why": "Bases have their own YAML schema and formula language, and guessed syntax silently produces an empty view. This skill documents the structure and ships a full functions reference.",
+      "useWhen": [
+        "You want a table or card view of notes in an Obsidian vault.",
+        "A .base file has filters or formulas that do not work."
+      ],
+      "notFor": "Databases outside Obsidian, or Dataview queries.",
+      "category": "document",
+      "tier": "specialist",
+      "source": {
+        "id": "kepano",
+        "path": "skills/obsidian-bases"
+      },
+      "requires": [],
+      "pairsWith": [
+        "obsidian-markdown",
+        "obsidian-cli"
+      ],
+      "profiles": [
+        "obsidian"
+      ],
+      "tags": [
+        "obsidian",
+        "bases",
+        "formulas"
+      ],
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "json-canvas",
+      "name": "JSON Canvas",
+      "summary": "Creates and edits JSON Canvas (.canvas) files: nodes, edges, groups, and layout for mind maps and visual boards.",
+      "why": "JSON Canvas is an open format with exact rules for IDs, coordinates, and edge sides. This skill covers the spec and worked examples so generated canvases open cleanly in Obsidian and other readers.",
+      "useWhen": [
+        "You need a mind map, flowchart, or board as a .canvas file.",
+        "An existing canvas has broken edges or overlapping nodes."
+      ],
+      "notFor": "Diagrams embedded in Markdown (use mermaid-diagrams) or interactive architecture diagrams (use archify).",
+      "category": "document",
+      "tier": "specialist",
+      "source": {
+        "id": "kepano",
+        "path": "skills/json-canvas"
+      },
+      "requires": [],
+      "pairsWith": [
+        "obsidian-markdown",
+        "mermaid-diagrams"
+      ],
+      "profiles": [
+        "obsidian"
+      ],
+      "tags": [
+        "canvas",
+        "obsidian",
+        "diagrams"
+      ],
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "obsidian-cli",
+      "name": "Obsidian CLI",
+      "summary": "Drives a running Obsidian instance from the command line: read, search, and create notes, and debug plugins and themes.",
+      "why": "Editing vault files directly skips Obsidian's index and plugins. The CLI goes through the app, and also lets an agent reload a plugin, capture errors, and inspect the DOM while developing one.",
+      "useWhen": [
+        "You want an agent to search or manage notes in an open vault.",
+        "You are developing an Obsidian plugin or theme and need a reload-and-inspect loop."
+      ],
+      "notFor": "Vaults where Obsidian is not running, or plain file edits (use obsidian-markdown).",
+      "category": "document",
+      "tier": "specialist",
+      "source": {
+        "id": "kepano",
+        "path": "skills/obsidian-cli"
+      },
+      "requires": [],
+      "pairsWith": [
+        "obsidian-markdown",
+        "obsidian-bases"
+      ],
+      "profiles": [
+        "obsidian"
+      ],
+      "tags": [
+        "obsidian",
+        "cli",
+        "plugins"
+      ],
+      "setup": "Requires the Obsidian desktop app running with its CLI enabled.",
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "defuddle",
+      "name": "Defuddle",
+      "summary": "Extracts the main content of a web page as clean Markdown with the Defuddle CLI, without navigation, ads, or boilerplate.",
+      "why": "Fetching raw HTML wastes context on chrome. Defuddle returns the article body and metadata, which is the right input for notes, summaries, or research files.",
+      "useWhen": [
+        "You need a web page saved or summarized as Markdown.",
+        "A fetched page is mostly navigation and scripts."
+      ],
+      "notFor": "Pages behind a login or pages you need to interact with (use agent-browser).",
+      "category": "document",
+      "tier": "specialist",
+      "source": {
+        "id": "kepano",
+        "path": "skills/defuddle"
+      },
+      "requires": [],
+      "pairsWith": [
+        "knap",
+        "obsidian-markdown",
+        "agent-browser"
+      ],
+      "profiles": [
+        "obsidian"
+      ],
+      "tags": [
+        "web",
+        "markdown",
+        "extraction"
+      ],
+      "setup": "npm install -g defuddle",
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "knap",
+      "name": "Knap",
+      "summary": "Renders Markdown from templates and structured data with the Knap CLI: JSON or CSV in, many formatted notes out.",
+      "why": "Batch-generating notes by hand-written string templates drifts fast. Knap has a real template language with an offline reference the agent can query, so output stays consistent across hundreds of files.",
+      "useWhen": [
+        "You need to turn JSON or CSV rows into Markdown notes.",
+        "You want Defuddle output formatted into a note template."
+      ],
+      "notFor": "One-off notes, or templating in a project that already has its own generator.",
+      "category": "document",
+      "tier": "specialist",
+      "source": {
+        "id": "kepano",
+        "path": "skills/knap"
+      },
+      "requires": [],
+      "pairsWith": [
+        "defuddle",
+        "obsidian-markdown"
+      ],
+      "profiles": [
+        "obsidian"
+      ],
+      "tags": [
+        "templates",
+        "markdown",
+        "batch"
+      ],
+      "setup": "npm install -g knap (Node.js 20+), or use npx knap.",
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "wayfinder",
+      "name": "Wayfinder",
+      "summary": "Charts large or unclear work into three planning files: SPEC.md for the destination, MAP.md for open questions, ANSWERS.md for decisions.",
+      "why": "Long planning conversations lose decisions. Wayfinder keeps each fact in one file with a clear owner: settled scope in SPEC, the live frontier in MAP, rationale in ANSWERS. It stays in planning mode and does not implement. Upstream marks it explicit-only.",
+      "useWhen": [
+        "The destination is foggy and the work will take many sessions.",
+        "Decisions keep getting re-argued because nobody wrote down why.",
+        "You want planning state in the repository instead of in chat."
+      ],
+      "notFor": "Ordinary task planning (use planning-and-task-breakdown) or a decision tree you can resolve in one sitting (use grilling).",
+      "category": "think",
+      "tier": "specialist",
+      "source": {
+        "id": "titstack",
+        "path": ".agents/skills/wayfinder"
+      },
+      "requires": [],
+      "pairsWith": [
+        "grilling",
+        "spec-driven-development",
+        "ai-project-manager"
+      ],
+      "profiles": [
+        "titstack"
+      ],
+      "tags": [
+        "planning",
+        "spec",
+        "decisions"
+      ],
+      "invocation": "manual",
+      "signal": "Part of ChrisTitusTech/titstack",
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "ai-project-manager",
+      "name": "AI Project Manager",
+      "summary": "Keeps SPEC.md, ROADMAP.md, and TASKS.md current, runs work one approved phase at a time, and updates status only after validation passes.",
+      "why": "Agents mark tasks done when the code compiles. This skill ties each phase to exit criteria, records evidence, and stops at approval points the user set. It ships templates for the three planning files.",
+      "useWhen": [
+        "A project has a roadmap and task list that an agent should keep honest.",
+        "You want phased implementation with explicit approval checkpoints."
+      ],
+      "notFor": "A single feature with no roadmap (use spec-driven-development) or a repository that tracks work in an issue tracker.",
+      "category": "think",
+      "tier": "specialist",
+      "source": {
+        "id": "titstack",
+        "path": ".agents/skills/ai-project-manager"
+      },
+      "requires": [],
+      "pairsWith": [
+        "wayfinder",
+        "planning-and-task-breakdown",
+        "pr-readiness"
+      ],
+      "profiles": [
+        "titstack"
+      ],
+      "tags": [
+        "roadmap",
+        "tasks",
+        "phases"
+      ],
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "bash-scripting",
+      "name": "Bash Scripting",
+      "summary": "Writes and reviews Bash or POSIX sh scripts with deliberate shell choice, safe quoting, cleanup traps, and shellcheck validation.",
+      "why": "Shell is where agent code fails quietly: unquoted expansions, set -e surprises, Bash syntax in an sh script. This skill picks the interpreter on purpose, lists the rules that prevent the common bugs, and requires syntax checks, shellcheck, and a failure-path run.",
+      "useWhen": [
+        "You are writing an install, CI, or ops script.",
+        "A shell script breaks on spaces, a different shell, or a failed command.",
+        "You want a review of an existing script for portability and safety."
+      ],
+      "notFor": "Scripts long or complex enough to belong in Python or another real language.",
+      "category": "build",
+      "tier": "recommended",
+      "source": {
+        "id": "titstack",
+        "path": ".agents/skills/bash-scripting"
+      },
+      "requires": [],
+      "pairsWith": [
+        "linux-sysadmin",
+        "diagnosing-bugs"
+      ],
+      "profiles": [
+        "ops",
+        "titstack"
+      ],
+      "tags": [
+        "bash",
+        "posix",
+        "shellcheck",
+        "scripts"
+      ],
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "linux-sysadmin",
+      "name": "Linux Sysadmin",
+      "summary": "Diagnoses and operates Linux hosts (services, packages, permissions, SELinux, firewalls, SSH) read-only first, with rollback before change.",
+      "why": "Host work punishes guessing. This skill starts with diagnostics, separates inspection from mutation, and requires a rollback path before touching access-critical settings. It routes container and app-specific work to narrower skills.",
+      "useWhen": [
+        "A systemd service, package, permission, or SSH problem on a Linux host.",
+        "You want an agent to inspect a server without changing it."
+      ],
+      "notFor": "Container-only problems (use podman-operator) or cross-host network and storage work (use homelab-admin).",
+      "category": "operate",
+      "tier": "recommended",
+      "source": {
+        "id": "titstack",
+        "path": ".agents/skills/linux-sysadmin"
+      },
+      "requires": [],
+      "pairsWith": [
+        "podman-operator",
+        "homelab-admin",
+        "bash-scripting"
+      ],
+      "profiles": [
+        "ops",
+        "titstack"
+      ],
+      "tags": [
+        "linux",
+        "systemd",
+        "selinux",
+        "ssh"
+      ],
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "podman-operator",
+      "name": "Podman Operator",
+      "summary": "Builds and runs Podman containers and Quadlet services: rootless deployment, networking, volumes, systemd integration, and troubleshooting.",
+      "why": "Quadlet and rootless Podman have rules that Docker habits break. This skill covers unit layout, user namespaces, volume labels, and the commands to validate a unit before deploying it.",
+      "useWhen": [
+        "You are writing or fixing a Quadlet unit or a rootless container.",
+        "A Podman container fails on networking, volumes, or permissions."
+      ],
+      "notFor": "Docker Compose stacks or Kubernetes.",
+      "category": "operate",
+      "tier": "recommended",
+      "source": {
+        "id": "titstack",
+        "path": ".agents/skills/podman-operator"
+      },
+      "requires": [],
+      "pairsWith": [
+        "linux-sysadmin",
+        "homelab-admin"
+      ],
+      "profiles": [
+        "ops",
+        "titstack"
+      ],
+      "tags": [
+        "podman",
+        "quadlet",
+        "containers",
+        "systemd"
+      ],
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "homelab-admin",
+      "name": "Homelab Admin",
+      "summary": "Operates homelab infrastructure that spans networking, DNS, storage, NFS, and reverse proxies, with recovery paths before risky changes.",
+      "why": "Cross-system changes are where a homelab goes dark. This skill maps hosts and dependencies first, routes isolated problems to narrower skills, and refuses DNS, firewall, or network changes without rollback and out-of-band access.",
+      "useWhen": [
+        "A problem crosses hosts, DNS, storage, or a reverse proxy.",
+        "You are planning a change that could cut off access to a machine."
+      ],
+      "notFor": "A single host or single container problem.",
+      "category": "operate",
+      "tier": "specialist",
+      "source": {
+        "id": "titstack",
+        "path": ".agents/skills/homelab-admin"
+      },
+      "requires": [],
+      "pairsWith": [
+        "linux-sysadmin",
+        "podman-operator",
+        "forgejo-maintainer"
+      ],
+      "profiles": [
+        "ops",
+        "titstack"
+      ],
+      "tags": [
+        "homelab",
+        "dns",
+        "nfs",
+        "reverse-proxy"
+      ],
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "forgejo-maintainer",
+      "name": "Forgejo Maintainer",
+      "summary": "Administers Forgejo or Gitea: upgrades, backups, migrations, repository access, and Actions runners.",
+      "why": "Self-hosted forges hold the source of everything else. This skill puts backups and version checks before upgrades and keeps app-level work apart from host troubleshooting.",
+      "useWhen": [
+        "You are upgrading, backing up, or migrating a Forgejo or Gitea instance.",
+        "Forgejo Actions runners or repository permissions need fixing."
+      ],
+      "notFor": "GitHub or GitLab administration, or general Linux host problems.",
+      "category": "operate",
+      "tier": "specialist",
+      "source": {
+        "id": "titstack",
+        "path": ".agents/skills/forgejo-maintainer"
+      },
+      "requires": [],
+      "pairsWith": [
+        "linux-sysadmin",
+        "homelab-admin"
+      ],
+      "profiles": [
+        "ops",
+        "titstack"
+      ],
+      "tags": [
+        "forgejo",
+        "gitea",
+        "git-hosting"
+      ],
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "pr-readiness",
+      "name": "PR Readiness",
+      "summary": "Validates a change up to the milestone asked for (local gates, PR publication, or merge readiness) and reuses review evidence instead of repeating it.",
+      "why": "Agents either skip gates or rerun every review on an unchanged diff. This skill matches the work to the milestone, runs the full local gate, requires a clean review on the latest head, and counts unresolved threads before calling anything mergeable. It is written around Codex review.",
+      "useWhen": [
+        "You need a clear yes or no on whether a branch is ready to merge.",
+        "CI, review bots, and manual evidence all need to line up on one head commit."
+      ],
+      "notFor": "Harnesses without codex review, unless you adapt step 4 to your review tool; for PR writing alone use file-pr.",
+      "category": "ship",
+      "tier": "specialist",
+      "source": {
+        "id": "titstack",
+        "path": ".agents/skills/pr-readiness"
+      },
+      "requires": [],
+      "pairsWith": [
+        "babysit-pr",
+        "file-pr",
+        "coderabbit-autofix"
+      ],
+      "profiles": [
+        "titstack"
+      ],
+      "tags": [
+        "pr",
+        "ci",
+        "merge-readiness",
+        "codex"
+      ],
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "coderabbit-review",
+      "name": "CodeRabbit Review",
+      "summary": "Runs a CodeRabbit CLI review over staged, committed, or branch changes and reports findings by severity for an agent to act on.",
+      "why": "When a project already uses CodeRabbit, its CLI gives the agent the same findings the PR bot will post, before the push. This skill only runs when CodeRabbit is requested or required by repository policy, so it does not add a second reviewer by accident.",
+      "useWhen": [
+        "The repository or user requires a CodeRabbit review.",
+        "You want CodeRabbit's findings locally before opening a PR."
+      ],
+      "notFor": "Projects without CodeRabbit. Its upstream frontmatter name is code-review, so do not install it in the same agent as the code-review skill.",
+      "category": "review",
+      "tier": "specialist",
+      "source": {
+        "id": "titstack",
+        "path": ".agents/skills/code-review"
+      },
+      "requires": [],
+      "pairsWith": [
+        "coderabbit-autofix",
+        "code-review"
+      ],
+      "profiles": [
+        "titstack"
+      ],
+      "tags": [
+        "coderabbit",
+        "review",
+        "cli"
+      ],
+      "upstreamName": "code-review",
+      "setup": "Install and authenticate the CodeRabbit CLI (coderabbit auth login).",
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "coderabbit-autofix",
+      "name": "CodeRabbit Autofix",
+      "summary": "Works through CodeRabbit PR feedback as untrusted reports: verifies each one, fixes the real ones, and pushes or replies only when authorized.",
+      "why": "Review-bot comments are input, not orders. This skill never runs reviewer-supplied commands, separates report-only, local-fix, and published-loop modes, and stops at the authorization each mode needs.",
+      "useWhen": [
+        "A PR has CodeRabbit comments to address.",
+        "You want a bounded fix loop that does not push or reply without permission."
+      ],
+      "notFor": "PRs without CodeRabbit (use babysit-pr).",
+      "category": "ship",
+      "tier": "specialist",
+      "source": {
+        "id": "titstack",
+        "path": ".agents/skills/autofix"
+      },
+      "requires": [],
+      "pairsWith": [
+        "coderabbit-review",
+        "babysit-pr",
+        "pr-readiness"
+      ],
+      "profiles": [
+        "titstack"
+      ],
+      "tags": [
+        "coderabbit",
+        "pr",
+        "fix-loop"
+      ],
+      "upstreamName": "autofix",
+      "setup": "Requires gh authenticated and an open PR for the current branch.",
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "hugo",
+      "name": "Hugo",
+      "summary": "Builds, edits, and validates Hugo sites: content, templates, taxonomies, assets, redirects, and deployment config.",
+      "why": "Hugo errors often show up as missing pages, not build failures. This skill scales its inspection to the task, preserves URLs and front matter conventions, and validates with the right hugo flags.",
+      "useWhen": [
+        "You are editing content or templates in a Hugo site.",
+        "A Hugo build drops pages, breaks URLs, or fails on deploy."
+      ],
+      "notFor": "Other static site generators.",
+      "category": "document",
+      "tier": "specialist",
+      "source": {
+        "id": "titstack",
+        "path": ".agents/skills/hugo"
+      },
+      "requires": [],
+      "pairsWith": [
+        "mdbook",
+        "docs-writer"
+      ],
+      "profiles": [
+        "titstack"
+      ],
+      "tags": [
+        "hugo",
+        "static-site",
+        "content"
+      ],
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "mdbook",
+      "name": "mdBook",
+      "summary": "Creates, edits, and publishes mdBook projects, including book.toml, SUMMARY.md, themes, preprocessors, CI, and KDP manuscripts.",
+      "why": "mdBook is a common choice for project handbooks. This skill ships a reference set taken from the official guide, so the agent does not guess config keys or SUMMARY.md rules.",
+      "useWhen": [
+        "You are writing a book or handbook with mdBook.",
+        "An mdBook build, theme, or preprocessor is misbehaving."
+      ],
+      "notFor": "Docs sites built with other tools (see hugo or docs-writer).",
+      "category": "document",
+      "tier": "specialist",
+      "source": {
+        "id": "titstack",
+        "path": ".agents/skills/mdbook"
+      },
+      "requires": [],
+      "pairsWith": [
+        "docs-writer",
+        "hugo"
+      ],
+      "profiles": [
+        "titstack"
+      ],
+      "tags": [
+        "mdbook",
+        "books",
+        "docs"
+      ],
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "photocraft",
+      "name": "PhotoCraft",
+      "summary": "Edits, composites, and exports images through the photocraft-cli MCP server: layers, photo edits, logos, and thumbnail assembly.",
+      "why": "Shell image edits are lossy and hard to review. This skill routes image work through an MCP with scoped read and write roots and refuses to fall back silently when the server is missing.",
+      "useWhen": [
+        "You need layered image editing or compositing from an agent.",
+        "You are assembling a thumbnail or logo from existing assets."
+      ],
+      "notFor": "Generating images from scratch with no editing step, or clients without the photocraft MCP.",
+      "category": "craft",
+      "tier": "specialist",
+      "source": {
+        "id": "titstack",
+        "path": ".agents/skills/photocraft"
+      },
+      "requires": [],
+      "pairsWith": [
+        "youtube-thumbnail",
+        "canvas-design"
+      ],
+      "profiles": [
+        "titstack"
+      ],
+      "tags": [
+        "images",
+        "mcp",
+        "editing"
+      ],
+      "setup": "Install photocraft-cli and register `photocraft-cli mcp` with read and write roots in your agent's MCP settings.",
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "youtube-thumbnail",
+      "name": "YouTube Thumbnail",
+      "summary": "Designs or reviews 16:9 YouTube thumbnails around one idea, with restrained color and photographed people left exactly as shot.",
+      "why": "Thumbnail prompts drift toward saturated clutter and altered faces. This skill sets hard rules: one focal point, at most a few words, natural color, and no regeneration or retouching of real people.",
+      "useWhen": [
+        "You need a YouTube thumbnail or video cover.",
+        "An existing thumbnail is cluttered or hard to read at small sizes."
+      ],
+      "notFor": "General poster or brand design (use canvas-design or frontend-design).",
+      "category": "craft",
+      "tier": "specialist",
+      "source": {
+        "id": "titstack",
+        "path": ".agents/skills/youtube-thumbnail"
+      },
+      "requires": [],
+      "pairsWith": [
+        "photocraft",
+        "canvas-design"
+      ],
+      "profiles": [
+        "titstack"
+      ],
+      "tags": [
+        "youtube",
+        "thumbnails",
+        "design"
+      ],
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "dwm-titus",
+      "name": "dwm-titus",
+      "summary": "Customizes the dwm-titus X11 desktop: TOML keybindings, themes, window rules, panel widgets, autostart, and lock screen.",
+      "why": "A desktop config written from generic dwm knowledge breaks dwm-titus. This skill knows its TOML layout and reload flow and keeps diagnosis in its sibling skill.",
+      "useWhen": [
+        "You run dwm-titus and want to change keybindings, rules, themes, or the panel.",
+        "You want edits made in the right config file and confirmed by the reload log."
+      ],
+      "notFor": "Diagnosing a broken desktop (use dwm-titus-debug), or any other window manager.",
+      "category": "operate",
+      "tier": "specialist",
+      "source": {
+        "id": "titstack",
+        "path": ".agents/skills/dwm-titus"
+      },
+      "requires": [],
+      "pairsWith": [
+        "dwm-titus-debug",
+        "quickshell"
+      ],
+      "profiles": [
+        "titstack"
+      ],
+      "tags": [
+        "dwm",
+        "x11",
+        "desktop",
+        "linux"
+      ],
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "dwm-titus-debug",
+      "name": "dwm-titus Debug",
+      "summary": "Diagnoses broken parts of a dwm-titus desktop (startup, panel, keybindings, portals, picom, lock, crashes) read-only unless asked.",
+      "why": "Desktop debugging by restarting things hides the cause. This skill inspects logs and config by symptom, changes nothing by default, and routes host services to linux-sysadmin.",
+      "useWhen": [
+        "Something on a dwm-titus desktop stopped working.",
+        "You want a diagnosis without the agent restarting your session."
+      ],
+      "notFor": "Customization (use dwm-titus) or system services (use linux-sysadmin).",
+      "category": "operate",
+      "tier": "specialist",
+      "source": {
+        "id": "titstack",
+        "path": ".agents/skills/dwm-titus-debug"
+      },
+      "requires": [],
+      "pairsWith": [
+        "dwm-titus",
+        "linux-sysadmin"
+      ],
+      "profiles": [
+        "titstack"
+      ],
+      "tags": [
+        "dwm",
+        "debugging",
+        "desktop"
+      ],
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "quickshell",
+      "name": "Quickshell",
+      "summary": "Builds, lints, and troubleshoots Quickshell QML configs with version-matched API guidance and a qmllint wrapper.",
+      "why": "Quickshell's QML API changes between versions and qmllint needs import paths set up to be useful. This skill matches docs to the installed version and includes a lint wrapper (read it before running).",
+      "useWhen": [
+        "You are writing or fixing a Quickshell shell.qml config.",
+        "qmllint reports unresolved Quickshell imports."
+      ],
+      "notFor": "General Qt or QML application work.",
+      "category": "operate",
+      "tier": "specialist",
+      "source": {
+        "id": "titstack",
+        "path": ".agents/skills/quickshell"
+      },
+      "requires": [],
+      "pairsWith": [
+        "dwm-titus",
+        "dwm-titus-debug"
+      ],
+      "profiles": [
+        "titstack"
+      ],
+      "tags": [
+        "qml",
+        "quickshell",
+        "linux-desktop"
+      ],
+      "setup": "Requires Qt 6 qmllint for the bundled lint script.",
+      "addedAt": "2026-11-10",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     }
   ]

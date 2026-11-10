@@ -2,11 +2,13 @@ export type Tier = "core" | "recommended" | "specialist" | "reference";
 export type SkillStatus = "active" | "watch" | "deprecated" | "archived";
 export type CategoryId =
   | "think"
+  | "architect"
   | "build"
   | "review"
   | "craft"
-  | "communicate"
+  | "document"
   | "ship"
+  | "operate"
   | "systems"
   | "meta";
 
@@ -26,6 +28,8 @@ export interface Source {
   defaultBranch: string;
   whyTrust: string;
   homepage: string;
+  /** True for skills written in this repository (skills/<id>/). Never refreshed from upstream. */
+  local?: boolean;
 }
 
 export interface SkillEntry {
@@ -122,12 +126,36 @@ export interface CatalogStats {
   safety: { low: number; review: number; high: number };
 }
 
+export interface Route {
+  need: string;
+  skills: string[];
+  keywords: string[];
+}
+
+export interface ExternalPlugin {
+  id: string;
+  name: string;
+  repo: string;
+  url: string;
+  license: string;
+  commit: string;
+  summary: string;
+  why: string;
+  useWhen: string[];
+  notFor: string;
+  skills: string[];
+  pairsWith: string[];
+  install: Record<string, string>;
+}
+
 export interface Catalog {
   generatedAt: string;
   stats: CatalogStats;
   categories: Category[];
   profiles: Profile[];
   sources: Source[];
+  routes: Route[];
+  plugins: ExternalPlugin[];
   skills: CatalogSkill[];
 }
 
@@ -136,5 +164,7 @@ export interface Registry {
   sources: Source[];
   categories: Category[];
   profiles: Profile[];
+  routes: Route[];
+  plugins: ExternalPlugin[];
   root: string;
 }

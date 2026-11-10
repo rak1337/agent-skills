@@ -15,8 +15,9 @@ import {
 } from "../lib/install.js";
 import { AGENTS } from "../lib/targets.js";
 import { runRefresh } from "../lib/refresh.js";
+import { recommend } from "../lib/recommend.js";
 
-const VERSION = "0.1.0";
+const VERSION = (JSON.parse(readFileSync(join(ROOT, "package.json"), "utf8")) as { version: string }).version;
 
 function ensureCatalog(): Catalog {
   const path = join(GENERATED_DIR, "catalog.json");
@@ -83,7 +84,7 @@ function printSkill(skill: CatalogSkill): void {
 const program = new Command();
 program
   .name("agent-skills")
-  .description("agent-skills: skills and a workflow for coding agents.")
+  .description("agent-skills: a skill hub for coding agents.")
   .version(VERSION);
 
 program
@@ -147,6 +148,44 @@ program
       return;
     }
     printSkill(skill);
+  });
+
+program
+  .command("recommend")
+  .description("Shortlist skills for a goal or stack by keyword. The skill-hub skill makes the final pick.")
+  .argument("<text...>", "Goal, stack, or requirement, e.g. \"next.js app with stripe\".")
+  .option("-l, --limit <n>", "How many to show.", "10")
+  .option("--json", "Print JSON.")
+  .action((words: string[], options) => {
+    const catalog = ensureCatalog();
+    const results = recommend(catalog, words.join(" "), Number(options.limit) || 10);
+    if (options.json) {
+      console.log(
+        JSON.stringify(
+          results.map((entry) => ({ id: entry.skill.id, score: entry.score, reasons: entry.reasons })),
+          null,
+          2,
+        ),
+      );
+      return;
+    }
+    if (!results.length) {
+      console.log("No matches. Try naming the stack or the job, or read INDEX.md.");
+      return;
+    }
+    console.log(
+      table(
+        ["SKILL", "TIER", "SCORE", "WHY"],
+        results.map((entry) => [
+          entry.skill.id,
+          entry.skill.tier,
+          entry.score.toFixed(1),
+          entry.reasons.slice(0, 2).join("; "),
+        ]),
+      ),
+    );
+    console.log("");
+    console.log(pc.dim(`Install: ./bin/agent-skills install ${results.slice(0, 3).map((entry) => entry.skill.id).join(" ")} --project .`));
   });
 
 program

@@ -18,6 +18,9 @@ agent-skills vendors the skill folders listed below. Each folder retains its ups
 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | MIT | `c1c8a8c` |
 | [morluto/rea](https://github.com/morluto/rea) | MIT | `ff6d96b` |
 | [H190K/agent-skills-hub](https://github.com/H190K/agent-skills-hub) | MIT | `c7d7fd7` |
+| [ChrisTitusTech/titstack](https://github.com/ChrisTitusTech/titstack) | MIT | `bd3a1db` |
+| [shadcn/improve](https://github.com/shadcn/improve) | MIT | `cac56e1` |
+| [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) | MIT | `3ccff53` |
 
 ## Notes
 
@@ -25,4 +28,10 @@ agent-skills vendors the skill folders listed below. Each folder retains its ups
 - `anthropics/skills` ships a per-skill `LICENSE.txt` under Apache-2.0. A copy is included at `vendor/anthropic/LICENSE` and inside each vendored `anthropics/skills` skill.
 - `backnotprop/pstack` is a standalone mirror of `cursor/plugins/pstack`. It is pinned here for plain Agent Skills compatibility.
 - `morluto/rea` is used through its published MCP and skill; review the `morluto/rea` disclaimer before inspecting software you do not own or have authorization to examine.
+- `shadcn/improve` ships its license as `LICENSE.md`; the same text is at `vendor/shadcn/LICENSE`.
+- `ChrisTitusTech/titstack` folders `code-review` and `autofix` are vendored as `coderabbit-review`
+  and `coderabbit-autofix`. Their contents are unchanged.
+- `google/elephant-goldfish-model` (Apache-2.0) is referenced as an external plugin and is not
+  vendored.
+- Skills under `skills/` are written in this repository and are Apache-2.0.
 - No upstream material is relicensed by agent-skills. The Apache-2.0 license at the repository root covers only agent-skills' own code and metadata.

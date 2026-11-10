@@ -32,6 +32,22 @@ describe("selection", () => {
 });
 
 describe("install", () => {
+  it("symlinks a local skill from skills/", () => {
+    const root = project();
+    install({
+      skills: ["skill-hub"],
+      profile: "default",
+      agent: "claude-code",
+      global: false,
+      project: root,
+      copy: false,
+      force: false,
+      dryRun: false,
+    });
+    const link = join(root, ".claude", "skills", "skill-hub");
+    expect(readFileSync(join(link, "SKILL.md"), "utf8")).toContain("name: skill-hub");
+  });
+
   it("symlinks a skill into a project and removes only managed paths", () => {
     const root = project();
     const result = install({

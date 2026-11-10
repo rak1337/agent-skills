@@ -9,8 +9,9 @@ tells an agent which skill to reach for, and when to stop.
 ./bin/agent-skills install --profile workflow --global
 ```
 
-The pack includes the 14 skills the loop uses. The workflow itself is a repo-local skill at
-`.agents/skills/agent-skills-workflow/SKILL.md` and is symlinked into `.claude/skills`.
+The pack includes the workflow skill and the 14 skills the loop uses. The workflow skill lives at
+`skills/agent-skills-workflow/SKILL.md` and is installed like any other skill. Before the loop, the
+agent runs `skill-hub` if the project has no recorded skill selection.
 
 ## The loop
 
@@ -32,7 +33,7 @@ Load the skill by name in any harness:
 
 ```text
 Use the agent-skills workflow for this task.
-Read .agents/skills/agent-skills-workflow/SKILL.md and follow it.
+Read skills/agent-skills-workflow/SKILL.md and follow it.
 Do not skip a phase without saying why.
 ```
 

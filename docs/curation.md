@@ -61,6 +61,11 @@ The catalog deliberately does not install whole frameworks by default.
 | H190K | OpenCode-native orchestration | Primary for background workers, parallel dispatch, and Trace MCP. |
 | `tt-a1i/archify` | Diagram compiler | Primary for diagrams. It is not a Mermaid theme. |
 | `agent-browser` | Browser automation | Primary for browser work. `webapp-testing` is not also installed. |
+| `ChrisTitusTech/titstack` | Codex-first ops, planning, and PR gates | Primary for Linux, Podman, homelab, Hugo, and mdBook. `wayfinder` and `ai-project-manager` are specialists beside `planning-and-task-breakdown`. CodeRabbit skills are renamed to avoid colliding with `code-review`. Desktop skills (`dwm-titus`, `quickshell`) stay in the `titstack` pack only. |
+| `shadcn/improve` | Read-only audit that writes executor plans | Complements `improve-codebase-architecture`: that one deepens modules interactively, this one ranks the whole backlog and hands it off. |
+| `kepano/obsidian-skills` | Obsidian formats and CLI | Primary for Obsidian. `json-canvas` is for canvases; Markdown diagrams use `mermaid-diagrams`. |
+| `google/elephant-goldfish-model` | Design-doc drafting and fresh-context review | External plugin. Its skills load reviewer prompts from the plugin root, so vendoring single folders breaks them. |
+| Written here (`skills/`) | Hub routing, docs, Mermaid, releases | Only where no upstream skill covers the job. `mermaid-diagrams` is for text diagrams in Markdown; `archify` stays primary for interactive diagrams. |
 
 When two skills solve the same job, keep one in the default and put the other in a named pack
 only if it adds a distinct decision. A second skill that says the same thing in more words is cost

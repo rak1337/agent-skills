@@ -1,5 +1,37 @@
 # Changelog
 
+## 1.1.0 — 2026-11-10
+
+The library is now a skill hub: projects point at it, and the agent picks what each one needs.
+
+### Added
+- `skill-hub`: reads the index, picks project skills, installs them at project scope, and records
+  the selection in the project's `AGENTS.md`. It is in the `default` pack.
+- `INDEX.md` and `index.json`, generated on every catalog build: a routing table by need, one row
+  per skill with its job and boundary, packs, plugins, and sources.
+- `agent-skills recommend "<goal and stack>"`: a keyword shortlist from the routing table and
+  skill metadata.
+- Skills written in this repository, under `skills/`: `skill-hub`, `docs-writer`,
+  `mermaid-diagrams`, `release-notes`, and `agent-skills-workflow` (moved from `.agents/skills`).
+- 17 skills from `ChrisTitusTech/titstack`, including `wayfinder`, `pr-readiness`, `bash-scripting`,
+  `linux-sysadmin`, `podman-operator`, `hugo`, and `mdbook`. CodeRabbit's `code-review` and
+  `autofix` are listed as `coderabbit-review` and `coderabbit-autofix` to avoid name collisions.
+- `improve` from `shadcn/improve`: a read-only audit that writes plans for other agents to execute.
+- 6 skills from `kepano/obsidian-skills`: Obsidian Markdown, Bases, JSON Canvas, the Obsidian CLI,
+  Defuddle, and Knap.
+- Google's Elephant-Goldfish Model, listed as an external plugin with install commands. Its skills
+  read files from the plugin root, so they are not vendored.
+- Packs: `docs`, `ops`, `obsidian`, and `titstack`.
+- A Plugins section on the Packs page.
+
+### Changed
+- Categories reorganized from 8 to 10. New: Architect and Operate. Communicate is now Document.
+  Diagrams, security audits, prototypes, and agent-workflow skills moved to the category of the
+  job they do.
+- Install commands in the UI use `./bin/agent-skills`.
+- The CLI reports the package version.
+
+
 ## 1.0.0 — 2026-10-27
 
 First stable release.

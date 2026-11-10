@@ -23,7 +23,7 @@ if (generated.stats?.total !== catalog.stats.total) {
 }
 
 for (const source of registry.sources) {
-  const license = join(VENDOR_DIR, source.id, "LICENSE");
+  const license = source.local ? join(ROOT, "LICENSE") : join(VENDOR_DIR, source.id, "LICENSE");
   if (!existsSync(license)) fail(`missing license for source ${source.id}`);
 }
 

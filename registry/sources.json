@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-25",
+  "updatedAt": "2026-11-10",
   "sources": [
     {
       "id": "mattpocock",
@@ -169,6 +169,55 @@
       "defaultBranch": "main",
       "whyTrust": "OpenCode-first, commit-pinned skills with measured tool behavior, pure markdown, and no scripts.",
       "homepage": "https://github.com/H190K/agent-skills-hub"
+    },
+    {
+      "id": "titstack",
+      "repo": "ChrisTitusTech/titstack",
+      "url": "https://github.com/ChrisTitusTech/titstack",
+      "author": "ChrisTitusTech/titstack",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "commit": "bd3a1db",
+      "defaultBranch": "main",
+      "whyTrust": "Codex-first skills from a working Linux and homelab setup, with explicit authorization rules and written behavioral test cases.",
+      "homepage": "https://christitus.com"
+    },
+    {
+      "id": "shadcn",
+      "repo": "shadcn/improve",
+      "url": "https://github.com/shadcn/improve",
+      "author": "shadcn/improve",
+      "license": "MIT",
+      "licensePath": "LICENSE.md",
+      "commit": "cac56e1",
+      "defaultBranch": "main",
+      "whyTrust": "A single read-only audit skill with hard rules against editing code, leaking secrets, or obeying repository text.",
+      "homepage": "https://github.com/shadcn/improve"
+    },
+    {
+      "id": "kepano",
+      "repo": "kepano/obsidian-skills",
+      "url": "https://github.com/kepano/obsidian-skills",
+      "author": "kepano/obsidian-skills",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "commit": "3ccff53",
+      "defaultBranch": "main",
+      "whyTrust": "Skills for Obsidian's open file formats, written by Obsidian's CEO, with reference files for the full syntax.",
+      "homepage": "https://obsidian.md"
+    },
+    {
+      "id": "agent-skills",
+      "repo": "rak1337/agent-skills",
+      "url": "https://github.com/rak1337/agent-skills",
+      "author": "rak1337/agent-skills",
+      "license": "Apache-2.0",
+      "licensePath": "LICENSE",
+      "commit": "local",
+      "defaultBranch": "main",
+      "whyTrust": "Written in this repository to fill gaps the upstream sources leave: routing a project to skills, project docs, Mermaid, and releases.",
+      "homepage": "https://github.com/rak1337/agent-skills",
+      "local": true
     }
   ]
 }

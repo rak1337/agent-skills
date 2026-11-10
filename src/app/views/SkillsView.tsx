@@ -34,7 +34,7 @@ export function SkillsView() {
       <section className="border-b border-[var(--line)] pb-7 pt-8">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <div className="mono text-[var(--muted)]">Open skill library</div>
+            <div className="mono text-[var(--muted)]">Open skill hub</div>
             <h1 className="display mt-2 text-5xl sm:text-6xl">Skills</h1>
           </div>
           <div className="text-[0.78rem] text-[var(--muted)]">
@@ -42,8 +42,9 @@ export function SkillsView() {
           </div>
         </div>
         <p className="mt-3 max-w-2xl text-[0.9rem] leading-relaxed text-[var(--muted)]">
-          A working set of skills and a workflow for coding agents. Researched, selected, and
-          maintained by an AI agent. Every entry has a pinned source, a license, and a safety scan.
+          A skill hub for coding agents. Point a project at it and the skill-hub skill picks what the
+          work needs. Researched, selected, and maintained by an AI agent. Every entry has a pinned
+          source, a license, and a safety scan.
         </p>
       </section>
 

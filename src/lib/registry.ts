@@ -5,6 +5,8 @@ import { parse as parseYaml } from "yaml";
 import type {
   Category,
   CategoryId,
+  ExternalPlugin,
+  Route,
   Profile,
   Registry,
   SkillEntry,
@@ -15,6 +17,9 @@ import type {
 export const ROOT = resolve(fileURLToPath(new URL("../..", import.meta.url)));
 export const REGISTRY_DIR = join(ROOT, "registry");
 export const VENDOR_DIR = join(ROOT, "vendor");
+export const SKILLS_DIR = join(ROOT, "skills");
+/** Skills written in this repository. They live in skills/<id>/, not vendor/. */
+export const LOCAL_SOURCE_ID = "agent-skills";
 export const GENERATED_DIR = join(ROOT, "src", "generated");
 
 const TIERS: Tier[] = ["core", "recommended", "specialist", "reference"];
@@ -51,6 +56,7 @@ export function readSkillFrontmatter(content: string): {
 }
 
 export function skillDir(sourceId: string, skillId: string): string {
+  if (sourceId === LOCAL_SOURCE_ID) return join(SKILLS_DIR, skillId);
   return join(VENDOR_DIR, sourceId, skillId);
 }
 
@@ -79,6 +85,8 @@ export function loadRegistry(): Registry {
     join(REGISTRY_DIR, "categories.json"),
   );
   const profilesJson = readJson<{ profiles: Profile[] }>(join(REGISTRY_DIR, "profiles.json"));
+  const routes = readJson<{ routes: Route[] }>(join(REGISTRY_DIR, "routes.json")).routes;
+  const plugins = readJson<{ plugins: ExternalPlugin[] }>(join(REGISTRY_DIR, "plugins.json")).plugins;
 
   const errors: string[] = [];
   const warnings: string[] = [];
@@ -203,13 +211,29 @@ export function loadRegistry(): Registry {
     }
   }
 
+  for (const route of routes) {
+    if (!route.need || route.skills.length === 0) errors.push(`route "${route.need}": needs skills`);
+    for (const id of route.skills) {
+      if (!skillIds.has(id)) errors.push(`route "${route.need}": unknown skill ${id}`);
+    }
+  }
+  for (const plugin of plugins) {
+    if (skillIds.has(plugin.id)) errors.push(`plugin ${plugin.id}: id collides with a skill`);
+    for (const key of ["repo", "url", "license", "commit"] as const) {
+      if (!plugin[key]) errors.push(`plugin ${plugin.id}: missing ${key}`);
+    }
+    for (const pair of plugin.pairsWith) {
+      if (!skillIds.has(pair)) errors.push(`plugin ${plugin.id}: pairsWith unknown skill ${pair}`);
+    }
+  }
+
   for (const warning of warnings) console.warn(`warn  ${warning}`);
   if (errors.length) {
     const message = errors.map((error) => `error ${error}`).join("\n");
     throw new Error(`Registry validation failed:\n${message}`);
   }
 
-  return { skills, sources, categories, profiles, root: ROOT };
+  return { skills, sources, categories, profiles, routes, plugins, root: ROOT };
 }
 
 export function categoryMap(categories: Category[]): Map<CategoryId, Category> {

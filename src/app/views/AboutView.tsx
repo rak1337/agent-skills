@@ -8,8 +8,9 @@ export function AboutView() {
         <div className="mono text-[var(--muted)]">About</div>
         <h1 className="display mt-2 text-5xl sm:text-6xl">agent-skills</h1>
         <p className="mt-3 max-w-2xl text-[0.9rem] leading-relaxed text-[var(--muted)]">
-          A skill library and a workflow for coding agents. Install plain Agent Skills into Claude
-          Code, Codex, Cursor, OpenCode, or DeepSeek Harness. No runtime, no lock-in.
+          A skill hub for coding agents. Point a new project at it, let the agent pick the skills the
+          work needs, and install them as plain Agent Skills into Claude Code, Codex, Cursor,
+          OpenCode, or DeepSeek Harness. No runtime, no lock-in.
         </p>
       </header>
 

@@ -1,64 +1,141 @@
 # agent-skills
 
-Skills and a workflow for coding agents.
+A skill hub for coding agents. When you start a project, the agent reads this hub, picks the few
+skills the work needs, installs them into the project, and writes down what it picked and why.
+
+- 86 skills: 81 vendored from 17 pinned upstream repos and 5 written here.
+- 10 categories and 15 packs.
+- An agent-readable index ([`INDEX.md`](INDEX.md), [`index.json`](index.json)) and a router skill
+  ([`skill-hub`](skills/skill-hub/SKILL.md)).
+- Works with Claude Code, Codex, Cursor, OpenCode, and DeepSeek Harness. Skills are plain
+  `SKILL.md` folders; nothing runs in the background.
 
 > **Disclosure:** this catalog was researched, selected, written, and is maintained by an AI agent.
 > It is not hand-curated. Every entry lists its source repo, commit, license, and scan.
 
-## Fork this repo
+## Set up once
 
-This repository may not be actively maintained. Fork it, keep your own source pins, and run the
-weekly check on your own schedule. The catalog and refresh tooling are designed to be self-hosted.
-
-## Install
+Requires Node.js 22.20+ and pnpm.
 
 ```bash
-pnpm install
-./scripts/bootstrap.sh
+git clone https://github.com/rak1337/agent-skills ~/agent-skills
 ```
-
-One pack or one agent:
 
 ```bash
-./bin/agent-skills install --profile default --global
-./bin/agent-skills install --profile workflow --global
-./bin/agent-skills install --agent claude-code --global
+cd ~/agent-skills && ./scripts/bootstrap.sh
 ```
+
+`bootstrap.sh` installs the `default` pack (13 skills, including `skill-hub`) for every supported
+agent at user scope. To install for one agent only:
+
+```bash
+./bin/agent-skills install --profile default --agent claude-code --global
+```
+
+So that every new project starts from the hub, add this line to your global agent instructions
+(`~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md`, or your harness's equivalent):
+
+```markdown
+At the start of a new project or phase, use the skill-hub skill to pick and install project skills from ~/agent-skills.
+```
+
+## Start a project
+
+Tell the agent:
+
+```text
+Use skill-hub to pick skills for this project.
+```
+
+It reads `INDEX.md`, checks the stack and the goal, shortlists skills, shows you the install plan,
+installs them at project scope, and adds a `## Skills` section to the project's `AGENTS.md`.
+
+To do it by hand:
+
+```bash
+~/agent-skills/bin/agent-skills recommend "next.js app with stripe and a docs site"
+```
+
+```bash
+~/agent-skills/bin/agent-skills install react-best-practices security-and-hardening docs-writer --project . --agent claude-code
+```
+
+Installs are symlinks into the hub, so `git pull` in `~/agent-skills` updates every project. Use
+`--copy` for a frozen copy you can commit.
+
+## For agents
+
+- Read [`INDEX.md`](INDEX.md) first. It has a routing table by need, one row per skill with what it
+  does and what it is not for, the packs, and the external plugins.
+- Use [`index.json`](index.json) when you need the same data as fields.
+- Skill bodies live at `vendor/<source>/<id>/SKILL.md` (upstream) and `skills/<id>/SKILL.md`
+  (written here). Each row in the index links to its file.
+- Follow [`skills/skill-hub/SKILL.md`](skills/skill-hub/SKILL.md) to select and install.
 
 ## What is here
 
-- 57 skills from 14 source repos.
-- 11 packs, including `default`, `workflow`, `opencode`, and `tstack`.
-- A six-phase workflow: align, plan, build, verify, review, ship.
-- A weekly update loop.
+| Category | Skills | For |
+| --- | --- | --- |
+| Think | 7 | Alignment, quality bars, specs, plans |
+| Architect | 6 | Boundaries, APIs, domain language, codebase audits |
+| Build | 5 | Tests first, thin slices, debugging, prototypes, shell |
+| Review | 8 | Code review, adversarial checks, security, performance |
+| Craft | 12 | Interface design, motion, React, mobile, images |
+| Document | 14 | READMEs, ADRs, diagrams, prose, static sites, Obsidian |
+| Ship | 13 | Commits, PRs, CI, review bots, releases |
+| Operate | 7 | Linux hosts, containers, homelab, self-hosted forges |
+| Systems | 6 | Browser automation, MCP, background agents, reverse engineering |
+| Meta | 8 | Picking skills, writing skills, handoffs, evidence logs |
 
-## Workflow
+Packs: `default`, `workflow`, `product`, `architect`, `design`, `ship`, `secure`, `systems`, `meta`,
+`docs`, `ops`, `opencode`, `obsidian`, `tstack`, and `titstack`. List them with
+`./bin/agent-skills profiles`.
+
+Written here, to fill gaps the upstream sources leave:
+
+| Skill | Job |
+| --- | --- |
+| [`skill-hub`](skills/skill-hub/SKILL.md) | Pick, install, and record the skills a project needs. |
+| [`agent-skills-workflow`](skills/agent-skills-workflow/SKILL.md) | Six-phase loop over the installed skills. |
+| [`docs-writer`](skills/docs-writer/SKILL.md) | READMEs and guides sorted by reader job, with commands that ran. |
+| [`mermaid-diagrams`](skills/mermaid-diagrams/SKILL.md) | Mermaid diagrams that answer one question and render on GitHub. |
+| [`release-notes`](skills/release-notes/SKILL.md) | Semver bump from the diff, changelog for users, tag and release. |
+
+## Browse
 
 ```bash
-./bin/agent-skills install --profile workflow --global
+pnpm install
+pnpm dev
 ```
 
-Read [docs/workflow.md](docs/workflow.md).
+Opens the skills index, packs, workflow, and updates pages locally.
 
-## Updates
+## Keep it current
 
 ```bash
 ./scripts/weekly.sh
 ```
 
-It checks every source and runs the tests. It never applies and never pushes.
+It checks every upstream pin, diffs and scans what changed, and runs the tests. It never applies
+and never pushes. See [docs/refresh.md](docs/refresh.md).
+
+## Fork it
+
+This repository may not be actively maintained. Fork it, keep your own pins, add your own skills
+under `skills/`, and run the weekly check on your own schedule. Read [AGENTS.md](AGENTS.md) before
+changing the catalog.
 
 ## Docs
 
-- [Selection](docs/curation.md)
-- [Updates](docs/refresh.md)
-- [Workflow](docs/workflow.md)
+- [Index](INDEX.md)
 - [Install](docs/install.md)
+- [Selection rubric](docs/curation.md)
+- [Workflow](docs/workflow.md)
+- [Updates](docs/refresh.md)
 - [OpenCode](docs/opencode.md)
 - [Changelog](CHANGELOG.md)
 
 ## License
 
-Apache-2.0. Vendored skills keep their upstream licenses. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
-Repo: [rak1337/agent-skills](https://github.com/rak1337/agent-skills)
+Apache-2.0 for this repository's own code, metadata, and the skills in `skills/`. Vendored skills
+keep their upstream licenses. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

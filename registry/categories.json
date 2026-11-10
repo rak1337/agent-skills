@@ -6,63 +6,79 @@
       "number": "01",
       "name": "Think",
       "tagline": "Frame the work before the work.",
-      "description": "Alignment, quality bars, specs, and planning. The skills that stop an agent from building the wrong thing quickly.",
+      "description": "Alignment, quality bars, specs, and plans. Use these before code exists, so the agent does not build the wrong thing quickly.",
       "accent": "cobalt"
     },
     {
-      "id": "build",
+      "id": "architect",
       "number": "02",
+      "name": "Architect",
+      "tagline": "Choose the shape before the lines.",
+      "description": "Module boundaries, API contracts, domain language, and codebase audits. Use these when the structure is the problem.",
+      "accent": "sky"
+    },
+    {
+      "id": "build",
+      "number": "03",
       "name": "Build",
       "tagline": "Make the change, prove the change.",
-      "description": "Implementation, tests, debugging, architecture, and API design. The daily engineering core.",
+      "description": "Tests first, thin slices, debugging, prototypes, and scripts. The daily implementation core.",
       "accent": "ink"
     },
     {
       "id": "review",
-      "number": "03",
+      "number": "04",
       "name": "Review",
       "tagline": "Find the problem before a user does.",
-      "description": "Code review, simplification, security, performance, and interface audits. Independent passes with a real bar.",
+      "description": "Code review, adversarial checks, simplification, security, and performance. Independent passes with a real bar.",
       "accent": "vermillion"
     },
     {
       "id": "craft",
-      "number": "04",
+      "number": "05",
       "name": "Craft",
       "tagline": "Make it feel inevitable.",
-      "description": "Visual direction, motion, mobile behavior, and the details that separate a working interface from a good one.",
+      "description": "Visual direction, motion, React patterns, mobile behavior, and the details that separate a working interface from a good one.",
       "accent": "saffron"
     },
     {
-      "id": "communicate",
-      "number": "05",
-      "name": "Communicate",
+      "id": "document",
+      "number": "06",
+      "name": "Document",
       "tagline": "Leave a trail a human can read.",
-      "description": "Writing, explanation, decision records, handoffs, and evidence. The output after the code.",
+      "description": "READMEs, ADRs, diagrams, changelogs, prose quality, static sites, books, and notes. The output after the code.",
       "accent": "moss"
     },
     {
       "id": "ship",
-      "number": "06",
+      "number": "07",
       "name": "Ship",
       "tagline": "From branch to merge-ready.",
-      "description": "Git hygiene, pull requests, CI babysitting, and multi-model consensus review.",
+      "description": "Commits, pull requests, CI babysitting, review bots, and multi-model consensus.",
       "accent": "plum"
     },
     {
+      "id": "operate",
+      "number": "08",
+      "name": "Operate",
+      "tagline": "Keep the machines running.",
+      "description": "Linux hosts, containers, self-hosted services, and homelab networks. Diagnose first, change with a rollback.",
+      "accent": "sand"
+    },
+    {
       "id": "systems",
-      "number": "07",
+      "number": "09",
       "name": "Systems",
       "tagline": "See the whole machine.",
-      "description": "Diagrams, browser automation, MCP servers, security audits, and reverse engineering.",
+      "description": "Browser automation, MCP servers, code intelligence, background agents, security audits, and reverse engineering.",
       "accent": "teal"
     },
     {
       "id": "meta",
-      "number": "08",
+      "number": "10",
       "name": "Meta",
       "tagline": "Improve the workshop itself.",
-      "description": "Discovery, skill authoring, and turning session corrections into durable instructions.",
+      "description": "Picking skills for a project, finding new ones, writing and evaluating skills, handoffs, and evidence logs.",
       "accent": "slate"
     }
   ]

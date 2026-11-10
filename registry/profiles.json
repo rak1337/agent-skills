@@ -4,10 +4,11 @@
     {
       "id": "default",
       "name": "Default",
-      "shorthand": "12 skills",
-      "description": "The always-on set: align, set a quality bar, build with tests, debug, review, write clearly, keep evidence, design well, draw the system, drive a browser, and find what is missing.",
+      "shorthand": "13 skills",
+      "description": "The always-on set: pick skills for the project, align, set a quality bar, build with tests, debug, review, write clearly, keep evidence, design well, draw the system, drive a browser, and find what is missing.",
       "useWhen": "Every project. This is the set installed when you run the default command.",
       "skills": [
+        "skill-hub",
         "grilling",
         "constraint-driven-development",
         "tdd",
@@ -25,10 +26,11 @@
     {
       "id": "workflow",
       "name": "Workflow",
-      "shorthand": "14 skills",
+      "shorthand": "15 skills",
       "description": "The engineering loop: align, plan, build, verify, review, and ship, with the evidence trail.",
       "useWhen": "Use when you want one repeatable path through a non-trivial change instead of picking skills ad hoc.",
       "skills": [
+        "agent-skills-workflow",
         "grilling",
         "constraint-driven-development",
         "spec-driven-development",
@@ -70,7 +72,7 @@
     {
       "id": "architect",
       "name": "Architect",
-      "shorthand": "10 skills",
+      "shorthand": "11 skills",
       "description": "Understand the system, name the modules, choose the boundary, explain the flow, and draw the result.",
       "useWhen": "You are shaping a subsystem, reviewing a boundary, or explaining a system to other people.",
       "skills": [
@@ -79,6 +81,7 @@
         "planning-and-task-breakdown",
         "codebase-design",
         "improve-codebase-architecture",
+        "improve",
         "api-and-interface-design",
         "domain-modeling",
         "how",
@@ -110,7 +113,7 @@
     {
       "id": "ship",
       "name": "Ship",
-      "shorthand": "10 skills",
+      "shorthand": "11 skills",
       "description": "Take a change from working tree to merge-ready: tests, review, risk check, security, commits, PR, CI babysitting, and consensus.",
       "useWhen": "The code is written and the remaining risk is in review, CI, or the merge process.",
       "skills": [
@@ -123,7 +126,8 @@
         "babysit-pr",
         "leaving-pr-comments",
         "council",
-        "background-coding-agents"
+        "background-coding-agents",
+        "release-notes"
       ]
     },
     {
@@ -157,10 +161,12 @@
     {
       "id": "meta",
       "name": "Meta",
-      "shorthand": "8 skills",
+      "shorthand": "10 skills",
       "description": "Improve the instruction layer: discovery, authoring, evaluation, handoffs, evidence, and turning corrections into edits.",
       "useWhen": "You are maintaining this library or tuning how your agents work.",
       "skills": [
+        "skill-hub",
+        "agent-skills-workflow",
         "unslop",
         "writing-for-agents",
         "handoff",
@@ -202,6 +208,80 @@
         "takeover",
         "modernize",
         "council"
+      ]
+    },
+    {
+      "id": "docs",
+      "name": "Docs",
+      "shorthand": "8 skills",
+      "description": "Project documentation end to end: README and guides, decision records, Mermaid and interactive diagrams, changelogs, subsystem explainers, and prose that does not read as generated.",
+      "useWhen": "You are documenting a project, preparing it to go public, or cutting a release.",
+      "skills": [
+        "docs-writer",
+        "mermaid-diagrams",
+        "archify",
+        "documentation-and-adrs",
+        "release-notes",
+        "how",
+        "unslop",
+        "writing-guidelines"
+      ]
+    },
+    {
+      "id": "ops",
+      "name": "Ops",
+      "shorthand": "7 skills",
+      "description": "Run Linux hosts, containers, and self-hosted services: read-only diagnosis first, scripts that fail loudly, and a rollback before any change.",
+      "useWhen": "The work is on servers, containers, or a homelab rather than in an application's code.",
+      "skills": [
+        "linux-sysadmin",
+        "podman-operator",
+        "homelab-admin",
+        "forgejo-maintainer",
+        "bash-scripting",
+        "diagnosing-bugs",
+        "security-and-hardening"
+      ]
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "shorthand": "6 skills",
+      "description": "The complete kepano/obsidian-skills set: Obsidian Markdown, Bases, JSON Canvas, the Obsidian CLI, and web-to-Markdown capture with Defuddle and Knap.",
+      "useWhen": "Your notes, research, or second brain live in an Obsidian vault.",
+      "skills": [
+        "obsidian-markdown",
+        "obsidian-bases",
+        "json-canvas",
+        "obsidian-cli",
+        "defuddle",
+        "knap"
+      ]
+    },
+    {
+      "id": "titstack",
+      "name": "titstack",
+      "shorthand": "17 skills",
+      "description": "The complete ChrisTitusTech/titstack set: planning files, PR readiness, CodeRabbit review and fixes, Linux and homelab operations, Hugo and mdBook, image work, and the dwm-titus desktop.",
+      "useWhen": "You want the full titstack toolchain, or you run Codex on Linux with a homelab.",
+      "skills": [
+        "wayfinder",
+        "ai-project-manager",
+        "pr-readiness",
+        "coderabbit-review",
+        "coderabbit-autofix",
+        "bash-scripting",
+        "linux-sysadmin",
+        "podman-operator",
+        "homelab-admin",
+        "forgejo-maintainer",
+        "hugo",
+        "mdbook",
+        "photocraft",
+        "youtube-thumbnail",
+        "dwm-titus",
+        "dwm-titus-debug",
+        "quickshell"
       ]
     }
   ]

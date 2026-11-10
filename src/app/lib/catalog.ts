@@ -15,11 +15,13 @@ export const skillById = new Map<string, CatalogSkill>(
 
 export const ACCENT: Record<string, string> = {
   think: "var(--cobalt)",
+  architect: "var(--sky)",
   build: "var(--ink)",
   review: "var(--vermillion)",
   craft: "var(--saffron)",
-  communicate: "var(--moss)",
+  document: "var(--moss)",
   ship: "var(--plum)",
+  operate: "var(--sand)",
   systems: "var(--teal)",
   meta: "var(--slate)",
 };

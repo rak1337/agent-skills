@@ -14,7 +14,7 @@ import { createHash } from "node:crypto";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import type { Source } from "./types.js";
-import { ROOT, listFiles, readJson } from "./registry.js";
+import { ROOT, listFiles, readJson, skillDir } from "./registry.js";
 import { scanSkill } from "./safety.js";
 import { buildCatalog, writeCatalog } from "../scripts/build-catalog.js";
 
@@ -158,9 +158,10 @@ export async function runRefresh(options: {
     join(ROOT, "registry", "skills.json"),
   ).skills;
 
+  const upstreamSources = sources.sources.filter((source) => !source.local);
   const selected = options.source
-    ? sources.sources.filter((source) => source.id === options.source)
-    : sources.sources;
+    ? upstreamSources.filter((source) => source.id === options.source)
+    : upstreamSources;
   if (options.source && selected.length === 0) {
     throw new Error(`Unknown source "${options.source}"`);
   }
@@ -239,7 +240,7 @@ export async function runRefresh(options: {
     const skillChecks: SkillCheck[] = [];
     let blocked = false;
     for (const skill of selected) {
-      const before = join(ROOT, "vendor", source.id, skill.id);
+      const before = skillDir(source.id, skill.id);
       const after = join(extracted, skill.source.path);
       if (!existsSync(after)) {
         blocked = true;
@@ -269,7 +270,7 @@ export async function runRefresh(options: {
 
     if (options.apply && !blocked) {
       for (const skill of skillChecks.filter((entry) => entry.status === "changed")) {
-        const target = join(ROOT, "vendor", source.id, skill.id);
+        const target = skillDir(source.id, skill.id);
         const after = join(extracted, skill.path);
         rmSync(target, { recursive: true, force: true });
         cpSync(after, target, { recursive: true });
@@ -336,7 +337,7 @@ export function seedReport(): RefreshReport {
     schemaVersion: 1,
     generatedAt: new Date().toISOString(),
     mode: "seed",
-    sources: sources.map((source) => ({
+    sources: sources.filter((source) => !source.local).map((source) => ({
       id: source.id,
       repo: source.repo,
       pinned: source.commit,

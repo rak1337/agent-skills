@@ -94,7 +94,7 @@ export function WorkflowView() {
           <div className="mono text-[var(--muted)]">Prompt</div>
           <pre className="mono-lc mt-2 whitespace-pre-wrap text-[0.74rem] leading-relaxed text-[var(--ink-2)]">
 {`Use the agent-skills workflow for this task.
-Read .agents/skills/agent-skills-workflow/SKILL.md and follow it.
+Read skills/agent-skills-workflow/SKILL.md and follow it.
 Do not skip a phase without saying why.`}
           </pre>
         </div>

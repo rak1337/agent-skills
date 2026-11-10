@@ -55,7 +55,7 @@ export function UpdatesView() {
           <span className="hidden sm:block">License</span>
           <span>State</span>
         </div>
-        {catalog.sources.map((source) => {
+        {catalog.sources.filter((source) => !source.local).map((source) => {
           const check = report.sources.find((entry) => entry.id === source.id);
           const state = check?.status ?? "pinned";
           const color =

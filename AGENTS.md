@@ -1,18 +1,20 @@
 # AGENTS.md
 
-This repository is a selected skill library with a browser UI, a local installer, and a manual
-refresh pipeline. Treat it as a product, not a scrapbook.
+This repository is a skill hub: a selected skill library that other projects point at, with an
+agent-readable index, a router skill, a browser UI, a local installer, and a manual refresh
+pipeline. Treat it as a product, not a scrapbook.
 
 ## Commands
 
 ```bash
 pnpm install
-pnpm catalog:build      # regenerate src/generated/catalog.json and registry/vendor-lock.json
+pnpm catalog:build      # regenerate catalog.json, vendor-lock.json, INDEX.md, index.json
 pnpm dev                # local UI
 pnpm check              # typecheck + vitest + registry validation
 pnpm build              # catalog + static UI
 pnpm screenshot         # dark desktop and mobile screenshots
 ./bin/agent-skills list
+./bin/agent-skills recommend "<goal and stack>"
 ./bin/agent-skills doctor --global
 ```
 
@@ -24,8 +26,13 @@ Run `pnpm screenshot` when a visual change could affect layout.
 - `registry/skills.json`: selected metadata, rationale, profiles, lifecycle state.
 - `registry/sources.json`: upstream repositories, pins, licenses.
 - `registry/categories.json`, `registry/profiles.json`: navigation and packs.
+- `registry/routes.json`: the need-to-skills routing table used by `INDEX.md`, `recommend`, and
+  `skill-hub`.
+- `registry/plugins.json`: external plugins that only work as a whole and are not vendored.
 - `vendor/<source>/<skill>/`: vendored upstream content. Do not hand-edit it.
-- `src/generated/catalog.json`: generated. Do not hand-edit it.
+- `skills/<skill>/`: skills written in this repository (source `agent-skills`, `local: true`).
+  Edit these directly. The refresh pipeline never touches them.
+- `src/generated/catalog.json`, `INDEX.md`, `index.json`: generated. Do not hand-edit them.
 - `reports/latest.json`: last refresh report. Do not fabricate a run.
 
 If metadata and vendor content disagree, the registry wins for display and the vendor wins for the
@@ -43,16 +50,23 @@ skill body. Fix the mismatch at the source, never by editing generated output.
 6. **Do not add a dependency for a problem the platform already solves.** This is a local-first tool.
 7. **Do not put secrets, tokens, or private repository URLs in the catalog or reports.**
 8. **This catalog is AI-generated.** Do not describe it as hand-curated. Keep the disclosure in the README, About page, and footer accurate.
+9. **No AI attribution in history.** Commit messages, PR descriptions, tags, and release notes do
+   not get `Co-Authored-By` trailers or "Generated with" lines for any AI tool.
+10. **One frontmatter name per agent folder.** If an upstream skill's `name` collides with another
+    entry, give it a distinct `id`, set `upstreamName`, and say so in `notFor`.
 
 ## Adding or changing a skill
 
 1. Add the source to `registry/sources.json` with a full commit and license.
 2. Add the entry to `registry/skills.json`. Write `summary`, `why`, `useWhen`, `notFor`, `pairsWith`,
    and the tier from evidence. Do not copy marketing copy.
-3. Add the skill folder under `vendor/<source>/<id>/`.
-4. Run `pnpm catalog:build` and `pnpm check`.
-5. Add it to a profile only if it belongs in a pack. `tier: "core"` means it is in `default`.
-6. If the skill has a setup step, put it in `setup` and show it in the UI.
+3. Add the skill folder under `vendor/<source>/<id>/`. For a skill written here, use
+   `skills/<id>/` and source `agent-skills`.
+4. If the skill answers a common need, add it to a row in `registry/routes.json`.
+5. Run `pnpm catalog:build` and `pnpm check`.
+6. Add it to a profile only if it belongs in a pack. `tier: "core"` means it is in `default`.
+7. If the skill has a setup step, put it in `setup` and show it in the UI.
+8. Update the counts in `README.md` and the test in `src/lib/__tests__/registry.test.ts`.
 
 ## Refreshing
 

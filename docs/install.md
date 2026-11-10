@@ -45,7 +45,8 @@ directory. OpenCode also reads `.opencode/skills` and `~/.claude/skills`; see
 
 ## Symlink or copy
 
-The default is a symlink from the agent directory to `vendor/<source>/<skill>` in this repository.
+The default is a symlink from the agent directory to `vendor/<source>/<skill>` (or `skills/<skill>`
+for skills written here) in this repository.
 
 - One `git pull` updates every project and every agent.
 - `--copy` writes a frozen copy for reproducibility or for a machine without this checkout.
@@ -95,3 +96,15 @@ The skill page lists the setup when one is required.
 
 **Windows.** Symlinks may need Developer Mode or an elevated shell. The installer uses a junction for
 directories and falls back to `--copy` if symlink creation fails.
+
+## Per project
+
+Let the agent choose with the `skill-hub` skill, or pick by hand:
+
+```bash
+./bin/agent-skills recommend "python api with postgres"
+./bin/agent-skills install tdd api-and-interface-design --project ~/code/my-api --agent codex
+```
+
+Record the selection in the project's `AGENTS.md` so the next session knows what is installed and
+why. `skill-hub` writes that section for you.

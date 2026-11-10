@@ -11,7 +11,7 @@ import {
 } from "node:fs";
 import { dirname, join, resolve, sep } from "node:path";
 import type { Catalog, CatalogSkill } from "./types.js";
-import { ROOT } from "./registry.js";
+import { ROOT, SKILLS_DIR, VENDOR_DIR, skillDir } from "./registry.js";
 import { treeHash } from "./hash.js";
 import { manifestPath, resolveAgents, resolveTargets } from "./targets.js";
 import type { ResolvedTarget } from "./targets.js";
@@ -98,7 +98,7 @@ function isOurs(path: string, skill: CatalogSkill): boolean {
   try {
     const stat = lstatSync(path);
     if (stat.isSymbolicLink()) {
-      return realpathSync(path) === realpathSync(join(ROOT, "vendor", skill.source.id, skill.id));
+      return realpathSync(path) === realpathSync(skillDir(skill.source.id, skill.id));
     }
   } catch {
     return false;
@@ -128,7 +128,7 @@ export function install(options: InstallOptions): InstallResult {
   for (const target of targets) {
     if (!options.dryRun) mkdirSync(target.dir, { recursive: true });
     for (const skill of selected) {
-      const source = join(ROOT, "vendor", skill.source.id, skill.id);
+      const source = skillDir(skill.source.id, skill.id);
       const dest = join(target.dir, skill.id);
       const managed = manifest.installs[dest];
 
@@ -310,7 +310,8 @@ export function doctor(options: { global: boolean; project?: string }): DoctorRe
     if (record.method === "symlink") {
       try {
         const real = realpathSync(path);
-        if (!real.startsWith(resolve(ROOT, "vendor") + sep)) {
+        const inside = [VENDOR_DIR, SKILLS_DIR].some((dir) => real.startsWith(resolve(dir) + sep));
+        if (!inside) {
           errors.push(`${path}: symlink points outside this repository (${real})`);
         }
       } catch {
