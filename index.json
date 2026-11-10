@@ -2050,7 +2050,7 @@
       "category": "systems",
       "tier": "specialist",
       "status": "active",
-      "summary": "Official guidance for designing and building high-quality MCP servers with well-shaped tools.",
+      "summary": "Official guidance for designing and building high-quality MCP servers with well-shaped tools, including the v2 TypeScript SDK.",
       "useWhen": [
         "Building a new MCP server or adding tools to an existing one.",
         "An MCP integration works but the agent misuses its tools.",
@@ -2114,7 +2114,7 @@
       "category": "systems",
       "tier": "specialist",
       "status": "active",
-      "summary": "An evidence-first MCP for inspecting binaries, Electron apps, .NET assemblies, Android APKs, and runtime behavior.",
+      "summary": "An evidence-first MCP for inspecting binaries, Electron apps, .NET assemblies, Android APKs, and runtime behavior, and for building agent test environments from web and Linux desktop apps.",
       "useWhen": [
         "You need to understand a compiled app, binary, or packaged runtime.",
         "A feature exists only in a shipped artifact and you need evidence.",

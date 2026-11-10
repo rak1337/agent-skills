@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-11-10T15:02:40.643Z",
+  "generatedAt": "2026-11-10T15:16:52.442Z",
   "sources": [
     {
       "id": "mattpocock",
       "repo": "mattpocock/skills",
-      "commit": "5beb35b",
+      "commit": "4ae2317",
       "license": "MIT"
     },
     {
       "id": "addyosmani",
       "repo": "addyosmani/agent-skills",
-      "commit": "aeac41d",
+      "commit": "301b02b",
       "license": "MIT"
     },
     {
       "id": "emilkowalski",
       "repo": "emilkowalski/skills",
-      "commit": "2d22863",
+      "commit": "715c180",
       "license": "MIT"
     },
     {
       "id": "pstack",
       "repo": "backnotprop/pstack",
-      "commit": "18b6c36",
+      "commit": "0854796",
       "license": "MIT"
     },
     {
@@ -34,37 +34,37 @@
     {
       "id": "vercel-labs",
       "repo": "vercel-labs/agent-skills",
-      "commit": "063bee9",
+      "commit": "1a2c79d",
       "license": "MIT"
     },
     {
       "id": "vercel-labs-browser",
       "repo": "vercel-labs/agent-browser",
-      "commit": "372ac5c",
+      "commit": "f423bb0",
       "license": "Apache-2.0"
     },
     {
       "id": "vercel-labs-skills",
       "repo": "vercel-labs/skills",
-      "commit": "a80e4c9",
+      "commit": "26dc8e4",
       "license": "MIT"
     },
     {
       "id": "anthropic",
       "repo": "anthropics/skills",
-      "commit": "dbd4588",
+      "commit": "2c5958e",
       "license": "Apache-2.0"
     },
     {
       "id": "archify",
       "repo": "tt-a1i/archify",
-      "commit": "81c6be8",
+      "commit": "7e45f36",
       "license": "Apache-2.0"
     },
     {
       "id": "t3dotgg",
       "repo": "t3dotgg/tstack",
-      "commit": "7de017b",
+      "commit": "1085050",
       "license": "MIT"
     },
     {
@@ -76,13 +76,13 @@
     {
       "id": "rea",
       "repo": "morluto/rea",
-      "commit": "ff6d96b",
+      "commit": "b2f3dc8",
       "license": "MIT"
     },
     {
       "id": "h190k",
       "repo": "H190K/agent-skills-hub",
-      "commit": "c7d7fd7",
+      "commit": "121e7a7",
       "license": "MIT"
     },
     {
@@ -115,8 +115,8 @@
       "id": "grilling",
       "source": "mattpocock",
       "path": "skills/productivity/grilling",
-      "treeHash": "84ca0320c5fa81a1261d6d1d4c120ada9dea80f856a2c2565404f7125a809b86",
-      "bytes": 2162,
+      "treeHash": "27f71f106a7062691b2982d4f847304a62930ebed8b50734f4d4fd498d60afa8",
+      "bytes": 2190,
       "files": 2,
       "safety": "low"
     },
@@ -124,17 +124,17 @@
       "id": "constraint-driven-development",
       "source": "addyosmani",
       "path": "skills/constraint-driven-development",
-      "treeHash": "8f7291f4192e19852757137c778930fc3ab109718dac9d68eda32a44b6b59539",
-      "bytes": 31689,
-      "files": 2,
+      "treeHash": "ab070d8736f1c472f3976a4fb8ce200c193af8c36aa7adf8a04e7f88a96b11e4",
+      "bytes": 34844,
+      "files": 3,
       "safety": "review"
     },
     {
       "id": "spec-driven-development",
       "source": "addyosmani",
       "path": "skills/spec-driven-development",
-      "treeHash": "3dfd09ad332308113a5a400ce059ec2362fd4fca4db863a85e00644ba198f106",
-      "bytes": 13096,
+      "treeHash": "f5d2a99cfa4ed16fcc83aac3ac1acd58bd84ea79596687d4e1fddeee0d0926b9",
+      "bytes": 13099,
       "files": 1,
       "safety": "low"
     },
@@ -178,8 +178,8 @@
       "id": "doubt-driven-development",
       "source": "addyosmani",
       "path": "skills/doubt-driven-development",
-      "treeHash": "939cf884cb25b7669e00fa92502b8bb5d9fabcddba050e96c691e380168c6c7f",
-      "bytes": 16647,
+      "treeHash": "8db42775dd2aae841c99779ebd62fbbc05b6c4006ead15eae29bd577ffcf296d",
+      "bytes": 16753,
       "files": 1,
       "safety": "low"
     },
@@ -187,8 +187,8 @@
       "id": "codebase-design",
       "source": "mattpocock",
       "path": "skills/engineering/codebase-design",
-      "treeHash": "e91e18258598832efe27af7e3c423ab262c6f8b8ecb6262d8fbb80d626ef0e19",
-      "bytes": 11766,
+      "treeHash": "61f4936a45f334e894fe4c7e9b1bbaf509c1b451c2f8bddf91e563ac6ae82422",
+      "bytes": 11800,
       "files": 4,
       "safety": "low"
     },
@@ -196,8 +196,8 @@
       "id": "improve-codebase-architecture",
       "source": "mattpocock",
       "path": "skills/engineering/improve-codebase-architecture",
-      "treeHash": "21e81aed6d25a2b16ad0e6b9ec65b398145a110d11fd76951263d13372822e9d",
-      "bytes": 12807,
+      "treeHash": "8d02654da91dea62336b390b4c77031629840aec40d604aa6aa08e78df98d7ea",
+      "bytes": 12835,
       "files": 3,
       "safety": "low"
     },
@@ -205,8 +205,8 @@
       "id": "api-and-interface-design",
       "source": "addyosmani",
       "path": "skills/api-and-interface-design",
-      "treeHash": "ea74e4a37025ff30586b6af953f26543ce27eba2d63eed0e5106df459929d0fb",
-      "bytes": 14886,
+      "treeHash": "2f491739b19a34564af4497210f929c79e0d9b363aadc48d5d84a38f9f4f2d3c",
+      "bytes": 14938,
       "files": 1,
       "safety": "low"
     },
@@ -223,8 +223,8 @@
       "id": "code-review",
       "source": "mattpocock",
       "path": "skills/engineering/code-review",
-      "treeHash": "780be2eef8e387f5d0c07473485cdce4dd2e55c0587f1e96635eb7e929ed1123",
-      "bytes": 6770,
+      "treeHash": "cd5bdf2afe1680d10150ae58abacbc32e7a11d034be76c7ef6fad58546ce85e3",
+      "bytes": 6821,
       "files": 2,
       "safety": "low"
     },
@@ -232,8 +232,8 @@
       "id": "code-simplification",
       "source": "addyosmani",
       "path": "skills/code-simplification",
-      "treeHash": "a6d4aba8358a46634487e1c4b612cd021a41f3227fbe0b131270e2ebaaea8440",
-      "bytes": 13545,
+      "treeHash": "6593e19648ef76e0e726c25205acbd3c025dda92d477e59fb393061356847998",
+      "bytes": 13719,
       "files": 1,
       "safety": "low"
     },
@@ -241,8 +241,8 @@
       "id": "security-and-hardening",
       "source": "addyosmani",
       "path": "skills/security-and-hardening",
-      "treeHash": "b8cd1febebf5d3d29952fb7e3d886227a90c5137ca1e4d8fe78858121aebd940",
-      "bytes": 30595,
+      "treeHash": "9b7fc52f3f3115f6ee1f63271057067df2f6e12d72c2f0b6481b70594cf64b32",
+      "bytes": 30930,
       "files": 2,
       "safety": "review"
     },
@@ -250,8 +250,8 @@
       "id": "performance-optimization",
       "source": "addyosmani",
       "path": "skills/performance-optimization",
-      "treeHash": "341feba20dc59f22df9ca539f7a7a07e9bdc5252060fc250fb93f31542fc6c5b",
-      "bytes": 26390,
+      "treeHash": "68642b529c4175bdae376c1144dd71aeae6cc7a250bad2f013d084302ad9eb1a",
+      "bytes": 26475,
       "files": 2,
       "safety": "low"
     },
@@ -268,8 +268,8 @@
       "id": "emil-design-eng",
       "source": "emilkowalski",
       "path": "skills/emil-design-eng",
-      "treeHash": "a993a1e593a9ac53e0c72b319ff4ef273dcfe17569a2da510fab68deb070e273",
-      "bytes": 27123,
+      "treeHash": "7ff4377666dee33b7dc894f10ea35b60dc0af9f59ab3b0dbe2179c3d531f2468",
+      "bytes": 27509,
       "files": 1,
       "safety": "low"
     },
@@ -277,8 +277,8 @@
       "id": "animate",
       "source": "emilkowalski",
       "path": "skills/animate",
-      "treeHash": "7e2be075000beecaf857ef67a99bccc26b5fe20ee43a52b53a8db7758f7ad895",
-      "bytes": 19817,
+      "treeHash": "ba0f1ee37132a5d1d33122a8ffcb1b0e7c1d9bbfaf342b7547fdb22ac6af383e",
+      "bytes": 19867,
       "files": 2,
       "safety": "low"
     },
@@ -286,8 +286,8 @@
       "id": "review-animations",
       "source": "emilkowalski",
       "path": "skills/review-animations",
-      "treeHash": "50ba5cd273ab0def08d140fd1329319b23b42bd0165c8f67644c590d3b57bbc6",
-      "bytes": 18208,
+      "treeHash": "31f3c6dd28d9e11d31a66ea040650cf7c23c599a4bba8d0a5f332e12cf4110fe",
+      "bytes": 18455,
       "files": 2,
       "safety": "low"
     },
@@ -367,8 +367,8 @@
       "id": "documentation-and-adrs",
       "source": "addyosmani",
       "path": "skills/documentation-and-adrs",
-      "treeHash": "7e0166ce8935fa8a13c22b1c463d4f1a816c539077406eb4c03f9909b96b8545",
-      "bytes": 10910,
+      "treeHash": "fdf01f7f183bc89527b34fffb4f0e8e0d2595738bd40eada01cb49539f834718",
+      "bytes": 10999,
       "files": 1,
       "safety": "low"
     },
@@ -385,8 +385,8 @@
       "id": "git-workflow-and-versioning",
       "source": "addyosmani",
       "path": "skills/git-workflow-and-versioning",
-      "treeHash": "ecb9743ef86c45d117033f78b64f71bfe631d5a8e8e7198b7ac083fd91af7062",
-      "bytes": 14141,
+      "treeHash": "7d3c76f124640c30a11b7bbcba2587ea5c2f1913488ce1db5a99440ae2a0c6b7",
+      "bytes": 14403,
       "files": 1,
       "safety": "low"
     },
@@ -421,8 +421,8 @@
       "id": "council",
       "source": "t3dotgg",
       "path": "skills/council",
-      "treeHash": "e71eb254da151f5cf5e39ac9ea64f8009a90a50613f45571a1ff29c298cd44c4",
-      "bytes": 1875,
+      "treeHash": "3069f2eaa9e02716169445caf45b9b3839a9828636252d437bda93984ceb782e",
+      "bytes": 2163,
       "files": 1,
       "safety": "low"
     },
@@ -430,8 +430,8 @@
       "id": "archify",
       "source": "archify",
       "path": "archify",
-      "treeHash": "bc0b5507b0b363e6d22adad6f7b031bc3a39d38ed727ce54c16de4b39f7deeb6",
-      "bytes": 18147415,
+      "treeHash": "1ce5d8066e953be5ee92c84a6e75bb600e6ad348a10e54df67edcd3e095e1f79",
+      "bytes": 18147632,
       "files": 206,
       "safety": "review"
     },
@@ -439,8 +439,8 @@
       "id": "agent-browser",
       "source": "vercel-labs-browser",
       "path": "skills/agent-browser",
-      "treeHash": "80161e6836b3b40f4e83730a290deb40ac14d877d38c97ad5f6d71be37ce74c3",
-      "bytes": 3457,
+      "treeHash": "6c6b0d33259db0427408443cf0cc2e5674538e628ad3fde51e6ae252cf647215",
+      "bytes": 3220,
       "files": 1,
       "safety": "low"
     },
@@ -448,9 +448,9 @@
       "id": "mcp-builder",
       "source": "anthropic",
       "path": "skills/mcp-builder",
-      "treeHash": "5a904ea67e691bc7454cc2a631f24a52f3a95f397d76862cdfc6a9370d79363d",
-      "bytes": 121756,
-      "files": 10,
+      "treeHash": "3e62325b392401dfffcc7ce0db0e11e27ed5910d8f903973ee93e860bf067d83",
+      "bytes": 159159,
+      "files": 11,
       "safety": "review"
     },
     {
@@ -466,9 +466,9 @@
       "id": "rea",
       "source": "rea",
       "path": ".agents/skills/reverse-engineer-anything",
-      "treeHash": "17387ca61cd852edf0ccaefcda5df8435e627a0d0e319f4bf7767a0d18e9d326",
-      "bytes": 139970,
-      "files": 8,
+      "treeHash": "7fb71ef91265ec079b38b6fd6f7b0182c51d063d15643acb5a297285a2dcd031",
+      "bytes": 238449,
+      "files": 9,
       "safety": "low"
     },
     {
@@ -565,8 +565,8 @@
       "id": "react-view-transitions",
       "source": "vercel-labs",
       "path": "skills/react-view-transitions",
-      "treeHash": "4a17116903578657ae3d472e79cfe2785cd0cc84eb440af153f1dcfc6a999b49",
-      "bytes": 121681,
+      "treeHash": "a664f7da07d8cc78dbbbd1f075ab3a0381a43f46fdaa63712c89242f2e4be5be",
+      "bytes": 121871,
       "files": 9,
       "safety": "low"
     },
@@ -601,8 +601,8 @@
       "id": "full-stop",
       "source": "t3dotgg",
       "path": "skills/full-stop",
-      "treeHash": "a80d6ff05955d4436778159c255397f6fe7090cb03e235bc27fea09c8bceaa7e",
-      "bytes": 2336,
+      "treeHash": "1543c4580b4759f36a335ce965ec47b8cac92b910a079960c8a05a4d5f00333c",
+      "bytes": 2393,
       "files": 2,
       "safety": "low"
     },

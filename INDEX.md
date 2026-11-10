@@ -207,8 +207,8 @@ Browser automation, MCP servers, code intelligence, background agents, security 
 | Skill | Tier | Does | Not for | Notes |
 | --- | --- | --- | --- | --- |
 | [`agent-browser`](vendor/vercel-labs-browser/agent-browser/SKILL.md) | core | A fast browser automation CLI for agents, with accessibility-tree snapshots and reusable sessions. | Simple HTTP fetches or API calls that do not need a browser. | setup: Run `npm i -g agent-browser && agent-browser install` once. The skill is a stub that loads the version-matched guide from the CLI. |
-| [`mcp-builder`](vendor/anthropic/mcp-builder/SKILL.md) | specialist | Official guidance for designing and building high-quality MCP servers with well-shaped tools. | A one-off script that does not need an MCP interface. |  |
-| [`rea`](vendor/rea/rea/SKILL.md) | specialist | An evidence-first MCP for inspecting binaries, Electron apps, .NET assemblies, Android APKs, and runtime behavior. | Source-available projects where reading the code is enough, or any target you are not authorized to inspect. | upstream name `reverse-engineer-anything`; setup: Run `npx rea-agents setup` to register the MCP server and refresh the matching instructions. |
+| [`mcp-builder`](vendor/anthropic/mcp-builder/SKILL.md) | specialist | Official guidance for designing and building high-quality MCP servers with well-shaped tools, including the v2 TypeScript SDK. | A one-off script that does not need an MCP interface. |  |
+| [`rea`](vendor/rea/rea/SKILL.md) | specialist | An evidence-first MCP for inspecting binaries, Electron apps, .NET assemblies, Android APKs, and runtime behavior, and for building agent test environments from web and Linux desktop apps. | Source-available projects where reading the code is enough, or any target you are not authorized to inspect. | upstream name `reverse-engineer-anything`; setup: Run `npx rea-agents setup` to register the MCP server and refresh the matching instructions. |
 | [`background-coding-agents`](vendor/h190k/background-coding-agents/SKILL.md) | specialist | Run Claude, Codex, or OpenCode as isolated background workers with prompt files, worktrees, and provenance receipts. | Small edits, read-only lookups, or any job where the setup cost exceeds the work. | setup: Requires the claude, codex, or opencode CLI. Authenticate each worker home in the foreground before launching it. |
 | [`dispatching-parallel-agents`](vendor/h190k/dispatching-parallel-agents/SKILL.md) | specialist | Fan out independent problems to focused agents in one batch, then integrate and verify the result. | Coupled changes that share files or state, or a single problem that needs one coherent context. |  |
 | [`trace-mcp`](vendor/h190k/trace-mcp/SKILL.md) | specialist | Precomputed code intelligence over MCP: symbols, outlines, call and import graphs, impact, quality gates, and security scans. | Small repos where reading the relevant files is faster, or a one-off grep. | setup: Register trace-mcp as a stdio MCP server. The skill documents the presets and the load-tools-then-batch call order. |
@@ -255,20 +255,20 @@ codex plugin marketplace add google/elephant-goldfish-model && codex plugin add 
 
 | Source | License | Pin |
 | --- | --- | --- |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | `5beb35b` |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | `aeac41d` |
-| [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT | `2d22863` |
-| [backnotprop/pstack](https://github.com/backnotprop/pstack) | MIT | `18b6c36` |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | `4ae2317` |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | `301b02b` |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT | `715c180` |
+| [backnotprop/pstack](https://github.com/backnotprop/pstack) | MIT | `0854796` |
 | [poteto/how](https://github.com/poteto/how) | MIT | `b1ef429` |
-| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | MIT | `063bee9` |
-| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Apache-2.0 | `372ac5c` |
-| [vercel-labs/skills](https://github.com/vercel-labs/skills) | MIT | `a80e4c9` |
-| [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 | `dbd4588` |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | Apache-2.0 | `81c6be8` |
-| [t3dotgg/tstack](https://github.com/t3dotgg/tstack) | MIT | `7de017b` |
+| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | MIT | `1a2c79d` |
+| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Apache-2.0 | `f423bb0` |
+| [vercel-labs/skills](https://github.com/vercel-labs/skills) | MIT | `26dc8e4` |
+| [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 | `2c5958e` |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | Apache-2.0 | `7e45f36` |
+| [t3dotgg/tstack](https://github.com/t3dotgg/tstack) | MIT | `1085050` |
 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | MIT | `c1c8a8c` |
-| [morluto/rea](https://github.com/morluto/rea) | MIT | `ff6d96b` |
-| [H190K/agent-skills-hub](https://github.com/H190K/agent-skills-hub) | MIT | `c7d7fd7` |
+| [morluto/rea](https://github.com/morluto/rea) | MIT | `b2f3dc8` |
+| [H190K/agent-skills-hub](https://github.com/H190K/agent-skills-hub) | MIT | `121e7a7` |
 | [ChrisTitusTech/titstack](https://github.com/ChrisTitusTech/titstack) | MIT | `bd3a1db` |
 | [shadcn/improve](https://github.com/shadcn/improve) | MIT | `cac56e1` |
 | [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) | MIT | `3ccff53` |

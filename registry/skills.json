@@ -37,7 +37,7 @@
       ],
       "signal": "1.4M installs on skills.sh",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     },
     {
@@ -75,7 +75,7 @@
       ],
       "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     },
     {
@@ -114,7 +114,7 @@
       ],
       "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     },
     {
@@ -307,7 +307,7 @@
       ],
       "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     },
     {
@@ -342,7 +342,7 @@
       ],
       "signal": "Reference skill used by the architecture workflow",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     },
     {
@@ -381,7 +381,7 @@
       ],
       "signal": "1.2M installs on skills.sh",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     },
     {
@@ -416,7 +416,7 @@
       ],
       "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     },
     {
@@ -492,7 +492,7 @@
       ],
       "signal": "Part of mattpocock/skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     },
     {
@@ -529,7 +529,7 @@
       ],
       "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     },
     {
@@ -570,7 +570,7 @@
       ],
       "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     },
     {
@@ -604,7 +604,7 @@
       ],
       "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     },
     {
@@ -677,7 +677,7 @@
       ],
       "signal": "Part of emilkowalski/skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     },
     {
@@ -712,7 +712,7 @@
       ],
       "signal": "Part of emilkowalski/skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     },
     {
@@ -749,7 +749,7 @@
       ],
       "signal": "Part of emilkowalski/skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     },
     {
@@ -1087,7 +1087,7 @@
       ],
       "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     },
     {
@@ -1158,7 +1158,7 @@
       ],
       "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     },
     {
@@ -1309,7 +1309,7 @@
       "setup": "Needs a harness that can run subagents on three providers.",
       "signal": "Part of t3dotgg/tstack",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     },
     {
@@ -1350,7 +1350,7 @@
       "setup": "Bundled Node CLI. No install step beyond this repo.",
       "signal": "130K+ installs on skills.sh",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     },
     {
@@ -1389,13 +1389,13 @@
       "setup": "Run `npm i -g agent-browser && agent-browser install` once. The skill is a stub that loads the version-matched guide from the CLI.",
       "signal": "1.2M installs on skills.sh",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     },
     {
       "id": "mcp-builder",
       "name": "MCP Builder",
-      "summary": "Official guidance for designing and building high-quality MCP servers with well-shaped tools.",
+      "summary": "Official guidance for designing and building high-quality MCP servers with well-shaped tools, including the v2 TypeScript SDK.",
       "why": "MCP servers are interfaces for models, not REST wrappers. This skill covers tool naming, schemas, error surfaces, evaluation, and the parts of the protocol that make a server usable by an agent.",
       "useWhen": [
         "Building a new MCP server or adding tools to an existing one.",
@@ -1424,7 +1424,7 @@
       ],
       "signal": "Part of anthropics/skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     },
     {
@@ -1467,7 +1467,7 @@
     {
       "id": "rea",
       "name": "Reverse Engineer Anything",
-      "summary": "An evidence-first MCP for inspecting binaries, Electron apps, .NET assemblies, Android APKs, and runtime behavior.",
+      "summary": "An evidence-first MCP for inspecting binaries, Electron apps, .NET assemblies, Android APKs, and runtime behavior, and for building agent test environments from web and Linux desktop apps.",
       "why": "The `morluto/rea` MCP returns pseudocode, assembly, strings, symbols, IPC paths, and the limitations behind each conclusion. It is built for understanding how a feature works, not for blind extraction.",
       "useWhen": [
         "You need to understand a compiled app, binary, or packaged runtime.",
@@ -1497,7 +1497,7 @@
       "setup": "Run `npx rea-agents setup` to register the MCP server and refresh the matching instructions.",
       "signal": "Part of morluto/rea",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active",
       "upstreamName": "reverse-engineer-anything"
     },
@@ -1912,7 +1912,7 @@
       ],
       "signal": "Part of vercel-labs/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active",
       "upstreamName": "vercel-react-view-transitions"
     },
@@ -2065,7 +2065,7 @@
       "setup": "Requires an authenticated gh CLI and the full-send workflow.",
       "signal": "Part of t3dotgg/tstack",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-10",
       "status": "active"
     },
     {

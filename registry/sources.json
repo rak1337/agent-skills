@@ -9,7 +9,7 @@
       "author": "mattpocock/skills",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "5beb35b",
+      "commit": "4ae2317",
       "defaultBranch": "main",
       "whyTrust": "Small, composable engineering skills; one of the most-installed independent packs on skills.sh.",
       "homepage": "https://www.aihero.dev/skills-newsletter"
@@ -21,7 +21,7 @@
       "author": "addyosmani/agent-skills",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "aeac41d",
+      "commit": "301b02b",
       "defaultBranch": "main",
       "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates.",
       "homepage": "https://addyosmani.com"
@@ -33,7 +33,7 @@
       "author": "emilkowalski/skills",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "2d22863",
+      "commit": "715c180",
       "defaultBranch": "main",
       "whyTrust": "Design-engineering rules for motion, interfaces, and interaction detail.",
       "homepage": "https://emilkowal.ski"
@@ -45,7 +45,7 @@
       "author": "backnotprop/pstack",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "18b6c36",
+      "commit": "0854796",
       "defaultBranch": "main",
       "whyTrust": "A rigorous engineering stack ported to plain Agent Skills; strong on evidence and prose quality.",
       "homepage": "https://x.com/poteto"
@@ -69,7 +69,7 @@
       "author": "vercel-labs/agent-skills",
       "license": "MIT",
       "licensePath": "README.md",
-      "commit": "063bee9",
+      "commit": "1a2c79d",
       "defaultBranch": "main",
       "whyTrust": "First-party React, Next.js, and web interface guidance.",
       "homepage": "https://skills.sh/vercel-labs/agent-skills"
@@ -81,7 +81,7 @@
       "author": "vercel-labs/agent-browser",
       "license": "Apache-2.0",
       "licensePath": "LICENSE",
-      "commit": "372ac5c",
+      "commit": "f423bb0",
       "defaultBranch": "main",
       "whyTrust": "A Rust browser CLI built for agents, with accessibility-tree snapshots and no Playwright dependency.",
       "homepage": "https://agent-browser.dev"
@@ -93,7 +93,7 @@
       "author": "vercel-labs/skills",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "a80e4c9",
+      "commit": "26dc8e4",
       "defaultBranch": "main",
       "whyTrust": "The reference CLI and discovery skill for the open Agent Skills ecosystem.",
       "homepage": "https://skills.sh"
@@ -105,7 +105,7 @@
       "author": "anthropics/skills",
       "license": "Apache-2.0",
       "licensePath": "skills/frontend-design/LICENSE.txt",
-      "commit": "dbd4588",
+      "commit": "2c5958e",
       "defaultBranch": "main",
       "whyTrust": "Skills from the organization that originated the Agent Skills format, including design, MCP, and authoring.",
       "homepage": "https://www.anthropic.com"
@@ -117,7 +117,7 @@
       "author": "tt-a1i/archify",
       "license": "Apache-2.0",
       "licensePath": "LICENSE",
-      "commit": "81c6be8",
+      "commit": "7e45f36",
       "defaultBranch": "main",
       "whyTrust": "Typed diagram IR with validation and a standalone HTML renderer, not a Mermaid wrapper.",
       "homepage": "https://archify.si"
@@ -129,7 +129,7 @@
       "author": "t3dotgg/tstack",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "7de017b",
+      "commit": "1085050",
       "defaultBranch": "main",
       "whyTrust": "Practical PR and multi-model review workflows.",
       "homepage": "https://t3.gg"
@@ -153,7 +153,7 @@
       "author": "morluto/rea",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "ff6d96b",
+      "commit": "b2f3dc8",
       "defaultBranch": "main",
       "whyTrust": "An evidence-first reverse-engineering MCP that spans binaries, Electron, .NET, Android, and runtime behavior.",
       "homepage": "https://rea.tools"
@@ -165,7 +165,7 @@
       "author": "H190K/agent-skills-hub",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "c7d7fd7",
+      "commit": "121e7a7",
       "defaultBranch": "main",
       "whyTrust": "OpenCode-first, commit-pinned skills with measured tool behavior, pure markdown, and no scripts.",
       "homepage": "https://github.com/H190K/agent-skills-hub"
