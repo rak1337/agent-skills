@@ -65,6 +65,7 @@ The catalog deliberately does not install whole frameworks by default.
 | `shadcn/improve` | Read-only audit that writes executor plans | Complements `improve-codebase-architecture`: that one deepens modules interactively, this one ranks the whole backlog and hands it off. |
 | `kepano/obsidian-skills` | Obsidian formats and CLI | Primary for Obsidian. `json-canvas` is for canvases; Markdown diagrams use `mermaid-diagrams`. |
 | `google/elephant-goldfish-model` | Design-doc drafting and fresh-context review | External plugin. Its skills load reviewer prompts from the plugin root, so vendoring single folders breaks them. |
+| `elayadesign/ai-design-skills` | One designer's landing-page and Figma system | Specialists, in no pack. `landing-page-design` claims all web UI in its description; it is routed to landing pages only, and `frontend-design` and `emil-design-eng` stay primary for general UI. `figma-designer` is the only Figma skill and needs Figma's own skills. |
 | Written here (`skills/`) | Hub routing, docs, Mermaid, releases | Only where no upstream skill covers the job. `mermaid-diagrams` is for text diagrams in Markdown; `archify` stays primary for interactive diagrams. |
 
 When two skills solve the same job, keep one in the default and put the other in a named pack

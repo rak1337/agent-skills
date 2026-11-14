@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "repo": "https://github.com/rak1337/agent-skills",
   "categories": [
     {
@@ -200,6 +200,37 @@
         "design",
         "interface",
         "dashboard"
+      ]
+    },
+    {
+      "need": "A new landing page or marketing site",
+      "skills": [
+        "landing-page-design",
+        "frontend-design"
+      ],
+      "keywords": [
+        "landing",
+        "landing-page",
+        "marketing",
+        "waitlist",
+        "conversion",
+        "cta",
+        "hero",
+        "copywriting"
+      ]
+    },
+    {
+      "need": "Designing in Figma",
+      "skills": [
+        "figma-designer"
+      ],
+      "keywords": [
+        "figma",
+        "mockup",
+        "design-system",
+        "tokens",
+        "variables",
+        "components"
       ]
     },
     {
@@ -3646,6 +3677,70 @@
       "setup": "Requires Qt 6 qmllint for the bundled lint script.",
       "path": "vendor/titstack/quickshell/SKILL.md",
       "source": "ChrisTitusTech/titstack",
+      "license": "MIT"
+    },
+    {
+      "id": "landing-page-design",
+      "name": "Landing Page Design",
+      "category": "craft",
+      "tier": "specialist",
+      "status": "active",
+      "summary": "Builds a landing page from intake to ship: one offer and one action, a fixed section order, conversion copy rules, and a strict visual system for type, spacing, radius, motion, and states.",
+      "useWhen": [
+        "You are building a new landing page, waitlist, or marketing page from scratch.",
+        "You want conversion structure and copy settled before any layout code.",
+        "You want a fixed token system instead of the agent inventing values per section."
+      ],
+      "notFor": "General app UI, dashboards, or a project with its own design system. Its description claims all web UI and says it wins over framework defaults; scope it to landing pages, and let the project's tokens, frontend-design, and emil-design-eng lead elsewhere. Its font and color bans are taste, not rules.",
+      "tags": [
+        "landing-page",
+        "conversion",
+        "copywriting",
+        "tokens",
+        "tailwind"
+      ],
+      "pairsWith": [
+        "figma-designer",
+        "frontend-design",
+        "emil-design-eng",
+        "web-design-guidelines"
+      ],
+      "requires": [],
+      "profiles": [],
+      "invocation": "auto",
+      "path": "vendor/elayadesign/landing-page-design/SKILL.md",
+      "source": "elayadesign/ai-design-skills",
+      "license": "MIT"
+    },
+    {
+      "id": "figma-designer",
+      "name": "Figma Designer",
+      "category": "craft",
+      "tier": "specialist",
+      "status": "active",
+      "summary": "Designs in Figma through the Figma MCP with real structure: spacing and radius variables, two-layer color tokens with light and dark modes, named text styles, auto layout, and components with every state.",
+      "useWhen": [
+        "You are creating or editing screens, components, or a token system in a Figma file through the Figma MCP.",
+        "You want a Figma file a designer can maintain: variables, modes, and styles instead of hardcoded values."
+      ],
+      "notFor": "Code-only UI work, or a Figma file that already has its own system. Reuse that system; the token names and Dark mappings here are one designer's defaults.",
+      "tags": [
+        "figma",
+        "design-system",
+        "tokens",
+        "components",
+        "mcp"
+      ],
+      "pairsWith": [
+        "landing-page-design",
+        "frontend-design"
+      ],
+      "requires": [],
+      "profiles": [],
+      "invocation": "auto",
+      "setup": "Needs the Figma MCP server and Figma's own figma-use skill (plus figma-generate-design or figma-generate-library for pages and libraries). They are not in this hub.",
+      "path": "vendor/elayadesign/figma-designer/SKILL.md",
+      "source": "elayadesign/ai-design-skills",
       "license": "MIT"
     }
   ]

@@ -10,7 +10,7 @@ const catalog = buildCatalog();
 
 describe("catalog", () => {
   it("contains the selected set and no duplicates", () => {
-    expect(catalog.skills.length).toBe(86);
+    expect(catalog.skills.length).toBe(88);
     const ids = catalog.skills.map((skill) => skill.id);
     expect(new Set(ids).size).toBe(ids.length);
   });
@@ -111,6 +111,8 @@ describe("recommend", () => {
     const ops = recommend(catalog, "podman containers on a linux server", 3).map((entry) => entry.skill.id);
     expect(ops).toEqual(expect.arrayContaining(["linux-sysadmin", "podman-operator"]));
     expect(recommend(catalog, "mermaid diagram for the readme", 2)[0].skill.id).toBe("mermaid-diagrams");
+    expect(recommend(catalog, "landing page with a waitlist", 3).map((entry) => entry.skill.id)).toContain("landing-page-design");
+    expect(recommend(catalog, "figma mockup", 2)[0].skill.id).toBe("figma-designer");
   });
 
   it("returns nothing for stop words only", () => {

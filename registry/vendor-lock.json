@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-10T15:26:38.687Z",
+  "generatedAt": "2026-11-14T17:17:23.609Z",
   "sources": [
     {
       "id": "mattpocock",
@@ -108,6 +108,12 @@
       "repo": "rak1337/agent-skills",
       "commit": "local",
       "license": "Apache-2.0"
+    },
+    {
+      "id": "elayadesign",
+      "repo": "elayadesign/ai-design-skills",
+      "commit": "456d9e0",
+      "license": "MIT"
     }
   ],
   "skills": [
@@ -883,6 +889,24 @@
       "treeHash": "535da04ba4a2b1b09fbf692cb0570841164daa3d27f25b7a1ad6974f4a3776ef",
       "bytes": 16056,
       "files": 6,
+      "safety": "low"
+    },
+    {
+      "id": "landing-page-design",
+      "source": "elayadesign",
+      "path": "skills/landing-page-design",
+      "treeHash": "944359a80acdf32cf12294b4e03b174f1dcd573fabfb15cf4f3d445ef93ae9fb",
+      "bytes": 22115,
+      "files": 1,
+      "safety": "low"
+    },
+    {
+      "id": "figma-designer",
+      "source": "elayadesign",
+      "path": "skills/figma-designer",
+      "treeHash": "2ef408ed29889fdc00d11d8047c0e80387900e1eaa46aaa1bb800a703b0384cb",
+      "bytes": 22079,
+      "files": 1,
       "safety": "low"
     }
   ]

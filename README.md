@@ -3,7 +3,7 @@
 A skill hub for coding agents. When you start a project, the agent reads this hub, picks the few
 skills the work needs, installs them into the project, and writes down what it picked and why.
 
-- 86 skills: 81 vendored from 17 pinned upstream repos and 5 written here.
+- 88 skills: 83 vendored from 18 pinned upstream repos and 5 written here.
 - 10 categories and 15 packs.
 - An agent-readable index ([`INDEX.md`](INDEX.md), [`index.json`](index.json)) and a router skill
   ([`skill-hub`](skills/skill-hub/SKILL.md)).

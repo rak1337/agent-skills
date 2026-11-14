@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-10",
+  "updatedAt": "2026-11-14",
   "sources": [
     {
       "id": "mattpocock",
@@ -218,6 +218,18 @@
       "whyTrust": "Written in this repository to fill gaps the upstream sources leave: routing a project to skills, project docs, Mermaid, and releases.",
       "homepage": "https://github.com/rak1337/agent-skills",
       "local": true
+    },
+    {
+      "id": "elayadesign",
+      "repo": "elayadesign/ai-design-skills",
+      "url": "https://github.com/elayadesign/ai-design-skills",
+      "author": "elayadesign/ai-design-skills",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "commit": "456d9e0",
+      "defaultBranch": "main",
+      "whyTrust": "A designer's own fixed visual system written as two plain Markdown skills, with a CI validator and no scripts in the skill folders. Young (16 commits, October 2026), so it is pinned and watched.",
+      "homepage": "https://github.com/elayadesign/ai-design-skills"
     }
   ]
 }

@@ -21,6 +21,7 @@ agent-skills vendors the skill folders listed below. Each folder retains its ups
 | [ChrisTitusTech/titstack](https://github.com/ChrisTitusTech/titstack) | MIT | `bd3a1db` |
 | [shadcn/improve](https://github.com/shadcn/improve) | MIT | `cac56e1` |
 | [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) | MIT | `3ccff53` |
+| [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills) | MIT | `456d9e0` |
 
 ## Notes
 
@@ -35,3 +36,4 @@ agent-skills vendors the skill folders listed below. Each folder retains its ups
   vendored.
 - Skills under `skills/` are written in this repository and are Apache-2.0.
 - No upstream material is relicensed by agent-skills. The Apache-2.0 license at the repository root covers only agent-skills' own code and metadata.
+- `elayadesign/ai-design-skills` `landing-page-design` adapts parts of `Leonxlnx/taste-skill` (MIT); the upstream credit and license text are kept at the end of its `SKILL.md`.

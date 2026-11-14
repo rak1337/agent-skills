@@ -2,13 +2,27 @@
 
 ## Unreleased
 
+
+## 1.2.0 — 2026-11-14
+
+Two design skills from `elayadesign/ai-design-skills`, and a hub that keeps itself current.
+
 ### Added
+- `landing-page-design`: intake, section order, conversion copy, and a fixed visual system for a
+  new landing page. Routed to landing pages only; its own description claims all web UI.
+- `figma-designer`: designs in Figma through the Figma MCP with variables, light and dark modes,
+  text styles, auto layout, and full component states. Needs Figma's own skills.
+- Routes for landing pages and Figma work.
 - Judgment-first principle in the README, `AGENTS.md`, `INDEX.md`, `skill-hub`, and the workflow
   skill: skills are dated advice, and the model's own judgment comes before them.
 - `skill-hub` checks hub freshness on every new project and runs a read-only upstream check when
   the last one is over a week old.
 - `refresh --check` lists untracked skill folders in upstream sources as candidates.
 - `docs/weekly.md` documents the scheduled weekly run and the discovery step.
+
+### Changed
+- Weekly refresh of 2026-11-10 applied: new upstream pins and reviewed skill changes, recorded in
+  `reports/refresh-2026-11-10.md`.
 
 
 ## 1.1.0 — 2026-11-10

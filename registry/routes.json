@@ -10,6 +10,8 @@
     { "need": "Designing module boundaries, APIs, or a domain model", "skills": ["codebase-design", "api-and-interface-design", "domain-modeling"], "keywords": ["architecture", "api", "rest", "graphql", "interface", "module", "domain", "ddd", "boundary"] },
     { "need": "Auditing an existing or inherited codebase", "skills": ["improve", "improve-codebase-architecture", "how"], "keywords": ["audit", "legacy", "inherited", "tech-debt", "refactor", "onboarding", "understand"] },
     { "need": "Web UI or frontend work", "skills": ["emil-design-eng", "frontend-design", "web-design-guidelines", "break-ui"], "keywords": ["ui", "frontend", "web", "website", "landing", "css", "tailwind", "design", "interface", "dashboard"] },
+    { "need": "A new landing page or marketing site", "skills": ["landing-page-design", "frontend-design"], "keywords": ["landing", "landing-page", "marketing", "waitlist", "conversion", "cta", "hero", "copywriting"] },
+    { "need": "Designing in Figma", "skills": ["figma-designer"], "keywords": ["figma", "mockup", "design-system", "tokens", "variables", "components"] },
     { "need": "React or Next.js", "skills": ["react-best-practices", "composition-patterns", "react-view-transitions"], "keywords": ["react", "next", "nextjs", "jsx", "tsx", "components"] },
     { "need": "Motion and animation", "skills": ["animate", "review-animations"], "keywords": ["animation", "motion", "transitions", "framer"] },
     { "need": "Mobile web or a web app that should feel native", "skills": ["mobile-native"], "keywords": ["mobile", "pwa", "ios", "android", "phone", "touch"] },

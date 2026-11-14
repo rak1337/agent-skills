@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-10",
+  "updatedAt": "2026-11-14",
   "skills": [
     {
       "id": "grilling",
@@ -3160,6 +3160,78 @@
       "setup": "Requires Qt 6 qmllint for the bundled lint script.",
       "addedAt": "2026-11-10",
       "lastReviewed": "2026-11-10",
+      "status": "active"
+    },
+    {
+      "id": "landing-page-design",
+      "name": "Landing Page Design",
+      "summary": "Builds a landing page from intake to ship: one offer and one action, a fixed section order, conversion copy rules, and a strict visual system for type, spacing, radius, motion, and states.",
+      "why": "Most landing-page prompts produce a generic hero and three cards. This one makes the agent ask for the offer, audience, objections, and proof first, pick one of four layouts and say why, and return an outline and copy before code. Its visual half resolves every size, gap, radius, and curve to a named table, and it forbids invented prices, stats, and testimonials. The trade-off is that the visual values are one designer's house style.",
+      "useWhen": [
+        "You are building a new landing page, waitlist, or marketing page from scratch.",
+        "You want conversion structure and copy settled before any layout code.",
+        "You want a fixed token system instead of the agent inventing values per section."
+      ],
+      "notFor": "General app UI, dashboards, or a project with its own design system. Its description claims all web UI and says it wins over framework defaults; scope it to landing pages, and let the project's tokens, frontend-design, and emil-design-eng lead elsewhere. Its font and color bans are taste, not rules.",
+      "category": "craft",
+      "tier": "specialist",
+      "source": {
+        "id": "elayadesign",
+        "path": "skills/landing-page-design"
+      },
+      "requires": [],
+      "pairsWith": [
+        "figma-designer",
+        "frontend-design",
+        "emil-design-eng",
+        "web-design-guidelines"
+      ],
+      "profiles": [],
+      "tags": [
+        "landing-page",
+        "conversion",
+        "copywriting",
+        "tokens",
+        "tailwind"
+      ],
+      "signal": "Part of elayadesign/ai-design-skills; listed on skills.sh",
+      "addedAt": "2026-11-14",
+      "lastReviewed": "2026-11-14",
+      "status": "active"
+    },
+    {
+      "id": "figma-designer",
+      "name": "Figma Designer",
+      "summary": "Designs in Figma through the Figma MCP with real structure: spacing and radius variables, two-layer color tokens with light and dark modes, named text styles, auto layout, and components with every state.",
+      "why": "Agents driving Figma tend to type raw numbers and hex values into loose frames. This skill makes it check the file's existing variables and libraries first, set up foundations before screens, bind every fill, gap, and radius to a variable, build buttons as a full type-by-state component set, and run a checklist before reporting. It adds design rules on top of Figma's own skills rather than restating the Plugin API.",
+      "useWhen": [
+        "You are creating or editing screens, components, or a token system in a Figma file through the Figma MCP.",
+        "You want a Figma file a designer can maintain: variables, modes, and styles instead of hardcoded values."
+      ],
+      "notFor": "Code-only UI work, or a Figma file that already has its own system. Reuse that system; the token names and Dark mappings here are one designer's defaults.",
+      "category": "craft",
+      "tier": "specialist",
+      "source": {
+        "id": "elayadesign",
+        "path": "skills/figma-designer"
+      },
+      "requires": [],
+      "pairsWith": [
+        "landing-page-design",
+        "frontend-design"
+      ],
+      "profiles": [],
+      "tags": [
+        "figma",
+        "design-system",
+        "tokens",
+        "components",
+        "mcp"
+      ],
+      "setup": "Needs the Figma MCP server and Figma's own figma-use skill (plus figma-generate-design or figma-generate-library for pages and libraries). They are not in this hub.",
+      "signal": "Part of elayadesign/ai-design-skills; listed on skills.sh",
+      "addedAt": "2026-11-14",
+      "lastReviewed": "2026-11-14",
       "status": "active"
     }
   ]
