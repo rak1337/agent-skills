@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-14T17:17:23.609Z",
+  "generatedAt": "2026-11-17T20:58:38.593Z",
   "sources": [
     {
       "id": "mattpocock",
@@ -16,7 +16,7 @@
     {
       "id": "emilkowalski",
       "repo": "emilkowalski/skills",
-      "commit": "715c180",
+      "commit": "64eb3de",
       "license": "MIT"
     },
     {
@@ -274,8 +274,8 @@
       "id": "emil-design-eng",
       "source": "emilkowalski",
       "path": "skills/emil-design-eng",
-      "treeHash": "7ff4377666dee33b7dc894f10ea35b60dc0af9f59ab3b0dbe2179c3d531f2468",
-      "bytes": 27509,
+      "treeHash": "affe7d211378e3af446572c5e73e687121b26e912a8449ea5aea2b33599c8811",
+      "bytes": 28257,
       "files": 1,
       "safety": "low"
     },
@@ -283,8 +283,8 @@
       "id": "animate",
       "source": "emilkowalski",
       "path": "skills/animate",
-      "treeHash": "ba0f1ee37132a5d1d33122a8ffcb1b0e7c1d9bbfaf342b7547fdb22ac6af383e",
-      "bytes": 19867,
+      "treeHash": "9ed1cb9472ac6d83549ab0714eddb7ee3b123b19d1ea7982a837aaac4cac02d8",
+      "bytes": 20182,
       "files": 2,
       "safety": "low"
     },
@@ -292,8 +292,8 @@
       "id": "review-animations",
       "source": "emilkowalski",
       "path": "skills/review-animations",
-      "treeHash": "31f3c6dd28d9e11d31a66ea040650cf7c23c599a4bba8d0a5f332e12cf4110fe",
-      "bytes": 18455,
+      "treeHash": "49bb0ae215623f12f8fb5fe3890a423b800aecf721d7457588114a0b223e21a4",
+      "bytes": 18656,
       "files": 2,
       "safety": "low"
     },
@@ -301,8 +301,8 @@
       "id": "mobile-native",
       "source": "emilkowalski",
       "path": "skills/mobile-native",
-      "treeHash": "952dad47a2f9683f93f3afc47bf24b2d4fd11bbca60432667b18d76383fa07b2",
-      "bytes": 16838,
+      "treeHash": "e7e77032273082652f728f9ebbd8e450ea38e6ef67262263f3c2a743ff905301",
+      "bytes": 16904,
       "files": 1,
       "safety": "low"
     },
@@ -310,8 +310,8 @@
       "id": "break-ui",
       "source": "emilkowalski",
       "path": "skills/break-ui",
-      "treeHash": "7cfa3cc21210099fa7ab9b2e7968b9f8674cac8f0f495240715f2561b0846883",
-      "bytes": 22648,
+      "treeHash": "6cb4cbf0aeb953d4ec9df20d4762badeb548af76ca1d30fa0da360cd435540f3",
+      "bytes": 22875,
       "files": 2,
       "safety": "low"
     },

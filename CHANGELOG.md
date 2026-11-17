@@ -3,6 +3,22 @@
 ## Unreleased
 
 
+## 1.2.1 — 2026-11-18
+
+Emil Kowalski's design skills updated to upstream `64eb3de`.
+
+### Changed
+- `emil-design-eng`, `animate`, `review-animations`, `mobile-native`, and `break-ui` now match
+  upstream, which fixed wrong APIs and contradictions between the skills:
+  - The Motion spring example uses `motion/react` and `useTransform`.
+  - Modals, drawers, sheets, and toasts are stated exceptions to the 300ms limit.
+  - `clip-path` and measured-height accordions are allowed beside `transform` and `opacity`.
+  - Examples use the `--ease-out` token, and stagger delays are non-uniform.
+- `emil-design-eng` has a new description that says when to use it and defers to narrower skills.
+- Some of these skills now link to `choreograph` and `pick-ui-library`, which this hub does not
+  include yet. The surrounding text still says what to do.
+
+
 ## 1.2.0 — 2026-11-14
 
 Two design skills from `elayadesign/ai-design-skills`, and a hub that keeps itself current.
