@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-17T20:58:38.593Z",
+  "generatedAt": "2026-11-25T15:44:40.487Z",
   "sources": [
     {
       "id": "mattpocock",
       "repo": "mattpocock/skills",
-      "commit": "4ae2317",
+      "commit": "6f7f783",
       "license": "MIT"
     },
     {
       "id": "addyosmani",
       "repo": "addyosmani/agent-skills",
-      "commit": "301b02b",
+      "commit": "e997ac5",
       "license": "MIT"
     },
     {
@@ -22,7 +22,7 @@
     {
       "id": "pstack",
       "repo": "backnotprop/pstack",
-      "commit": "0854796",
+      "commit": "2a56216",
       "license": "MIT"
     },
     {
@@ -34,25 +34,25 @@
     {
       "id": "vercel-labs",
       "repo": "vercel-labs/agent-skills",
-      "commit": "1a2c79d",
+      "commit": "5a37a63",
       "license": "MIT"
     },
     {
       "id": "vercel-labs-browser",
       "repo": "vercel-labs/agent-browser",
-      "commit": "f423bb0",
+      "commit": "f0a9835",
       "license": "Apache-2.0"
     },
     {
       "id": "vercel-labs-skills",
       "repo": "vercel-labs/skills",
-      "commit": "26dc8e4",
+      "commit": "57217cf",
       "license": "MIT"
     },
     {
       "id": "anthropic",
       "repo": "anthropics/skills",
-      "commit": "2c5958e",
+      "commit": "e4bb5d9",
       "license": "Apache-2.0"
     },
     {
@@ -64,7 +64,7 @@
     {
       "id": "t3dotgg",
       "repo": "t3dotgg/tstack",
-      "commit": "1085050",
+      "commit": "11e37a7",
       "license": "MIT"
     },
     {
@@ -76,13 +76,13 @@
     {
       "id": "rea",
       "repo": "morluto/rea",
-      "commit": "b2f3dc8",
+      "commit": "83e7fe7",
       "license": "MIT"
     },
     {
       "id": "h190k",
       "repo": "H190K/agent-skills-hub",
-      "commit": "121e7a7",
+      "commit": "146b0ff",
       "license": "MIT"
     },
     {
@@ -99,8 +99,8 @@
     },
     {
       "id": "kepano",
-      "repo": "kepano/obsidian-skills",
-      "commit": "3ccff53",
+      "repo": "obsidianmd/obsidian-skills",
+      "commit": "b110b2f",
       "license": "MIT"
     },
     {
@@ -130,8 +130,8 @@
       "id": "constraint-driven-development",
       "source": "addyosmani",
       "path": "skills/constraint-driven-development",
-      "treeHash": "ab070d8736f1c472f3976a4fb8ce200c193af8c36aa7adf8a04e7f88a96b11e4",
-      "bytes": 34844,
+      "treeHash": "1d5c352ce431f90e4d00d2431c771af640e08f64d223024d965920a0e692da12",
+      "bytes": 35640,
       "files": 3,
       "safety": "review"
     },
@@ -139,8 +139,8 @@
       "id": "spec-driven-development",
       "source": "addyosmani",
       "path": "skills/spec-driven-development",
-      "treeHash": "f5d2a99cfa4ed16fcc83aac3ac1acd58bd84ea79596687d4e1fddeee0d0926b9",
-      "bytes": 13099,
+      "treeHash": "70a5aa76559c0db17f265bfa2f65d94fe7981c44918b654fab3fbb72c3cb04f8",
+      "bytes": 17003,
       "files": 1,
       "safety": "low"
     },
@@ -148,9 +148,9 @@
       "id": "planning-and-task-breakdown",
       "source": "addyosmani",
       "path": "skills/planning-and-task-breakdown",
-      "treeHash": "34768342dbf3b84e2440fc8dd11fed23f099c605fdfd7edf57317ec9159ce82d",
-      "bytes": 10564,
-      "files": 1,
+      "treeHash": "ffd51120ccac6b70fa5cd431e4dd7a056fb3ff6cced74e44ffab9c972060974b",
+      "bytes": 14476,
+      "files": 2,
       "safety": "low"
     },
     {
@@ -166,9 +166,9 @@
       "id": "incremental-implementation",
       "source": "addyosmani",
       "path": "skills/incremental-implementation",
-      "treeHash": "037857b2d81c5e709cccafa850d8a394f3d6441407cd77bf9c18548847a9dab5",
-      "bytes": 9629,
-      "files": 1,
+      "treeHash": "3b7c4af01601b570f34e042ab58c46b6f6cf6ac2597b81fac7dfbe5bb1f9efc1",
+      "bytes": 13428,
+      "files": 2,
       "safety": "review"
     },
     {
@@ -184,9 +184,9 @@
       "id": "doubt-driven-development",
       "source": "addyosmani",
       "path": "skills/doubt-driven-development",
-      "treeHash": "8db42775dd2aae841c99779ebd62fbbc05b6c4006ead15eae29bd577ffcf296d",
-      "bytes": 16753,
-      "files": 1,
+      "treeHash": "099f5d1f108d69233b2a8f67708b31982306c8b012b84ff63340d33bc72f9a8f",
+      "bytes": 34956,
+      "files": 2,
       "safety": "low"
     },
     {
@@ -220,8 +220,8 @@
       "id": "domain-modeling",
       "source": "mattpocock",
       "path": "skills/engineering/domain-modeling",
-      "treeHash": "18a9314d338b8135e4108d1d31d2fd57ad289cf8bf31d2acd6a6f3053ac22a38",
-      "bytes": 8480,
+      "treeHash": "bcec95a993c38da4263c0b528a6f28b26d7f42fbbe81698e3025d4afbd0eaeb8",
+      "bytes": 8684,
       "files": 4,
       "safety": "low"
     },
@@ -247,27 +247,27 @@
       "id": "security-and-hardening",
       "source": "addyosmani",
       "path": "skills/security-and-hardening",
-      "treeHash": "9b7fc52f3f3115f6ee1f63271057067df2f6e12d72c2f0b6481b70594cf64b32",
-      "bytes": 30930,
-      "files": 2,
+      "treeHash": "b41fd8d629e60acdf2ab9404143b088ccb02b3743a3d58311547f14e35e2f404",
+      "bytes": 46685,
+      "files": 3,
       "safety": "review"
     },
     {
       "id": "performance-optimization",
       "source": "addyosmani",
       "path": "skills/performance-optimization",
-      "treeHash": "68642b529c4175bdae376c1144dd71aeae6cc7a250bad2f013d084302ad9eb1a",
-      "bytes": 26475,
-      "files": 2,
+      "treeHash": "40efa10ed6a89a025f077046c482838102306e7889555f791cb0f29081e86dbf",
+      "bytes": 39771,
+      "files": 3,
       "safety": "low"
     },
     {
       "id": "web-design-guidelines",
       "source": "vercel-labs",
       "path": "skills/web-design-guidelines",
-      "treeHash": "f3bc47f890f42a44db1007ab390709ec368e4b8c089baee6b0007182236ac474",
-      "bytes": 1231,
-      "files": 1,
+      "treeHash": "fcbcb524bfd79565d5140f0e6e29d36a88359b408551f1d27240b6c9cdb5b130",
+      "bytes": 10132,
+      "files": 2,
       "safety": "low"
     },
     {
@@ -337,9 +337,9 @@
       "id": "unslop",
       "source": "pstack",
       "path": "skills/unslop",
-      "treeHash": "e7713c9212c094596766638b2faf63036b26cfa2fb485802eb9e954ffacde372",
-      "bytes": 5827,
-      "files": 1,
+      "treeHash": "8949034993cdccb710f9823ff18dbd7acfe56eb668a9ce15f26b03c1435d8383",
+      "bytes": 2522,
+      "files": 2,
       "safety": "low"
     },
     {
@@ -355,9 +355,9 @@
       "id": "show-me-your-work",
       "source": "pstack",
       "path": "skills/show-me-your-work",
-      "treeHash": "4054ff8b563c32006a582d184c9b305ede938d4ea45e18383202519343d1258e",
-      "bytes": 8270,
-      "files": 3,
+      "treeHash": "02e487ec37865324175c2f71d6acbce836dc9126e9b5f8487ec5e841ef1eedc1",
+      "bytes": 8383,
+      "files": 4,
       "safety": "review"
     },
     {
@@ -373,8 +373,8 @@
       "id": "documentation-and-adrs",
       "source": "addyosmani",
       "path": "skills/documentation-and-adrs",
-      "treeHash": "fdf01f7f183bc89527b34fffb4f0e8e0d2595738bd40eada01cb49539f834718",
-      "bytes": 10999,
+      "treeHash": "cd2b57ecf22351923a0474c990c3bbaeee8a0b831afc2a32c8b386faa49a85ee",
+      "bytes": 12594,
       "files": 1,
       "safety": "low"
     },
@@ -427,8 +427,8 @@
       "id": "council",
       "source": "t3dotgg",
       "path": "skills/council",
-      "treeHash": "3069f2eaa9e02716169445caf45b9b3839a9828636252d437bda93984ceb782e",
-      "bytes": 2163,
+      "treeHash": "a4bed69c85709eba92d894f0a48ea3c8781228421bd40e2dd60bd702f02eeb2b",
+      "bytes": 2512,
       "files": 1,
       "safety": "low"
     },
@@ -445,8 +445,8 @@
       "id": "agent-browser",
       "source": "vercel-labs-browser",
       "path": "skills/agent-browser",
-      "treeHash": "6c6b0d33259db0427408443cf0cc2e5674538e628ad3fde51e6ae252cf647215",
-      "bytes": 3220,
+      "treeHash": "bb10760ef4a133f773d663dcf6085af2e4b45846822e8f1794daefe01efa1821",
+      "bytes": 3306,
       "files": 1,
       "safety": "low"
     },
@@ -472,8 +472,8 @@
       "id": "rea",
       "source": "rea",
       "path": ".agents/skills/reverse-engineer-anything",
-      "treeHash": "7fb71ef91265ec079b38b6fd6f7b0182c51d063d15643acb5a297285a2dcd031",
-      "bytes": 238449,
+      "treeHash": "a356eba07134dd2babd3496c7d0ca0553b8744bd80c0ee76d0354eb1cde339db",
+      "bytes": 241501,
       "files": 9,
       "safety": "low"
     },
@@ -499,9 +499,9 @@
       "id": "reflect",
       "source": "pstack",
       "path": "skills/reflect",
-      "treeHash": "6e6f1de19593b453616cef690f4676612a4bbc837be1c7872f2616b589bf041d",
-      "bytes": 23125,
-      "files": 5,
+      "treeHash": "424cf46931ff78ea64f7f9a76e30687802e7f3b155d2bf670fe603b9edb27f4b",
+      "bytes": 1887,
+      "files": 2,
       "safety": "low"
     },
     {
@@ -687,54 +687,54 @@
     {
       "id": "obsidian-markdown",
       "source": "kepano",
-      "path": "skills/obsidian-markdown",
-      "treeHash": "dd1f743ff755f0b472ec73b4f1f451342f149b58d8556fb07874665ce988368c",
-      "bytes": 8615,
+      "path": "plugins/obsidian/skills/obsidian-markdown",
+      "treeHash": "a8970912df1b845fcb37fe9552f4a4df44650c13ff20aa1e1d34d4537b66795b",
+      "bytes": 9680,
       "files": 4,
       "safety": "low"
     },
     {
       "id": "obsidian-bases",
       "source": "kepano",
-      "path": "skills/obsidian-bases",
-      "treeHash": "961677a303532498416463c804aa55bc9a4b58fd49fa39b4488654363d8c498f",
-      "bytes": 20565,
+      "path": "plugins/obsidian/skills/obsidian-bases",
+      "treeHash": "d24ec8136661b4e65ede17c0fbbac98dec407de0e2423f7e4476c77b08f34e0f",
+      "bytes": 24659,
       "files": 2,
       "safety": "low"
     },
     {
       "id": "json-canvas",
       "source": "kepano",
-      "path": "skills/json-canvas",
-      "treeHash": "88737ed26c1485422688b8baf27029a6bd43540afcb15c8bd15ea212fffceec9",
-      "bytes": 14100,
+      "path": "plugins/obsidian/skills/json-canvas",
+      "treeHash": "379bb474fa3213ae050280b93b8058971da482d234da44eb29548a5c5aa51fc1",
+      "bytes": 15224,
       "files": 2,
       "safety": "low"
     },
     {
       "id": "obsidian-cli",
       "source": "kepano",
-      "path": "skills/obsidian-cli",
-      "treeHash": "58fec9d58ebc0c4ddbbdecf49a43fbdb2748b81729382708f84269fa84104564",
-      "bytes": 3183,
+      "path": "plugins/obsidian/skills/obsidian-cli",
+      "treeHash": "0d3d0c60bf01c46e5c84abb9e91900eb46b5f7d8cbe169bbed1121da1416a5e5",
+      "bytes": 6412,
       "files": 1,
       "safety": "low"
     },
     {
       "id": "defuddle",
       "source": "kepano",
-      "path": "skills/defuddle",
-      "treeHash": "3d52ffc7f4e446cfd52270165364a5cb2746a0b1718e41301d884020124ca235",
-      "bytes": 831,
+      "path": "plugins/obsidian/skills/defuddle",
+      "treeHash": "43e11cb03ffefec0b8b7ac8247d5bc3eed1938c7fc2989b520d7d5c718679be4",
+      "bytes": 961,
       "files": 1,
       "safety": "low"
     },
     {
       "id": "knap",
       "source": "kepano",
-      "path": "skills/knap",
-      "treeHash": "50c560c77d298dc7c0b5c4c434b77360f7c4f6996ee2f39391467a5decded4ba",
-      "bytes": 3942,
+      "path": "plugins/obsidian/skills/knap",
+      "treeHash": "3e44f9663f956771700a343d74ddb59cf2230ec59229e3cab3765c2a8076eeb6",
+      "bytes": 4108,
       "files": 1,
       "safety": "low"
     },

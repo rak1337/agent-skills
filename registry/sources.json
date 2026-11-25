@@ -9,7 +9,7 @@
       "author": "mattpocock/skills",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "4ae2317",
+      "commit": "6f7f783",
       "defaultBranch": "main",
       "whyTrust": "Small, composable engineering skills; one of the most-installed independent packs on skills.sh.",
       "homepage": "https://www.aihero.dev/skills-newsletter"
@@ -21,7 +21,7 @@
       "author": "addyosmani/agent-skills",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "301b02b",
+      "commit": "e997ac5",
       "defaultBranch": "main",
       "whyTrust": "A complete lifecycle pack with anti-rationalization and verification gates.",
       "homepage": "https://addyosmani.com"
@@ -45,7 +45,7 @@
       "author": "backnotprop/pstack",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "0854796",
+      "commit": "2a56216",
       "defaultBranch": "main",
       "whyTrust": "A rigorous engineering stack ported to plain Agent Skills; strong on evidence and prose quality.",
       "homepage": "https://x.com/poteto"
@@ -69,7 +69,7 @@
       "author": "vercel-labs/agent-skills",
       "license": "MIT",
       "licensePath": "README.md",
-      "commit": "1a2c79d",
+      "commit": "5a37a63",
       "defaultBranch": "main",
       "whyTrust": "First-party React, Next.js, and web interface guidance.",
       "homepage": "https://skills.sh/vercel-labs/agent-skills"
@@ -81,7 +81,7 @@
       "author": "vercel-labs/agent-browser",
       "license": "Apache-2.0",
       "licensePath": "LICENSE",
-      "commit": "f423bb0",
+      "commit": "f0a9835",
       "defaultBranch": "main",
       "whyTrust": "A Rust browser CLI built for agents, with accessibility-tree snapshots and no Playwright dependency.",
       "homepage": "https://agent-browser.dev"
@@ -93,7 +93,7 @@
       "author": "vercel-labs/skills",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "26dc8e4",
+      "commit": "57217cf",
       "defaultBranch": "main",
       "whyTrust": "The reference CLI and discovery skill for the open Agent Skills ecosystem.",
       "homepage": "https://skills.sh"
@@ -105,7 +105,7 @@
       "author": "anthropics/skills",
       "license": "Apache-2.0",
       "licensePath": "skills/frontend-design/LICENSE.txt",
-      "commit": "2c5958e",
+      "commit": "e4bb5d9",
       "defaultBranch": "main",
       "whyTrust": "Skills from the organization that originated the Agent Skills format, including design, MCP, and authoring.",
       "homepage": "https://www.anthropic.com"
@@ -129,7 +129,7 @@
       "author": "t3dotgg/tstack",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "1085050",
+      "commit": "11e37a7",
       "defaultBranch": "main",
       "whyTrust": "Practical PR and multi-model review workflows.",
       "homepage": "https://t3.gg"
@@ -153,7 +153,7 @@
       "author": "morluto/rea",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "b2f3dc8",
+      "commit": "83e7fe7",
       "defaultBranch": "main",
       "whyTrust": "An evidence-first reverse-engineering MCP that spans binaries, Electron, .NET, Android, and runtime behavior.",
       "homepage": "https://rea.tools"
@@ -165,7 +165,7 @@
       "author": "H190K/agent-skills-hub",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "121e7a7",
+      "commit": "146b0ff",
       "defaultBranch": "main",
       "whyTrust": "OpenCode-first, commit-pinned skills with measured tool behavior, pure markdown, and no scripts.",
       "homepage": "https://github.com/H190K/agent-skills-hub"
@@ -196,14 +196,14 @@
     },
     {
       "id": "kepano",
-      "repo": "kepano/obsidian-skills",
-      "url": "https://github.com/kepano/obsidian-skills",
-      "author": "kepano/obsidian-skills",
+      "repo": "obsidianmd/obsidian-skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "author": "obsidianmd/obsidian-skills",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "3ccff53",
+      "commit": "b110b2f",
       "defaultBranch": "main",
-      "whyTrust": "Skills for Obsidian's open file formats, written by Obsidian's CEO, with reference files for the full syntax.",
+      "whyTrust": "Obsidian's official skills for its open file formats, started by Obsidian's CEO, with reference files for the full syntax.",
       "homepage": "https://obsidian.md"
     },
     {

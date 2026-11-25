@@ -247,7 +247,7 @@
       "id": "obsidian",
       "name": "Obsidian",
       "shorthand": "6 skills",
-      "description": "The complete kepano/obsidian-skills set: Obsidian Markdown, Bases, JSON Canvas, the Obsidian CLI, and web-to-Markdown capture with Defuddle and Knap.",
+      "description": "The complete obsidianmd/obsidian-skills set: Obsidian Markdown, Bases, JSON Canvas, the Obsidian CLI, and web-to-Markdown capture with Defuddle and Knap.",
       "useWhen": "Your notes, research, or second brain live in an Obsidian vault.",
       "skills": [
         "obsidian-markdown",

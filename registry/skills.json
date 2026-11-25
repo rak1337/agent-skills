@@ -75,18 +75,19 @@
       ],
       "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-11-10",
+      "lastReviewed": "2026-11-25",
       "status": "active"
     },
     {
       "id": "spec-driven-development",
       "name": "Spec-Driven Development",
       "summary": "Writes a real PRD before code: objectives, commands, structure, style, testing, and boundaries.",
-      "why": "A spec that an agent can execute is more than a feature description. This one records the operating contract for the project, including how to run it and what is out of scope, so later sessions do not re-litigate the basics.",
+      "why": "A spec that an agent can execute is more than a feature description. This one records the operating contract for the project, including how to run it and what is out of scope, so later sessions do not re-litigate the basics. It now scopes a V1 against a written V2 list and records later changes as delta specs instead of rewriting the original.",
       "useWhen": [
         "Starting a new project, feature, or significant change with no written spec.",
         "A plan keeps drifting because scope and commands live only in chat.",
-        "You want a reviewable artifact before implementation."
+        "You want a reviewable artifact before implementation.",
+        "An existing spec needs a change recorded as a delta, not a rewrite."
       ],
       "notFor": "A one-line fix, or a project that already has a current spec and task list.",
       "category": "think",
@@ -114,7 +115,7 @@
       ],
       "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-11-10",
+      "lastReviewed": "2026-11-25",
       "status": "active"
     },
     {
@@ -153,7 +154,7 @@
       ],
       "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-25",
       "status": "active"
     },
     {
@@ -230,7 +231,7 @@
       ],
       "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-25",
       "status": "active"
     },
     {
@@ -307,7 +308,7 @@
       ],
       "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-11-10",
+      "lastReviewed": "2026-11-25",
       "status": "active"
     },
     {
@@ -452,7 +453,7 @@
       ],
       "signal": "Reference skill used by the architecture workflow",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-25",
       "status": "active"
     },
     {
@@ -570,7 +571,7 @@
       ],
       "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-11-10",
+      "lastReviewed": "2026-11-25",
       "status": "active"
     },
     {
@@ -604,7 +605,7 @@
       ],
       "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-11-10",
+      "lastReviewed": "2026-11-25",
       "status": "active"
     },
     {
@@ -640,7 +641,7 @@
       ],
       "signal": "Part of vercel-labs/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-25",
       "status": "active"
     },
     {
@@ -936,7 +937,7 @@
       ],
       "signal": "Part of backnotprop/pstack",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-25",
       "status": "active",
       "invocation": "manual"
     },
@@ -1012,7 +1013,7 @@
       ],
       "signal": "Part of backnotprop/pstack",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-25",
       "status": "active",
       "invocation": "manual"
     },
@@ -1056,11 +1057,12 @@
       "id": "documentation-and-adrs",
       "name": "Documentation and ADRs",
       "summary": "Records the why behind architectural decisions and keeps docs attached to the code they describe.",
-      "why": "Most documentation records what changed, not why. This skill writes decision records with context and consequences, and places them where a future agent will actually find them.",
+      "why": "Most documentation records what changed, not why. This skill writes decision records with context and consequences, and places them where a future agent will actually find them. It also checks for doc drift with git, comparing when a doc last changed against the code it describes.",
       "useWhen": [
         "Making an architectural decision or changing a public API.",
         "Shipping a feature that needs operator or user documentation.",
-        "A future session will need the reasoning, not just the diff."
+        "A future session will need the reasoning, not just the diff.",
+        "You suspect the docs no longer match the code."
       ],
       "notFor": "A trivial change with no durable decision behind it.",
       "category": "document",
@@ -1087,7 +1089,7 @@
       ],
       "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-11-10",
+      "lastReviewed": "2026-11-25",
       "status": "active"
     },
     {
@@ -1309,7 +1311,7 @@
       "setup": "Needs a harness that can run subagents on three providers.",
       "signal": "Part of t3dotgg/tstack",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-11-10",
+      "lastReviewed": "2026-11-25",
       "status": "active"
     },
     {
@@ -1350,8 +1352,9 @@
       "setup": "Bundled Node CLI. No install step beyond this repo.",
       "signal": "130K+ installs on skills.sh",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-11-10",
-      "status": "active"
+      "lastReviewed": "2026-11-25",
+      "status": "watch",
+      "notes": "Pin held at 7e45f36 on 2026-11-25. Upstream 3.3.2 changes the trigger and makes explainer pages proactive by default, injects an update notice with an agent prompt pointing at archify.si/llms.txt into shared HTML, and adds a local code-analysis server and a pull-request module. Re-review before moving the pin; the pinned version is unchanged and still installable."
     },
     {
       "id": "agent-browser",
@@ -1389,7 +1392,7 @@
       "setup": "Run `npm i -g agent-browser && agent-browser install` once. The skill is a stub that loads the version-matched guide from the CLI.",
       "signal": "1.2M installs on skills.sh",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-11-10",
+      "lastReviewed": "2026-11-25",
       "status": "active"
     },
     {
@@ -1497,7 +1500,7 @@
       "setup": "Run `npx rea-agents setup` to register the MCP server and refresh the matching instructions.",
       "signal": "Part of morluto/rea",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-11-10",
+      "lastReviewed": "2026-11-25",
       "status": "active",
       "upstreamName": "reverse-engineer-anything"
     },
@@ -1580,13 +1583,13 @@
       "id": "reflect",
       "name": "Reflect",
       "summary": "Mines a session transcript for durable learnings and routes each one to a concrete skill edit.",
-      "why": "Most corrections disappear after the session. Reflect reviews the transcript, finds repeated mistakes and preferences, and turns them into an edit to an existing skill instead of a note nobody reads.",
+      "why": "Most corrections disappear after the session. Reflect reads the transcript as data, picks out durable lessons, and proposes each as an edit to an existing skill. It asks before editing and never pushes.",
       "useWhen": [
         "A session produced a correction worth keeping.",
         "You want the skill library to improve from real work.",
         "A repeated failure suggests the instructions, not the model, need a change."
       ],
-      "notFor": "A one-off task with no reusable lesson, or a transcript you are not authorized to inspect.",
+      "notFor": "A one-off task with no reusable lesson, or a transcript you are not authorized to inspect. Outside Cursor it relies on the unvendored poteto-mode skill for transcript paths, so point it at the session file yourself.",
       "category": "meta",
       "tier": "recommended",
       "source": {
@@ -1609,7 +1612,7 @@
       ],
       "signal": "Part of backnotprop/pstack",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-25",
       "status": "active"
     },
     {
@@ -2383,7 +2386,7 @@
       "tier": "recommended",
       "source": {
         "id": "kepano",
-        "path": "skills/obsidian-markdown"
+        "path": "plugins/obsidian/skills/obsidian-markdown"
       },
       "requires": [],
       "pairsWith": [
@@ -2402,16 +2405,16 @@
       ],
       "signal": "51K stars on GitHub",
       "addedAt": "2026-11-10",
-      "lastReviewed": "2026-11-10",
+      "lastReviewed": "2026-11-25",
       "status": "active"
     },
     {
       "id": "obsidian-bases",
       "name": "Obsidian Bases",
       "summary": "Creates and edits Obsidian Bases (.base files): views, filters, formulas, and summaries over a vault's notes.",
-      "why": "Bases have their own YAML schema and formula language, and guessed syntax silently produces an empty view. This skill documents the structure and ships a full functions reference.",
+      "why": "Bases have their own YAML schema and formula language, and guessed syntax silently produces an empty view. This skill documents the structure, the table, card, list, map, and kanban views, the note. prefix rules, and ships a full functions reference.",
       "useWhen": [
-        "You want a table or card view of notes in an Obsidian vault.",
+        "You want a table, card, or kanban view of notes in an Obsidian vault.",
         "A .base file has filters or formulas that do not work."
       ],
       "notFor": "Databases outside Obsidian, or Dataview queries.",
@@ -2419,7 +2422,7 @@
       "tier": "specialist",
       "source": {
         "id": "kepano",
-        "path": "skills/obsidian-bases"
+        "path": "plugins/obsidian/skills/obsidian-bases"
       },
       "requires": [],
       "pairsWith": [
@@ -2435,7 +2438,7 @@
         "formulas"
       ],
       "addedAt": "2026-11-10",
-      "lastReviewed": "2026-11-10",
+      "lastReviewed": "2026-11-25",
       "status": "active"
     },
     {
@@ -2452,7 +2455,7 @@
       "tier": "specialist",
       "source": {
         "id": "kepano",
-        "path": "skills/json-canvas"
+        "path": "plugins/obsidian/skills/json-canvas"
       },
       "requires": [],
       "pairsWith": [
@@ -2468,7 +2471,7 @@
         "diagrams"
       ],
       "addedAt": "2026-11-10",
-      "lastReviewed": "2026-11-10",
+      "lastReviewed": "2026-11-25",
       "status": "active"
     },
     {
@@ -2485,7 +2488,7 @@
       "tier": "specialist",
       "source": {
         "id": "kepano",
-        "path": "skills/obsidian-cli"
+        "path": "plugins/obsidian/skills/obsidian-cli"
       },
       "requires": [],
       "pairsWith": [
@@ -2502,7 +2505,7 @@
       ],
       "setup": "Requires the Obsidian desktop app running with its CLI enabled.",
       "addedAt": "2026-11-10",
-      "lastReviewed": "2026-11-10",
+      "lastReviewed": "2026-11-25",
       "status": "active"
     },
     {
@@ -2519,7 +2522,7 @@
       "tier": "specialist",
       "source": {
         "id": "kepano",
-        "path": "skills/defuddle"
+        "path": "plugins/obsidian/skills/defuddle"
       },
       "requires": [],
       "pairsWith": [
@@ -2537,7 +2540,7 @@
       ],
       "setup": "npm install -g defuddle",
       "addedAt": "2026-11-10",
-      "lastReviewed": "2026-11-10",
+      "lastReviewed": "2026-11-25",
       "status": "active"
     },
     {
@@ -2554,7 +2557,7 @@
       "tier": "specialist",
       "source": {
         "id": "kepano",
-        "path": "skills/knap"
+        "path": "plugins/obsidian/skills/knap"
       },
       "requires": [],
       "pairsWith": [
@@ -2571,7 +2574,7 @@
       ],
       "setup": "npm install -g knap (Node.js 20+), or use npx knap.",
       "addedAt": "2026-11-10",
-      "lastReviewed": "2026-11-10",
+      "lastReviewed": "2026-11-25",
       "status": "active"
     },
     {

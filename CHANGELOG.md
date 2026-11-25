@@ -3,6 +3,35 @@
 ## Unreleased
 
 
+## 1.2.2 — 2026-11-25
+
+Weekly refresh of 2026-11-25. Eight sources moved to new pins after review; `archify` is held.
+
+### Changed
+- The Obsidian skills moved to `obsidianmd/obsidian-skills`, under `plugins/obsidian/skills/`.
+  The commit, license, and content owner are the same. Upstream fixed wikilinks in tables and YAML,
+  tag and highlight rules, JSON Canvas escaping, and Obsidian CLI exit codes, and added the
+  kanban view to `obsidian-bases`. `defuddle` and `knap` no longer install themselves.
+- `addyosmani/agent-skills` now bundles its shared checklists inside each skill, which fixes the
+  broken `../../references/` links. `constraint-driven-development`'s floor guard reports
+  `file:line` without printing the matched line. `spec-driven-development` adds V1 scoping and
+  delta specs, and `documentation-and-adrs` adds a git-based drift check.
+- `reflect` is simpler: one pass over the transcript instead of three reviewer subagents, and it
+  asks before it edits. Outside Cursor it needs the transcript path from you.
+- `unslop` is a shorter rewrite of the same rules with the same rule numbers.
+- `web-design-guidelines` ships a pinned copy of its rules instead of fetching them at run time.
+- `rea` moved per-tool detail out of `SKILL.md` into its references.
+- Minor upstream edits to `domain-modeling`, `show-me-your-work`, `agent-browser`, and `council`.
+- `THIRD_PARTY_NOTICES.md` pins now match `registry/sources.json`.
+
+### Held
+- `archify` is on `watch` at `7e45f36`. Upstream 3.3.2 changes its trigger, makes explainer pages
+  proactive, injects an update notice with an agent prompt into shared HTML, and adds a local
+  code-analysis server. The pinned version is unchanged.
+
+### Watchlist
+- `obsidian-headless`, new in `obsidianmd/obsidian-skills`, is listed for review.
+
 ## 1.2.1 — 2026-11-18
 
 Emil Kowalski's design skills updated to upstream `64eb3de`.

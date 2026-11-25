@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.2.1",
+  "version": "1.2.2",
   "repo": "https://github.com/rak1337/agent-skills",
   "categories": [
     {
@@ -910,7 +910,8 @@
       "useWhen": [
         "Starting a new project, feature, or significant change with no written spec.",
         "A plan keeps drifting because scope and commands live only in chat.",
-        "You want a reviewable artifact before implementation."
+        "You want a reviewable artifact before implementation.",
+        "An existing spec needs a change recorded as a delta, not a rewrite."
       ],
       "notFor": "A one-line fix, or a project that already has a current spec and task list.",
       "tags": [
@@ -1781,7 +1782,8 @@
       "useWhen": [
         "Making an architectural decision or changing a public API.",
         "Shipping a feature that needs operator or user documentation.",
-        "A future session will need the reasoning, not just the diff."
+        "A future session will need the reasoning, not just the diff.",
+        "You suspect the docs no longer match the code."
       ],
       "notFor": "A trivial change with no durable decision behind it.",
       "tags": [
@@ -2008,7 +2010,7 @@
       "name": "Archify",
       "category": "document",
       "tier": "core",
-      "status": "active",
+      "status": "watch",
       "summary": "Builds validated architecture, sequence, data-flow, ERD, timeline, and other diagrams as interactive standalone HTML.",
       "useWhen": [
         "Explaining a system, request flow, schema, lifecycle, or incident.",
@@ -2251,7 +2253,7 @@
         "You want the skill library to improve from real work.",
         "A repeated failure suggests the instructions, not the model, need a change."
       ],
-      "notFor": "A one-off task with no reusable lesson, or a transcript you are not authorized to inspect.",
+      "notFor": "A one-off task with no reusable lesson, or a transcript you are not authorized to inspect. Outside Cursor it relies on the unvendored poteto-mode skill for transcript paths, so point it at the session file yourself.",
       "tags": [
         "learning",
         "transcripts",
@@ -2987,7 +2989,7 @@
       ],
       "invocation": "auto",
       "path": "vendor/kepano/obsidian-markdown/SKILL.md",
-      "source": "kepano/obsidian-skills",
+      "source": "obsidianmd/obsidian-skills",
       "license": "MIT"
     },
     {
@@ -2998,7 +3000,7 @@
       "status": "active",
       "summary": "Creates and edits Obsidian Bases (.base files): views, filters, formulas, and summaries over a vault's notes.",
       "useWhen": [
-        "You want a table or card view of notes in an Obsidian vault.",
+        "You want a table, card, or kanban view of notes in an Obsidian vault.",
         "A .base file has filters or formulas that do not work."
       ],
       "notFor": "Databases outside Obsidian, or Dataview queries.",
@@ -3017,7 +3019,7 @@
       ],
       "invocation": "auto",
       "path": "vendor/kepano/obsidian-bases/SKILL.md",
-      "source": "kepano/obsidian-skills",
+      "source": "obsidianmd/obsidian-skills",
       "license": "MIT"
     },
     {
@@ -3047,7 +3049,7 @@
       ],
       "invocation": "auto",
       "path": "vendor/kepano/json-canvas/SKILL.md",
-      "source": "kepano/obsidian-skills",
+      "source": "obsidianmd/obsidian-skills",
       "license": "MIT"
     },
     {
@@ -3078,7 +3080,7 @@
       "invocation": "auto",
       "setup": "Requires the Obsidian desktop app running with its CLI enabled.",
       "path": "vendor/kepano/obsidian-cli/SKILL.md",
-      "source": "kepano/obsidian-skills",
+      "source": "obsidianmd/obsidian-skills",
       "license": "MIT"
     },
     {
@@ -3110,7 +3112,7 @@
       "invocation": "auto",
       "setup": "npm install -g defuddle",
       "path": "vendor/kepano/defuddle/SKILL.md",
-      "source": "kepano/obsidian-skills",
+      "source": "obsidianmd/obsidian-skills",
       "license": "MIT"
     },
     {
@@ -3141,7 +3143,7 @@
       "invocation": "auto",
       "setup": "npm install -g knap (Node.js 20+), or use npx knap.",
       "path": "vendor/kepano/knap/SKILL.md",
-      "source": "kepano/obsidian-skills",
+      "source": "obsidianmd/obsidian-skills",
       "license": "MIT"
     },
     {

@@ -1,6 +1,6 @@
 {
   "name": "agent-skills",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "private": true,
   "type": "module",
   "description": "A skill hub for coding agents: pick the right skills for each project, install them locally, and keep them pinned and reviewed.",

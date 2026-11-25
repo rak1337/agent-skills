@@ -17,6 +17,7 @@ because it is bad. Revisit on a quarterly discovery pass.
 | [farmage/opencode-skills](https://github.com/farmage/opencode-skills) | 67 generic language/framework skills; broad, duplicative, and a large trigger surface. | A project that wants a language reference pack and will scope the install. |
 | [kcd-skills](https://github.com/kentcdodds/kcd-skills) | Tuned to one Kody setup and private packages. `autopilot` is the generic piece. | A Kody user, or a need for the generic autopilot workflow. |
 | [t3stack full-send / full-stop](https://github.com/t3dotgg/tstack) | Included in the `tstack` pack, not the default. Merge authority should be explicit. | A team that wants an agent to merge unattended with a named approval policy. |
+| [`obsidianmd/obsidian-skills`: obsidian-headless](https://github.com/obsidianmd/obsidian-skills) | New upstream on 2026-11-25. It runs Obsidian Sync and Publish from the `ob` CLI, which is in open beta and needs a paid subscription. It writes to a remote vault. Not yet reviewed. | A source review, and a project that syncs or publishes a vault without the desktop app. |
 
 ## Discovery pass
 
