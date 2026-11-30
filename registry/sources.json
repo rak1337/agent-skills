@@ -9,7 +9,7 @@
       "author": "mattpocock/skills",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "6f7f783",
+      "commit": "255351f",
       "defaultBranch": "main",
       "whyTrust": "Small, composable engineering skills; one of the most-installed independent packs on skills.sh.",
       "homepage": "https://www.aihero.dev/skills-newsletter"
@@ -33,7 +33,7 @@
       "author": "emilkowalski/skills",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "64eb3de",
+      "commit": "cdc447a",
       "defaultBranch": "main",
       "whyTrust": "Design-engineering rules for motion, interfaces, and interaction detail.",
       "homepage": "https://emilkowal.ski"
@@ -45,7 +45,7 @@
       "author": "backnotprop/pstack",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "2a56216",
+      "commit": "3d02484",
       "defaultBranch": "main",
       "whyTrust": "A rigorous engineering stack ported to plain Agent Skills; strong on evidence and prose quality.",
       "homepage": "https://x.com/poteto"
@@ -81,7 +81,7 @@
       "author": "vercel-labs/agent-browser",
       "license": "Apache-2.0",
       "licensePath": "LICENSE",
-      "commit": "f0a9835",
+      "commit": "3f43a2a",
       "defaultBranch": "main",
       "whyTrust": "A Rust browser CLI built for agents, with accessibility-tree snapshots and no Playwright dependency.",
       "homepage": "https://agent-browser.dev"
@@ -93,7 +93,7 @@
       "author": "vercel-labs/skills",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "57217cf",
+      "commit": "caee880",
       "defaultBranch": "main",
       "whyTrust": "The reference CLI and discovery skill for the open Agent Skills ecosystem.",
       "homepage": "https://skills.sh"
@@ -153,7 +153,7 @@
       "author": "morluto/rea",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "83e7fe7",
+      "commit": "cb7627e",
       "defaultBranch": "main",
       "whyTrust": "An evidence-first reverse-engineering MCP that spans binaries, Electron, .NET, Android, and runtime behavior.",
       "homepage": "https://rea.tools"
@@ -165,7 +165,7 @@
       "author": "H190K/agent-skills-hub",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "146b0ff",
+      "commit": "c0c4394",
       "defaultBranch": "main",
       "whyTrust": "OpenCode-first, commit-pinned skills with measured tool behavior, pure markdown, and no scripts.",
       "homepage": "https://github.com/H190K/agent-skills-hub"
@@ -201,7 +201,7 @@
       "author": "obsidianmd/obsidian-skills",
       "license": "MIT",
       "licensePath": "LICENSE",
-      "commit": "b110b2f",
+      "commit": "9c9560a",
       "defaultBranch": "main",
       "whyTrust": "Obsidian's official skills for its open file formats, started by Obsidian's CEO, with reference files for the full syntax.",
       "homepage": "https://obsidian.md"

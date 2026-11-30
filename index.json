@@ -2147,7 +2147,7 @@
       "category": "systems",
       "tier": "specialist",
       "status": "active",
-      "summary": "An evidence-first MCP for inspecting binaries, Electron apps, .NET assemblies, Android APKs, and runtime behavior, and for building agent test environments from web and Linux desktop apps.",
+      "summary": "An evidence-first MCP for inspecting binaries, packages, firmware images, Electron apps, .NET assemblies, Android APKs, and runtime behavior, and for building agent test environments from web and Linux desktop apps.",
       "useWhen": [
         "You need to understand a compiled app, binary, or packaged runtime.",
         "A feature exists only in a shipped artifact and you need evidence.",
@@ -2353,7 +2353,7 @@
         "An agent is spending too much context reading files to understand structure.",
         "You want quality or security gates exposed as MCP tools."
       ],
-      "notFor": "Small repos where reading the relevant files is faster, or a one-off grep.",
+      "notFor": "Small repos where reading the relevant files is faster, or a one-off grep. Do not run `trace init` with default flags without reading its dry-run plan: it writes agent hooks and, at the Max tier, patches Claude Code system prompts through a third-party tool.",
       "tags": [
         "mcp",
         "code-intelligence",

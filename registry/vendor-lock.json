@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-25T15:44:40.487Z",
+  "generatedAt": "2026-11-30T03:39:39.736Z",
   "sources": [
     {
       "id": "mattpocock",
       "repo": "mattpocock/skills",
-      "commit": "6f7f783",
+      "commit": "255351f",
       "license": "MIT"
     },
     {
@@ -16,13 +16,13 @@
     {
       "id": "emilkowalski",
       "repo": "emilkowalski/skills",
-      "commit": "64eb3de",
+      "commit": "cdc447a",
       "license": "MIT"
     },
     {
       "id": "pstack",
       "repo": "backnotprop/pstack",
-      "commit": "2a56216",
+      "commit": "3d02484",
       "license": "MIT"
     },
     {
@@ -40,13 +40,13 @@
     {
       "id": "vercel-labs-browser",
       "repo": "vercel-labs/agent-browser",
-      "commit": "f0a9835",
+      "commit": "3f43a2a",
       "license": "Apache-2.0"
     },
     {
       "id": "vercel-labs-skills",
       "repo": "vercel-labs/skills",
-      "commit": "57217cf",
+      "commit": "caee880",
       "license": "MIT"
     },
     {
@@ -76,13 +76,13 @@
     {
       "id": "rea",
       "repo": "morluto/rea",
-      "commit": "83e7fe7",
+      "commit": "cb7627e",
       "license": "MIT"
     },
     {
       "id": "h190k",
       "repo": "H190K/agent-skills-hub",
-      "commit": "146b0ff",
+      "commit": "c0c4394",
       "license": "MIT"
     },
     {
@@ -100,7 +100,7 @@
     {
       "id": "kepano",
       "repo": "obsidianmd/obsidian-skills",
-      "commit": "b110b2f",
+      "commit": "9c9560a",
       "license": "MIT"
     },
     {
@@ -472,8 +472,8 @@
       "id": "rea",
       "source": "rea",
       "path": ".agents/skills/reverse-engineer-anything",
-      "treeHash": "a356eba07134dd2babd3496c7d0ca0553b8744bd80c0ee76d0354eb1cde339db",
-      "bytes": 241501,
+      "treeHash": "e358470332cacb0265944ef59d93720cb5711ce960c20b01ac4fb80c03414060",
+      "bytes": 259998,
       "files": 9,
       "safety": "low"
     },
@@ -526,8 +526,8 @@
       "id": "trace-mcp",
       "source": "h190k",
       "path": "skills/trace-mcp",
-      "treeHash": "da8e9b4484d1665fe6a1cd6ade2f2d264aebcf2d134be9a06df8a092801dba61",
-      "bytes": 14140,
+      "treeHash": "860d1b4f7ab99876e811f39533b8e913fc548335ee337649fc28ef46ec5679b5",
+      "bytes": 22772,
       "files": 1,
       "safety": "low"
     },
@@ -724,8 +724,8 @@
       "id": "defuddle",
       "source": "kepano",
       "path": "plugins/obsidian/skills/defuddle",
-      "treeHash": "43e11cb03ffefec0b8b7ac8247d5bc3eed1938c7fc2989b520d7d5c718679be4",
-      "bytes": 961,
+      "treeHash": "ef39df19649477ca1f5a8c1439689f1d0a082ed78b049dee8a8d6772bb525d2d",
+      "bytes": 1103,
       "files": 1,
       "safety": "low"
     },

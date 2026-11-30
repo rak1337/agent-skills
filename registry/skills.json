@@ -1352,9 +1352,9 @@
       "setup": "Bundled Node CLI. No install step beyond this repo.",
       "signal": "130K+ installs on skills.sh",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-11-25",
+      "lastReviewed": "2026-11-30",
       "status": "watch",
-      "notes": "Pin held at 7e45f36 on 2026-11-25. Upstream 3.3.2 changes the trigger and makes explainer pages proactive by default, injects an update notice with an agent prompt pointing at archify.si/llms.txt into shared HTML, and adds a local code-analysis server and a pull-request module. Re-review before moving the pin; the pinned version is unchanged and still installable."
+      "notes": "Pin held at 7e45f36 on 2026-11-25 and again on 2026-11-30. Upstream 3.3 (fe63737) still makes explainer pages proactive by default and widens the trigger to code analysis. It also adds a GitHub API client that reads GH_TOKEN or GITHUB_TOKEN, a delivery-time update check, and a local code-analysis server. Applying it needs a human decision; the pinned version is unchanged and still installable."
     },
     {
       "id": "agent-browser",
@@ -1470,7 +1470,7 @@
     {
       "id": "rea",
       "name": "Reverse Engineer Anything",
-      "summary": "An evidence-first MCP for inspecting binaries, Electron apps, .NET assemblies, Android APKs, and runtime behavior, and for building agent test environments from web and Linux desktop apps.",
+      "summary": "An evidence-first MCP for inspecting binaries, packages, firmware images, Electron apps, .NET assemblies, Android APKs, and runtime behavior, and for building agent test environments from web and Linux desktop apps.",
       "why": "The `morluto/rea` MCP returns pseudocode, assembly, strings, symbols, IPC paths, and the limitations behind each conclusion. It is built for understanding how a feature works, not for blind extraction.",
       "useWhen": [
         "You need to understand a compiled app, binary, or packaged runtime.",
@@ -1500,7 +1500,7 @@
       "setup": "Run `npx rea-agents setup` to register the MCP server and refresh the matching instructions.",
       "signal": "Part of morluto/rea",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-11-25",
+      "lastReviewed": "2026-11-30",
       "status": "active",
       "upstreamName": "reverse-engineer-anything"
     },
@@ -1695,13 +1695,13 @@
       "id": "trace-mcp",
       "name": "Trace MCP",
       "summary": "Precomputed code intelligence over MCP: symbols, outlines, call and import graphs, impact, quality gates, and security scans.",
-      "why": "Reading files one at a time is a poor interface for a large repo. Trace serves a precomputed graph, so an agent can ask structural questions without loading the tree into context. The skill covers registration, presets, and the batching doctrine.",
+      "why": "Reading files one at a time is a poor interface for a large repo. Trace serves a precomputed graph, so an agent can ask structural questions without loading the tree into context. The skill was measured against the installed binary and covers install and indexing traps, presets, the batching doctrine, and CLI exit codes.",
       "useWhen": [
         "You need symbol search, call graphs, or change impact on a large codebase.",
         "An agent is spending too much context reading files to understand structure.",
         "You want quality or security gates exposed as MCP tools."
       ],
-      "notFor": "Small repos where reading the relevant files is faster, or a one-off grep.",
+      "notFor": "Small repos where reading the relevant files is faster, or a one-off grep. Do not run `trace init` with default flags without reading its dry-run plan: it writes agent hooks and, at the Max tier, patches Claude Code system prompts through a third-party tool.",
       "category": "systems",
       "tier": "specialist",
       "source": {
@@ -1726,7 +1726,7 @@
       "setup": "Register trace-mcp as a stdio MCP server. The skill documents the presets and the load-tools-then-batch call order.",
       "signal": "Part of H190K/agent-skills-hub",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-11-30",
       "status": "active"
     },
     {
@@ -2540,7 +2540,7 @@
       ],
       "setup": "npm install -g defuddle",
       "addedAt": "2026-11-10",
-      "lastReviewed": "2026-11-25",
+      "lastReviewed": "2026-11-30",
       "status": "active"
     },
     {
