@@ -54,7 +54,7 @@ The catalog deliberately does not install whole frameworks by default.
 | `obra/superpowers` | Complete methodology with auto-triggering | Not a default. Use its ideas through smaller skills. |
 | pstack / `poteto-mode` | Cursor-first rigorous stack, multi-model routing | Use standalone `unslop`, `show-me-your-work`, `reflect`. |
 | `mattpocock/skills` | Small composable planning, TDD, debugging, review | Primary for those jobs. |
-| `addyosmani/agent-skills` | Production lifecycle and quality gates | Primary for constraints, specs, API, security, performance, docs. |
+| `addyosmani/agent-skills` | Production lifecycle and quality gates | Primary for constraints, specs, API, security, performance, docs. Its ADR rule (keep superseded ADRs) wins over `domain-modeling`, which deletes them. |
 | `emilkowalski/skills` | Design engineering | Primary for motion, mobile, and UI polish. |
 | `anthropics/skills` `frontend-design` | Aesthetic direction and anti-template discipline | Complements the design-engineering rules; it does not replace them. |
 | tstack | PR operations | Primary for PR writing, CI babysitting, council review. |

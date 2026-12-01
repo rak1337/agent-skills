@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.2.2",
+  "version": "1.2.3",
   "repo": "https://github.com/rak1337/agent-skills",
   "categories": [
     {
@@ -1221,7 +1221,7 @@
         "You are writing GLOSSARY.md or an ADR.",
         "Architecture work needs stable domain terms."
       ],
-      "notFor": "A short script with no domain vocabulary to preserve.",
+      "notFor": "A short script with no domain vocabulary to preserve. For the life of an ADR, documentation-and-adrs wins: it keeps superseded ADRs with a status, while this skill deletes them and relies on git. Follow the project's existing convention when it has one.",
       "tags": [
         "glossary",
         "adr",

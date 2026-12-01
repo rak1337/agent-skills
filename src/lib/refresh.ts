@@ -147,10 +147,12 @@ async function githubMeta(repo: string): Promise<{
 function downloadSource(source: Source, commit: string): string {
   const root = mkdtempSync(join(tmpdir(), "agent-skills-"));
   const tarball = join(root, "source.tar.gz");
+  // Large upstream tarballs can take longer on a slow link; AGENT_SKILLS_DOWNLOAD_TIMEOUT is in seconds.
+  const seconds = Number(process.env.AGENT_SKILLS_DOWNLOAD_TIMEOUT) > 0 ? Number(process.env.AGENT_SKILLS_DOWNLOAD_TIMEOUT) : 120;
   const response = execFileSync(
     "curl",
-    ["-fsSL", "--max-time", "120", `https://codeload.github.com/${source.repo}/tar.gz/${commit}`, "-o", tarball],
-    { stdio: "pipe", timeout: 130_000 },
+    ["-fsSL", "--max-time", String(seconds), `https://codeload.github.com/${source.repo}/tar.gz/${commit}`, "-o", tarball],
+    { stdio: "pipe", timeout: (seconds + 10) * 1000 },
   );
   void response;
   execFileSync("tar", ["-xzf", tarball, "-C", root], { timeout: 120_000 });

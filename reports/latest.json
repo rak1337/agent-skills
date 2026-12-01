@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T03:39:39.432Z",
+  "generatedAt": "2026-12-01T15:03:55.650Z",
   "mode": "check",
   "sources": [
     {
       "id": "mattpocock",
       "repo": "mattpocock/skills",
-      "pinned": "255351f",
-      "upstream": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
+      "pinned": "fe3b143",
+      "upstream": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "status": "current",
       "archived": false,
-      "pushedAt": "2026-11-29T14:40:08Z",
-      "stars": 335696,
+      "pushedAt": "2026-11-30T22:42:24Z",
+      "stars": 336901,
       "skills": [
         {
           "id": "grilling",
@@ -122,7 +122,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-11-24T07:11:17Z",
-      "stars": 121394,
+      "stars": 121782,
       "skills": [
         {
           "id": "constraint-driven-development",
@@ -233,7 +233,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-11-29T17:58:00Z",
-      "stars": 61275,
+      "stars": 61757,
       "skills": [
         {
           "id": "emil-design-eng",
@@ -285,12 +285,12 @@
     {
       "id": "pstack",
       "repo": "backnotprop/pstack",
-      "pinned": "3d02484",
-      "upstream": "3d02484fd5f14d624160d7b07cefbffd5e667550",
+      "pinned": "a9eca6c",
+      "upstream": "a9eca6cadf8a4f78eae1e8979bee5570e3ed89fd",
       "status": "current",
       "archived": false,
-      "pushedAt": "2026-11-29T18:37:00Z",
-      "stars": 5460,
+      "pushedAt": "2026-12-01T05:28:09Z",
+      "stars": 5619,
       "skills": [
         {
           "id": "unslop",
@@ -329,7 +329,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-04-14T22:14:28Z",
-      "stars": 1032,
+      "stars": 1039,
       "skills": [
         {
           "id": "how",
@@ -350,7 +350,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-11-20T19:20:13Z",
-      "stars": 35180,
+      "stars": 35289,
       "skills": [
         {
           "id": "web-design-guidelines",
@@ -402,12 +402,12 @@
     {
       "id": "vercel-labs-browser",
       "repo": "vercel-labs/agent-browser",
-      "pinned": "3f43a2a",
-      "upstream": "3f43a2affd9944298104b7bb39d5f241aef85e91",
+      "pinned": "f70fe8d",
+      "upstream": "f70fe8d918b364ad735d5535c853893d15d32cdb",
       "status": "current",
       "archived": false,
-      "pushedAt": "2026-11-27T02:10:30Z",
-      "stars": 54670,
+      "pushedAt": "2026-12-01T06:44:56Z",
+      "stars": 54930,
       "skills": [
         {
           "id": "agent-browser",
@@ -423,12 +423,12 @@
     {
       "id": "vercel-labs-skills",
       "repo": "vercel-labs/skills",
-      "pinned": "caee880",
-      "upstream": "caee8805f0c79a8dd0a7853a1bb4d2b119ccb92d",
+      "pinned": "6de9f49",
+      "upstream": "6de9f49a6025650df82d05dabae7a0a5c3f254ad",
       "status": "current",
       "archived": false,
-      "pushedAt": "2026-11-30T03:11:26Z",
-      "stars": 41411,
+      "pushedAt": "2026-12-01T08:02:05Z",
+      "stars": 41576,
       "skills": [
         {
           "id": "find-skills",
@@ -449,7 +449,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-11-16T14:22:50Z",
-      "stars": 202400,
+      "stars": 203083,
       "skills": [
         {
           "id": "frontend-design",
@@ -493,11 +493,11 @@
       "id": "archify",
       "repo": "tt-a1i/archify",
       "pinned": "7e45f36",
-      "upstream": "fe63737a0e06dc59db4d4e0f11e44bd4c0ff6ffd",
+      "upstream": "3dccf81688933b5a019b2487c806ccf2c54e840b",
       "status": "behind",
       "archived": false,
-      "pushedAt": "2026-11-29T15:41:55Z",
-      "stars": 101507,
+      "pushedAt": "2026-12-01T14:51:21Z",
+      "stars": 102048,
       "skills": [
         {
           "id": "archify",
@@ -1314,6 +1314,10 @@
               "change": "added"
             },
             {
+              "path": "modules/code-analysis/lib/output.mjs",
+              "change": "added"
+            },
+            {
               "path": "modules/code-analysis/lib/pull-request-impact.mjs",
               "change": "added"
             },
@@ -1347,6 +1351,10 @@
             },
             {
               "path": "modules/code-analysis/lib/verification-context.mjs",
+              "change": "added"
+            },
+            {
+              "path": "modules/code-analysis/lib/verification-history.mjs",
               "change": "added"
             },
             {
@@ -1938,6 +1946,10 @@
               "change": "added"
             },
             {
+              "path": "modules/code-analysis/test/output-recovery.test.mjs",
+              "change": "added"
+            },
+            {
               "path": "modules/code-analysis/test/overlay.test.mjs",
               "change": "added"
             },
@@ -2095,6 +2107,10 @@
             },
             {
               "path": "modules/code-analysis/test/ts-version-probe.mjs",
+              "change": "added"
+            },
+            {
+              "path": "modules/code-analysis/test/verification-history.test.mjs",
               "change": "added"
             },
             {
@@ -2634,7 +2650,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-11-11T11:33:03Z",
-      "stars": 4460,
+      "stars": 4476,
       "skills": [
         {
           "id": "file-pr",
@@ -2727,7 +2743,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-09-14T19:29:02Z",
-      "stars": 80162,
+      "stars": 80989,
       "skills": [
         {
           "id": "security-audit",
@@ -2743,12 +2759,12 @@
     {
       "id": "rea",
       "repo": "morluto/rea",
-      "pinned": "cb7627e",
-      "upstream": "cb7627efeaf3a30818762e6e77e5ad4e69bd91ff",
+      "pinned": "54e6bbd",
+      "upstream": "54e6bbdd208edfbcfc8f7c430e09f1da2e4b6cf7",
       "status": "current",
       "archived": false,
-      "pushedAt": "2026-11-30T03:30:08Z",
-      "stars": 483552,
+      "pushedAt": "2026-12-01T14:57:40Z",
+      "stars": 485659,
       "skills": [
         {
           "id": "rea",
@@ -2764,11 +2780,11 @@
     {
       "id": "h190k",
       "repo": "H190K/agent-skills-hub",
-      "pinned": "c0c4394",
-      "upstream": "c0c439430e96b464e1257f8736dd68b7630d1def",
+      "pinned": "ddbcad9",
+      "upstream": "ddbcad954aaccdec3aea38bd9738998e2c6795d3",
       "status": "current",
       "archived": false,
-      "pushedAt": "2026-11-29T07:08:43Z",
+      "pushedAt": "2026-11-30T07:08:10Z",
       "stars": 0,
       "skills": [
         {
@@ -2973,7 +2989,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-09-12T11:29:28Z",
-      "stars": 12241,
+      "stars": 12249,
       "skills": [
         {
           "id": "improve",
@@ -2994,7 +3010,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-11-26T17:50:16Z",
-      "stars": 55095,
+      "stars": 55520,
       "skills": [
         {
           "id": "obsidian-markdown",
@@ -3060,7 +3076,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-11-01T23:24:10Z",
-      "stars": 16944,
+      "stars": 17047,
       "skills": [
         {
           "id": "landing-page-design",

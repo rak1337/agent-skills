@@ -154,6 +154,8 @@ until they clear review.
   per source. If the API fails, the report marks metadata as `null`; the git commit comparison still
   works.
 - **Network failure**: the source is marked `error`. Do not apply a partial check.
+  A download that times out on a slow link can be retried with a longer limit, in seconds:
+  `AGENT_SKILLS_DOWNLOAD_TIMEOUT=600 pnpm agent-skills refresh --check --source <id>`.
 - **Path moved**: the skill is marked `removed` and the pin is left alone. Find the new path or
   deprecate.
 - **Large diff**: read the `SKILL.md` first, then scripts, then references. If the diff is too large

@@ -3,6 +3,30 @@
 ## Unreleased
 
 
+## 1.2.3 — 2026-12-01
+
+Weekly refreshes of 2026-11-30 and 2026-12-01. `archify` is still held.
+
+### Changed
+- `domain-modeling` now says to delete a superseded ADR and rely on git, where it used to mark it
+  with a status. `documentation-and-adrs` keeps superseded ADRs, and it wins for the ADR life
+  cycle. A project's existing convention comes first. The decision is in `docs/curation.md` and in
+  `domain-modeling`'s `notFor`.
+- `rea` can update itself when you ask, with a setup plan you approve first. Its multi-feature
+  workflow is now prose instead of a numbered checklist. Earlier, on 2026-11-30, it added package,
+  firmware, and YARA inspection docs.
+- On 2026-11-30: `trace-mcp` moved to 2.0.1 with a narrower trigger, and `defuddle` treats
+  extracted pages as data.
+- pstack, `agent-browser`, `vercel-labs/skills`, and H190K moved to new pins with no changes to
+  the vendored skills.
+- `refresh` reads `AGENT_SKILLS_DOWNLOAD_TIMEOUT`, in seconds, for slow links. The default stays
+  120 seconds.
+
+### Held
+- `archify` stays on `watch` at `7e45f36`. Upstream `3dccf81` makes explainer pages opt-in again,
+  but it still widens the trigger, puts an update notice with an agent prompt in shared HTML, and
+  adds a code-analysis module that reads `GH_TOKEN` for the GitHub API.
+
 ## 1.2.2 — 2026-11-25
 
 Weekly refresh of 2026-11-25. Eight sources moved to new pins after review; `archify` is held.
