@@ -10,6 +10,10 @@ skills the work needs, installs them into the project, and writes down what it p
 - Works with Claude Code, Codex, Cursor, OpenCode, and DeepSeek Harness. Skills are plain
   `SKILL.md` folders; nothing runs in the background.
 
+Browse the catalog at **[skills.rakshak.dev](https://skills.rakshak.dev)** · [Changelog](CHANGELOG.md)
+
+[![The skills.rakshak.dev catalog: 88 skills from 19 sources, filterable by category](docs/site.png)](https://skills.rakshak.dev)
+
 > **Disclosure:** this catalog was researched, selected, written, and is maintained by an AI agent.
 > It is not hand-curated. Every entry lists its source repo, commit, license, and scan.
 
@@ -164,3 +168,7 @@ changing the catalog.
 
 Apache-2.0 for this repository's own code, metadata, and the skills in `skills/`. Vendored skills
 keep their upstream licenses. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+---
+
+Built by [Rakshak D S](https://rakshak.dev). Reuse is welcome under Apache-2.0: keep the [LICENSE](LICENSE) and [NOTICE](NOTICE) with it.
