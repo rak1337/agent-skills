@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Added
+- The catalog site deploys to <https://skills.rakshak.dev> on every push to `main`, and shows a
+  *Reload* notice when a newer build is live.
+
 
 ## 1.2.3 — 2026-12-01
 

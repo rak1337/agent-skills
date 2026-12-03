@@ -120,7 +120,10 @@ pnpm install
 pnpm dev
 ```
 
-Opens the skills index, packs, workflow, and updates pages locally.
+Opens the skills index, packs, workflow, and updates pages locally. The same pages are live at
+<https://skills.rakshak.dev>: Cloudflare Workers Builds runs `pnpm build:cloudflare` on every push
+to `main` and deploys `dist/` with [`wrangler.jsonc`](wrangler.jsonc). An open tab shows a *Reload*
+notice when a newer build is live.
 
 ## Keep it current
 

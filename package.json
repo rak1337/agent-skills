@@ -23,7 +23,8 @@
     "screenshot": "tsx src/scripts/screenshot.ts",
     "refresh:seed": "tsx src/scripts/seed-report.ts",
     "weekly": "bash scripts/weekly.sh",
-    "agent-skills": "tsx src/cli/index.ts"
+    "agent-skills": "tsx src/cli/index.ts",
+    "build:cloudflare": "pnpm build && node scripts/write-version.mjs dist"
   },
   "dependencies": {
     "@fontsource-variable/inter-tight": "^5.2.8",
