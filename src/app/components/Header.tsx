@@ -54,6 +54,13 @@ export function Header({ onSearch }: { onSearch: () => void }) {
             </span>
           </button>
           <a
+            href="https://rakshak.dev"
+            className="hidden px-2 text-[0.9rem] text-[var(--muted)] transition-colors hover:text-[var(--ink)] sm:inline"
+            title="Rakshak D S: more projects"
+          >
+            rakshak.dev
+          </a>
+          <a
             href="https://github.com/rak1337/agent-skills"
             target="_blank"
             rel="noreferrer"
