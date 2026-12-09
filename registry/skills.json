@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-18",
+  "updatedAt": "2026-12-09",
   "skills": [
     {
       "id": "grilling",
@@ -37,7 +37,7 @@
       ],
       "signal": "1.4M installs on skills.sh",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-11-10",
+      "lastReviewed": "2026-12-09",
       "status": "active"
     },
     {
@@ -382,7 +382,7 @@
       ],
       "signal": "1.2M installs on skills.sh",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-11-10",
+      "lastReviewed": "2026-12-09",
       "status": "active"
     },
     {
@@ -453,7 +453,7 @@
       ],
       "signal": "Reference skill used by the architecture workflow",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-12-01",
+      "lastReviewed": "2026-12-09",
       "status": "active"
     },
     {
@@ -493,7 +493,7 @@
       ],
       "signal": "Part of mattpocock/skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-11-10",
+      "lastReviewed": "2026-12-09",
       "status": "active"
     },
     {
@@ -582,7 +582,8 @@
       "useWhen": [
         "A latency, throughput, bundle, or Core Web Vitals target exists.",
         "A change is suspected of a performance regression.",
-        "You need to prove an optimization helped."
+        "You need to prove an optimization helped.",
+        "Someone asks why code is slow or how to make it faster, even for a short pasted snippet."
       ],
       "notFor": "Speculative tuning with no measurement, or a feature that has not shipped yet.",
       "category": "review",
@@ -605,7 +606,7 @@
       ],
       "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-11-25",
+      "lastReviewed": "2026-12-09",
       "status": "active"
     },
     {
@@ -1089,7 +1090,7 @@
       ],
       "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-11-25",
+      "lastReviewed": "2026-12-09",
       "status": "active"
     },
     {
@@ -1124,7 +1125,7 @@
       ],
       "signal": "1.0M installs on skills.sh for the pack",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-12-09",
       "status": "active"
     },
     {
@@ -1160,7 +1161,7 @@
       ],
       "signal": "Part of addyosmani/agent-skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-11-10",
+      "lastReviewed": "2026-12-09",
       "status": "active"
     },
     {
@@ -1173,7 +1174,7 @@
         "A branch is ready for review.",
         "A PR body has drifted into a changelog."
       ],
-      "notFor": "Drafting a commit message, or a PR that already has a current, well-written body.",
+      "notFor": "Drafting a commit message, or a PR that already has a current, well-written body. Upstream ends PR bodies and comments with the model and harness name; a user or project rule against AI attribution wins, so drop that line there.",
       "category": "ship",
       "tier": "recommended",
       "source": {
@@ -1198,7 +1199,7 @@
       ],
       "signal": "Part of t3dotgg/tstack",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-12-09",
       "status": "active"
     },
     {
@@ -1238,7 +1239,7 @@
       ],
       "signal": "Part of t3dotgg/tstack",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-12-09",
       "status": "active"
     },
     {
@@ -1251,7 +1252,7 @@
         "A bot review needs a human-readable summary.",
         "A PR thread is turning into noise."
       ],
-      "notFor": "Writing the PR description itself, which belongs to file-pr.",
+      "notFor": "Writing the PR description itself, which belongs to file-pr. Upstream ends PR bodies and comments with the model and harness name; a user or project rule against AI attribution wins, so drop that line there.",
       "category": "ship",
       "tier": "reference",
       "source": {
@@ -1274,7 +1275,7 @@
       ],
       "signal": "Part of t3dotgg/tstack",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-12-09",
       "status": "active"
     },
     {
@@ -1311,7 +1312,7 @@
       "setup": "Needs a harness that can run subagents on three providers.",
       "signal": "Part of t3dotgg/tstack",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-11-25",
+      "lastReviewed": "2026-12-09",
       "status": "active"
     },
     {
@@ -1352,9 +1353,9 @@
       "setup": "Bundled Node CLI. No install step beyond this repo.",
       "signal": "130K+ installs on skills.sh",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-12-01",
+      "lastReviewed": "2026-12-09",
       "status": "watch",
-      "notes": "Pin held at 7e45f36 on 2026-11-25, 2026-11-30, and 2026-12-01. At upstream 3dccf81 explainer pages are back to offer by default and proactive is opt-in, which resolves one concern. Still open: the trigger now covers code analysis and guided stories, shared HTML carries an update notice whose copy prompt tells an agent to follow archify.si/llms.txt, and a code-analysis module runs a local server and reads GH_TOKEN or GITHUB_TOKEN for the GitHub API. Applying it needs a human decision; the pinned version is unchanged and still installable."
+      "notes": "Pin held at 7e45f36 on 2026-11-25, 2026-11-30, 2026-12-01, and 2026-12-09. Upstream f128173 (246 commits past the last review) keeps explainer pages on offer by default with proactive opt-in. Still open: the trigger covers code analysis and guided stories, shared HTML carries an update notice whose copy prompt tells an agent to follow archify.si/llms.txt, and a code-analysis module runs a local server and reads GH_TOKEN or GITHUB_TOKEN for the GitHub API. Applying it needs a human decision; the pinned version is unchanged and still installable."
     },
     {
       "id": "agent-browser",
@@ -1500,7 +1501,7 @@
       "setup": "Run `npx rea-agents setup` to register the MCP server and refresh the matching instructions.",
       "signal": "Part of morluto/rea",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-12-01",
+      "lastReviewed": "2026-12-09",
       "status": "active",
       "upstreamName": "reverse-engineer-anything"
     },
@@ -1803,7 +1804,7 @@
       ],
       "signal": "Part of mattpocock/skills",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-12-09",
       "status": "active"
     },
     {
@@ -1988,7 +1989,7 @@
       "setup": "Needs a harness that can run subagents on a second provider.",
       "signal": "Part of t3dotgg/tstack",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-12-09",
       "status": "active"
     },
     {
@@ -2029,7 +2030,7 @@
       "setup": "Requires an authenticated gh CLI, a review loop, and explicit permission to merge.",
       "signal": "Part of t3dotgg/tstack",
       "addedAt": "2026-10-25",
-      "lastReviewed": "2026-10-25",
+      "lastReviewed": "2026-12-09",
       "status": "active"
     },
     {

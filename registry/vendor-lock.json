@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-01T15:04:39.240Z",
+  "generatedAt": "2026-12-09T11:17:34.014Z",
   "sources": [
     {
       "id": "mattpocock",
       "repo": "mattpocock/skills",
-      "commit": "fe3b143",
+      "commit": "1fffdf0",
       "license": "MIT"
     },
     {
       "id": "addyosmani",
       "repo": "addyosmani/agent-skills",
-      "commit": "e997ac5",
+      "commit": "57d90c8",
       "license": "MIT"
     },
     {
       "id": "emilkowalski",
       "repo": "emilkowalski/skills",
-      "commit": "cdc447a",
+      "commit": "fba220c",
       "license": "MIT"
     },
     {
       "id": "pstack",
       "repo": "backnotprop/pstack",
-      "commit": "a9eca6c",
+      "commit": "16c0dd4",
       "license": "MIT"
     },
     {
@@ -40,19 +40,19 @@
     {
       "id": "vercel-labs-browser",
       "repo": "vercel-labs/agent-browser",
-      "commit": "f70fe8d",
+      "commit": "95bad4a",
       "license": "Apache-2.0"
     },
     {
       "id": "vercel-labs-skills",
       "repo": "vercel-labs/skills",
-      "commit": "6de9f49",
+      "commit": "b8bd983",
       "license": "MIT"
     },
     {
       "id": "anthropic",
       "repo": "anthropics/skills",
-      "commit": "e4bb5d9",
+      "commit": "c82f95b",
       "license": "Apache-2.0"
     },
     {
@@ -64,7 +64,7 @@
     {
       "id": "t3dotgg",
       "repo": "t3dotgg/tstack",
-      "commit": "11e37a7",
+      "commit": "1a1d7b0",
       "license": "MIT"
     },
     {
@@ -76,13 +76,13 @@
     {
       "id": "rea",
       "repo": "morluto/rea",
-      "commit": "54e6bbd",
+      "commit": "5317d60",
       "license": "MIT"
     },
     {
       "id": "h190k",
       "repo": "H190K/agent-skills-hub",
-      "commit": "ddbcad9",
+      "commit": "48ae6dd",
       "license": "MIT"
     },
     {
@@ -121,8 +121,8 @@
       "id": "grilling",
       "source": "mattpocock",
       "path": "skills/productivity/grilling",
-      "treeHash": "27f71f106a7062691b2982d4f847304a62930ebed8b50734f4d4fd498d60afa8",
-      "bytes": 2190,
+      "treeHash": "b97636c197d5c756bce6cf25303c078e0bab4ccdb32ccd29a65a14f814344cbb",
+      "bytes": 2034,
       "files": 2,
       "safety": "low"
     },
@@ -202,8 +202,8 @@
       "id": "improve-codebase-architecture",
       "source": "mattpocock",
       "path": "skills/engineering/improve-codebase-architecture",
-      "treeHash": "8d02654da91dea62336b390b4c77031629840aec40d604aa6aa08e78df98d7ea",
-      "bytes": 12835,
+      "treeHash": "1e7601a0182ba3c0d3c3f90dfbb8e628ef31d072e678af39e4da22e1e76f1343",
+      "bytes": 12774,
       "files": 3,
       "safety": "low"
     },
@@ -220,8 +220,8 @@
       "id": "domain-modeling",
       "source": "mattpocock",
       "path": "skills/engineering/domain-modeling",
-      "treeHash": "5c110cae3a8fd6782598af80b9b9348256958343f0e7eb692a476a21cd61e9d3",
-      "bytes": 8932,
+      "treeHash": "fd1f1e289ba7222efab2ba0ca75929021acc3fa403e81921bf3a0e97c436a6b8",
+      "bytes": 9012,
       "files": 4,
       "safety": "low"
     },
@@ -229,8 +229,8 @@
       "id": "code-review",
       "source": "mattpocock",
       "path": "skills/engineering/code-review",
-      "treeHash": "cd5bdf2afe1680d10150ae58abacbc32e7a11d034be76c7ef6fad58546ce85e3",
-      "bytes": 6821,
+      "treeHash": "97bec01fdc3ca47088a30f50436c4e0f46f22b20d383882297b25776f00152fd",
+      "bytes": 6806,
       "files": 2,
       "safety": "low"
     },
@@ -256,8 +256,8 @@
       "id": "performance-optimization",
       "source": "addyosmani",
       "path": "skills/performance-optimization",
-      "treeHash": "40efa10ed6a89a025f077046c482838102306e7889555f791cb0f29081e86dbf",
-      "bytes": 39771,
+      "treeHash": "8ccb3e7e5c38dcda95f262fda15c8ae44b6ddd10d73c3e65c8d4196a8443d9ae",
+      "bytes": 39890,
       "files": 3,
       "safety": "low"
     },
@@ -373,8 +373,8 @@
       "id": "documentation-and-adrs",
       "source": "addyosmani",
       "path": "skills/documentation-and-adrs",
-      "treeHash": "cd2b57ecf22351923a0474c990c3bbaeee8a0b831afc2a32c8b386faa49a85ee",
-      "bytes": 12594,
+      "treeHash": "8a51057787c4b9289394dce6393830a5b76566240548212a6a15b90c23924fb2",
+      "bytes": 13675,
       "files": 1,
       "safety": "low"
     },
@@ -382,8 +382,8 @@
       "id": "handoff",
       "source": "mattpocock",
       "path": "skills/productivity/handoff",
-      "treeHash": "77c2607c751b7c522e0208ab113ba4949f8267610d6061323c7ccd3ace21d7da",
-      "bytes": 1081,
+      "treeHash": "c1411f89bcc5e9dc8762f8409e4b8f93353be13efe78253d236de7e79a61694e",
+      "bytes": 1277,
       "files": 2,
       "safety": "low"
     },
@@ -391,17 +391,17 @@
       "id": "git-workflow-and-versioning",
       "source": "addyosmani",
       "path": "skills/git-workflow-and-versioning",
-      "treeHash": "7d3c76f124640c30a11b7bbcba2587ea5c2f1913488ce1db5a99440ae2a0c6b7",
-      "bytes": 14403,
-      "files": 1,
+      "treeHash": "735c0bbe514bdc8618a6814006a669be1ca31129290a32fb4eb8c3ffe76b9ff2",
+      "bytes": 19480,
+      "files": 2,
       "safety": "low"
     },
     {
       "id": "file-pr",
       "source": "t3dotgg",
       "path": "skills/file-pr",
-      "treeHash": "a9bd9b4848e6ae0999f8a125504de70af68e336a9c8437112bc9fbbca9a88e55",
-      "bytes": 2269,
+      "treeHash": "83358adb6b034d8c8b946e6657ebd964fdb691a828c4ed89233d0e6703f3c92e",
+      "bytes": 2818,
       "files": 1,
       "safety": "low"
     },
@@ -409,8 +409,8 @@
       "id": "babysit-pr",
       "source": "t3dotgg",
       "path": "skills/babysit-pr",
-      "treeHash": "fe72d9cd46c12bd04ba9e72b97c0f5ada53060641f892b0ed1062981db33f470",
-      "bytes": 30023,
+      "treeHash": "31f4f19c1ce8a9778096fd381866b3c8095a5eee45b24d1d0d4e0bebc798bab6",
+      "bytes": 30233,
       "files": 2,
       "safety": "review"
     },
@@ -418,8 +418,8 @@
       "id": "leaving-pr-comments",
       "source": "t3dotgg",
       "path": "skills/leaving-pr-comments",
-      "treeHash": "73f0aa350b38801011b3103d319d532a8334e38a87994f64e4b69a94e9c64f79",
-      "bytes": 1798,
+      "treeHash": "0c0f623b595a263fd381f84d1b7191e309c3f2a1981e76d03dd2c3ef0e227c3b",
+      "bytes": 2066,
       "files": 2,
       "safety": "low"
     },
@@ -427,8 +427,8 @@
       "id": "council",
       "source": "t3dotgg",
       "path": "skills/council",
-      "treeHash": "a4bed69c85709eba92d894f0a48ea3c8781228421bd40e2dd60bd702f02eeb2b",
-      "bytes": 2512,
+      "treeHash": "7082c92a416f4bca83ae283e9ab349aedb02b4c1da196717867b74f8c85a0ff4",
+      "bytes": 2852,
       "files": 1,
       "safety": "low"
     },
@@ -472,8 +472,8 @@
       "id": "rea",
       "source": "rea",
       "path": ".agents/skills/reverse-engineer-anything",
-      "treeHash": "16e92165343479ca2c97049f183b0e35118588caacbae138bb6ccf1e4f3fe27e",
-      "bytes": 259511,
+      "treeHash": "e355b04c136a2d1bc920b0603610dad886efb1e713ebb282620366e0921c58a1",
+      "bytes": 271826,
       "files": 9,
       "safety": "low"
     },
@@ -544,8 +544,8 @@
       "id": "prototype",
       "source": "mattpocock",
       "path": "skills/engineering/prototype",
-      "treeHash": "c4efd5e0f1c302b6225be83e8e42abdb05e13fde900484e4e2240e90b4e83eb6",
-      "bytes": 15980,
+      "treeHash": "8ce8c3f363292b5dc45b03c5e9a2ae17ff63979e49998eecc755d3d7998f1ce2",
+      "bytes": 15652,
       "files": 4,
       "safety": "review"
     },
@@ -589,8 +589,8 @@
       "id": "sol-loop",
       "source": "t3dotgg",
       "path": "skills/sol-loop",
-      "treeHash": "ee15b470e3cb1a3df522c804ea9fe265c595cb5e230865f047840687195d6dda",
-      "bytes": 5127,
+      "treeHash": "7a32267f0e4ccfb2958d7b2b97bcbe7785f9f2ceed21c20ed207645f09265a91",
+      "bytes": 5616,
       "files": 1,
       "safety": "low"
     },
@@ -598,8 +598,8 @@
       "id": "full-send",
       "source": "t3dotgg",
       "path": "skills/full-send",
-      "treeHash": "d68bfb4263f0fa40482374d3d77235c78899cfb4d339fb3e2735084d538365ea",
-      "bytes": 5600,
+      "treeHash": "318f3653821ecc76627756e7552c4ad801259785eb3bad6a7e4ea0dd298b36d9",
+      "bytes": 6012,
       "files": 2,
       "safety": "low"
     },

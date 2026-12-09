@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T15:03:55.650Z",
+  "generatedAt": "2026-12-09T11:17:30.804Z",
   "mode": "check",
   "sources": [
     {
       "id": "mattpocock",
       "repo": "mattpocock/skills",
-      "pinned": "fe3b143",
-      "upstream": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "pinned": "1fffdf0",
+      "upstream": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
       "status": "current",
       "archived": false,
-      "pushedAt": "2026-11-30T22:42:24Z",
-      "stars": 336901,
+      "pushedAt": "2026-12-09T11:12:28Z",
+      "stars": 343312,
       "skills": [
         {
           "id": "grilling",
@@ -117,12 +117,12 @@
     {
       "id": "addyosmani",
       "repo": "addyosmani/agent-skills",
-      "pinned": "e997ac5",
-      "upstream": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "pinned": "57d90c8",
+      "upstream": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "status": "current",
       "archived": false,
-      "pushedAt": "2026-11-24T07:11:17Z",
-      "stars": 121782,
+      "pushedAt": "2026-12-03T05:46:19Z",
+      "stars": 123672,
       "skills": [
         {
           "id": "constraint-driven-development",
@@ -228,12 +228,12 @@
     {
       "id": "emilkowalski",
       "repo": "emilkowalski/skills",
-      "pinned": "cdc447a",
-      "upstream": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "pinned": "fba220c",
+      "upstream": "fba220cc17cf5699e925e6b7eac006c36eed0d00",
       "status": "current",
       "archived": false,
-      "pushedAt": "2026-11-29T17:58:00Z",
-      "stars": 61757,
+      "pushedAt": "2026-12-08T20:32:40Z",
+      "stars": 63971,
       "skills": [
         {
           "id": "emil-design-eng",
@@ -285,12 +285,12 @@
     {
       "id": "pstack",
       "repo": "backnotprop/pstack",
-      "pinned": "a9eca6c",
-      "upstream": "a9eca6cadf8a4f78eae1e8979bee5570e3ed89fd",
+      "pinned": "16c0dd4",
+      "upstream": "16c0dd4f8ba0b3a56e73216298948df6950f2d55",
       "status": "current",
       "archived": false,
-      "pushedAt": "2026-12-01T05:28:09Z",
-      "stars": 5619,
+      "pushedAt": "2026-12-08T05:19:14Z",
+      "stars": 6506,
       "skills": [
         {
           "id": "unslop",
@@ -329,7 +329,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-04-14T22:14:28Z",
-      "stars": 1039,
+      "stars": 1080,
       "skills": [
         {
           "id": "how",
@@ -350,7 +350,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-11-20T19:20:13Z",
-      "stars": 35289,
+      "stars": 35700,
       "skills": [
         {
           "id": "web-design-guidelines",
@@ -402,12 +402,12 @@
     {
       "id": "vercel-labs-browser",
       "repo": "vercel-labs/agent-browser",
-      "pinned": "f70fe8d",
-      "upstream": "f70fe8d918b364ad735d5535c853893d15d32cdb",
+      "pinned": "95bad4a",
+      "upstream": "95bad4a1944efb5f38824f9a81ab0b4c27825be6",
       "status": "current",
       "archived": false,
-      "pushedAt": "2026-12-01T06:44:56Z",
-      "stars": 54930,
+      "pushedAt": "2026-12-09T10:50:12Z",
+      "stars": 55940,
       "skills": [
         {
           "id": "agent-browser",
@@ -423,12 +423,12 @@
     {
       "id": "vercel-labs-skills",
       "repo": "vercel-labs/skills",
-      "pinned": "6de9f49",
-      "upstream": "6de9f49a6025650df82d05dabae7a0a5c3f254ad",
+      "pinned": "b8bd983",
+      "upstream": "b8bd9835b665fc434c9ed54247a5f320a4208707",
       "status": "current",
       "archived": false,
-      "pushedAt": "2026-12-01T08:02:05Z",
-      "stars": 41576,
+      "pushedAt": "2026-12-09T07:52:48Z",
+      "stars": 42913,
       "skills": [
         {
           "id": "find-skills",
@@ -444,12 +444,12 @@
     {
       "id": "anthropic",
       "repo": "anthropics/skills",
-      "pinned": "e4bb5d9",
-      "upstream": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "pinned": "c82f95b",
+      "upstream": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "status": "current",
       "archived": false,
-      "pushedAt": "2026-11-16T14:22:50Z",
-      "stars": 203083,
+      "pushedAt": "2026-12-04T17:29:03Z",
+      "stars": 206147,
       "skills": [
         {
           "id": "frontend-design",
@@ -493,11 +493,11 @@
       "id": "archify",
       "repo": "tt-a1i/archify",
       "pinned": "7e45f36",
-      "upstream": "3dccf81688933b5a019b2487c806ccf2c54e840b",
+      "upstream": "f12817338825602e894f2cd4cbe353d25595409a",
       "status": "behind",
       "archived": false,
-      "pushedAt": "2026-12-01T14:51:21Z",
-      "stars": 102048,
+      "pushedAt": "2026-12-09T05:55:56Z",
+      "stars": 106560,
       "skills": [
         {
           "id": "archify",
@@ -512,6 +512,62 @@
             {
               "path": "bin/archify.mjs",
               "change": "modified"
+            },
+            {
+              "path": "bin/cli/artifact-commands.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/cli/browser-evidence.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/cli/compare-command.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/cli/delivery-command.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/cli/delivery-journal.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/cli/delivery-ownership.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/cli/delivery-paths.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/cli/delivery-provenance.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/cli/delivery-target-state.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/cli/delivery-transaction.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/cli/finalize-command.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/cli/maintenance-commands.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/cli/runtime.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/cli/staging.mjs",
+              "change": "added"
             },
             {
               "path": "bin/delivery-update.mjs",
@@ -531,6 +587,46 @@
             },
             {
               "path": "bin/update-notice.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/visual-check-browser.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/visual-check-constants.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/visual-check-diagnostics.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/visual-check-failure.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/visual-check-metrics.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/visual-check-observation.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/visual-check-paths.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/visual-check-run.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/visual-check-state.mjs",
+              "change": "added"
+            },
+            {
+              "path": "bin/visual-check-transaction.mjs",
               "change": "added"
             },
             {
@@ -594,6 +690,10 @@
               "change": "removed"
             },
             {
+              "path": "examples/event-stream.dataflow.json",
+              "change": "modified"
+            },
+            {
               "path": "examples/lifecycle-agent-run.html",
               "change": "removed"
             },
@@ -620,6 +720,10 @@
             {
               "path": "examples/locales/ru.json",
               "change": "removed"
+            },
+            {
+              "path": "examples/product-analytics.dataflow.json",
+              "change": "modified"
             },
             {
               "path": "examples/sequence-cache-miss-request.html",
@@ -658,6 +762,10 @@
               "change": "removed"
             },
             {
+              "path": "examples/web-app.architecture.json",
+              "change": "modified"
+            },
+            {
               "path": "examples/workflow-agent-tool-call-rendered.html",
               "change": "removed"
             },
@@ -667,6 +775,10 @@
             },
             {
               "path": "explainer/charts.mjs",
+              "change": "modified"
+            },
+            {
+              "path": "explainer/check.mjs",
               "change": "modified"
             },
             {
@@ -706,6 +818,10 @@
               "change": "modified"
             },
             {
+              "path": "explainer/sources.mjs",
+              "change": "modified"
+            },
+            {
               "path": "explainer/validate.mjs",
               "change": "modified"
             },
@@ -739,6 +855,10 @@
             },
             {
               "path": "locales/ru.json",
+              "change": "added"
+            },
+            {
+              "path": "locales/th.json",
               "change": "added"
             },
             {
@@ -1338,6 +1458,10 @@
               "change": "added"
             },
             {
+              "path": "modules/code-analysis/lib/snapshot.mjs",
+              "change": "added"
+            },
+            {
               "path": "modules/code-analysis/lib/task-command.mjs",
               "change": "added"
             },
@@ -1511,6 +1635,14 @@
             },
             {
               "path": "modules/code-analysis/scripts/build-vendor.mjs",
+              "change": "added"
+            },
+            {
+              "path": "modules/code-analysis/test/adapter-inventory.test.mjs",
+              "change": "added"
+            },
+            {
+              "path": "modules/code-analysis/test/artifact-binding.test.mjs",
               "change": "added"
             },
             {
@@ -2022,6 +2154,10 @@
               "change": "added"
             },
             {
+              "path": "modules/code-analysis/test/source-range.test.mjs",
+              "change": "added"
+            },
+            {
               "path": "modules/code-analysis/test/standalone.test.mjs",
               "change": "added"
             },
@@ -2238,6 +2374,38 @@
               "change": "modified"
             },
             {
+              "path": "renderers/architecture/architecture-boundaries.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/architecture/architecture-compiler.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/architecture/architecture-composition.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/architecture/architecture-output.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/architecture/architecture-placement.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/architecture/architecture-repairs.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/architecture/architecture-route-refinement.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/architecture/architecture-validation.mjs",
+              "change": "added"
+            },
+            {
               "path": "renderers/architecture/automatic-placement-candidates.mjs",
               "change": "added"
             },
@@ -2258,6 +2426,10 @@
               "change": "added"
             },
             {
+              "path": "renderers/architecture/grid.mjs",
+              "change": "modified"
+            },
+            {
               "path": "renderers/architecture/junction-placement.mjs",
               "change": "added"
             },
@@ -2274,12 +2446,32 @@
               "change": "modified"
             },
             {
+              "path": "renderers/architecture/routing-finished.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/architecture/routing-geometry.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/architecture/routing-readability.mjs",
+              "change": "added"
+            },
+            {
               "path": "renderers/architecture/routing.mjs",
               "change": "modified"
             },
             {
               "path": "renderers/architecture/straight-chain-placement.mjs",
               "change": "added"
+            },
+            {
+              "path": "renderers/architecture/structured-subtree-candidates.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/class/README.md",
+              "change": "modified"
             },
             {
               "path": "renderers/class/render-class.mjs",
@@ -2290,12 +2482,68 @@
               "change": "modified"
             },
             {
+              "path": "renderers/dataflow/dataflow-labels.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/dataflow/dataflow-layout.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/dataflow/dataflow-proposals.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/dataflow/dataflow-repairs.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/dataflow/dataflow-routing.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/dataflow/dataflow-svg.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/dataflow/dataflow-validation.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/dataflow/joint-label-routing.mjs",
+              "change": "modified"
+            },
+            {
               "path": "renderers/dataflow/label-capacity.mjs",
+              "change": "modified"
+            },
+            {
+              "path": "renderers/dataflow/README.md",
               "change": "modified"
             },
             {
               "path": "renderers/dataflow/render-dataflow.mjs",
               "change": "modified"
+            },
+            {
+              "path": "renderers/dataflow/stage-rows.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/erd/erd-layout.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/erd/erd-routing.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/erd/erd-svg.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/erd/erd-validation.mjs",
+              "change": "added"
             },
             {
               "path": "renderers/erd/grid.mjs",
@@ -2307,6 +2555,10 @@
             },
             {
               "path": "renderers/erd/render-erd.mjs",
+              "change": "modified"
+            },
+            {
+              "path": "renderers/explainer/render-explainer.mjs",
               "change": "modified"
             },
             {
@@ -2350,6 +2602,22 @@
               "change": "modified"
             },
             {
+              "path": "renderers/shared/desktop-readability.mjs",
+              "change": "modified"
+            },
+            {
+              "path": "renderers/shared/diagnostics.mjs",
+              "change": "modified"
+            },
+            {
+              "path": "renderers/shared/diagram-semantics.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/shared/engineering-profiles.mjs",
+              "change": "modified"
+            },
+            {
               "path": "renderers/shared/generated-validators.mjs",
               "change": "modified"
             },
@@ -2358,8 +2626,20 @@
               "change": "modified"
             },
             {
+              "path": "renderers/shared/i18n.mjs",
+              "change": "modified"
+            },
+            {
               "path": "renderers/shared/layout-report.mjs",
               "change": "modified"
+            },
+            {
+              "path": "renderers/shared/legend.mjs",
+              "change": "modified"
+            },
+            {
+              "path": "renderers/shared/node-collections.mjs",
+              "change": "added"
             },
             {
               "path": "renderers/shared/owned-temp-directory.mjs",
@@ -2368,6 +2648,14 @@
             {
               "path": "renderers/shared/path-semantics.mjs",
               "change": "modified"
+            },
+            {
+              "path": "renderers/shared/reference-repair.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/shared/repair-text.mjs",
+              "change": "added"
             },
             {
               "path": "renderers/shared/repository-evidence.mjs",
@@ -2382,6 +2670,18 @@
               "change": "added"
             },
             {
+              "path": "renderers/shared/route-proposal-clearance.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/shared/route-quality.mjs",
+              "change": "modified"
+            },
+            {
+              "path": "renderers/shared/spatial-grid.mjs",
+              "change": "modified"
+            },
+            {
               "path": "renderers/shared/svg-bake.mjs",
               "change": "added"
             },
@@ -2391,6 +2691,18 @@
             },
             {
               "path": "renderers/shared/svg-path-analysis.mjs",
+              "change": "modified"
+            },
+            {
+              "path": "renderers/shared/svg-semantics.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/shared/svg-tags.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/shared/text-fit.mjs",
               "change": "modified"
             },
             {
@@ -2428,6 +2740,34 @@
             {
               "path": "renderers/workflow/workflow-compiler.mjs",
               "change": "modified"
+            },
+            {
+              "path": "renderers/workflow/workflow-layout.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/workflow/workflow-pins.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/workflow/workflow-placement-repair.mjs",
+              "change": "modified"
+            },
+            {
+              "path": "renderers/workflow/workflow-route-candidates.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/workflow/workflow-routing.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/workflow/workflow-svg.mjs",
+              "change": "added"
+            },
+            {
+              "path": "renderers/workflow/workflow-validation.mjs",
+              "change": "added"
             },
             {
               "path": "schemas/architecture.schema.json",
@@ -2507,6 +2847,10 @@
             },
             {
               "path": "scripts/render-examples.mjs",
+              "change": "modified"
+            },
+            {
+              "path": "scripts/update-contract.mjs",
               "change": "modified"
             },
             {
@@ -2645,12 +2989,12 @@
     {
       "id": "t3dotgg",
       "repo": "t3dotgg/tstack",
-      "pinned": "11e37a7",
-      "upstream": "11e37a74d0a6868c121cd0910ab2b3bd9873b92a",
+      "pinned": "1a1d7b0",
+      "upstream": "1a1d7b076a633d31a33b2f3b984b7f9a9351246d",
       "status": "current",
       "archived": false,
-      "pushedAt": "2026-11-11T11:33:03Z",
-      "stars": 4476,
+      "pushedAt": "2026-12-05T10:16:08Z",
+      "stars": 4602,
       "skills": [
         {
           "id": "file-pr",
@@ -2743,7 +3087,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-09-14T19:29:02Z",
-      "stars": 80989,
+      "stars": 83475,
       "skills": [
         {
           "id": "security-audit",
@@ -2759,12 +3103,12 @@
     {
       "id": "rea",
       "repo": "morluto/rea",
-      "pinned": "54e6bbd",
-      "upstream": "54e6bbdd208edfbcfc8f7c430e09f1da2e4b6cf7",
+      "pinned": "5317d60",
+      "upstream": "5317d601872dbbbed13f84dbddf6a26efca99726",
       "status": "current",
       "archived": false,
-      "pushedAt": "2026-12-01T14:57:40Z",
-      "stars": 485659,
+      "pushedAt": "2026-12-09T11:16:06Z",
+      "stars": 494210,
       "skills": [
         {
           "id": "rea",
@@ -2780,11 +3124,11 @@
     {
       "id": "h190k",
       "repo": "H190K/agent-skills-hub",
-      "pinned": "ddbcad9",
-      "upstream": "ddbcad954aaccdec3aea38bd9738998e2c6795d3",
+      "pinned": "48ae6dd",
+      "upstream": "48ae6dde4dbab2354ef0fb0858941ee522e953a7",
       "status": "current",
       "archived": false,
-      "pushedAt": "2026-11-30T07:08:10Z",
+      "pushedAt": "2026-12-09T07:16:47Z",
       "stars": 0,
       "skills": [
         {
@@ -2824,7 +3168,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-11-21T21:22:33Z",
-      "stars": 313,
+      "stars": 317,
       "skills": [
         {
           "id": "wayfinder",
@@ -2989,7 +3333,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-09-12T11:29:28Z",
-      "stars": 12249,
+      "stars": 12288,
       "skills": [
         {
           "id": "improve",
@@ -3010,7 +3354,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-11-26T17:50:16Z",
-      "stars": 55520,
+      "stars": 57526,
       "skills": [
         {
           "id": "obsidian-markdown",
@@ -3076,7 +3420,7 @@
       "status": "current",
       "archived": false,
       "pushedAt": "2026-11-01T23:24:10Z",
-      "stars": 17047,
+      "stars": 17441,
       "skills": [
         {
           "id": "landing-page-design",

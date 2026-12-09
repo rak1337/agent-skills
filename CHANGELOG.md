@@ -2,9 +2,41 @@
 
 ## Unreleased
 
+
+## 1.3.0 — 2026-12-09
+
+Weekly refresh of 2026-12-09, plus the public catalog site. `archify` is still held.
+
 ### Added
 - The catalog site deploys to <https://skills.rakshak.dev> on every push to `main`, and shows a
-  *Reload* notice when a newer build is live.
+  *Reload* notice when a newer build is live. Pages carry social preview tags, the header links
+  back to rakshak.dev, and pull requests get preview builds.
+
+### Changed
+- tstack (`file-pr`, `babysit-pr`, `council`, `sol-loop`, `full-send`, `leaving-pr-comments`):
+  proof of a fix no longer means a new permanent test. A throwaway test or repro is enough when no
+  test clears the repo's bar, and PR bodies say `Tests kept: none`. `file-pr` and
+  `leaving-pr-comments` now insist on naming the model; a user or project rule against AI
+  attribution wins, and both `notFor` fields say so.
+- `code-review` also reviews untracked files and diffs with `git diff --merge-base`.
+- `handoff` dates the document and tells the next agent to recheck state before acting.
+- `grilling`, `improve-codebase-architecture`, `domain-modeling`, and `prototype`: wording and
+  routing only.
+- `performance-optimization` also triggers on "why is this slow" questions, even for pasted code.
+  It is in no profile, so the default pack is unchanged.
+- `documentation-and-adrs`: the doc-staleness check now reports "can't tell" across a shallow
+  clone's boundary instead of a false "current".
+- `git-workflow-and-versioning`: corrected `git worktree add -b` usage and a new reference on
+  machine-readable CLI output.
+- `rea`: .NET resource sets, BAML, protobuf descriptors, UniFFI libraries, firmware MMIO and CPU
+  candidates, more ROM and image formats, and a read-only path for files no route recognizes.
+- emilkowalski, pstack, `agent-browser`, `vercel-labs/skills`, anthropics, and H190K moved to new
+  pins with no changes to the vendored skills.
+
+### Held
+- `archify` stays on `watch` at `7e45f36`. Upstream is now `f128173`, 246 commits later. Offers
+  stay opt-in, but the broader trigger, the `archify.si/llms.txt` update prompt, and the
+  code-analysis module that reads `GH_TOKEN`/`GITHUB_TOKEN` are unchanged.
 
 
 ## 1.2.3 — 2026-12-01
