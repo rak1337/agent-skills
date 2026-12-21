@@ -3,6 +3,12 @@
 ## Unreleased
 
 
+## 1.3.1 — 2026-12-21
+
+### Changed
+- README reorganised into the standard layout shared by all rakshak.dev projects (quick start, features, usage, how it
+  works, development, releases and deployment). No catalog changes.
+
 ## 1.3.0 — 2026-12-09
 
 Weekly refresh of 2026-12-09, plus the public catalog site. `archify` is still held.
