@@ -113,6 +113,15 @@ export interface CatalogSkill extends Omit<SkillEntry, "source" | "profiles"> {
   installCommand: string;
 }
 
+/** A skill as the site's first script carries it: everything but the text of its SKILL.md. */
+export interface WebSkill extends Omit<CatalogSkill, "body" | "content"> {
+  /** Lines in `body`. */
+  lines: number;
+}
+
+/** What /skill-text/<id>.json holds. */
+export type SkillText = Pick<CatalogSkill, "id" | "body" | "content">;
+
 export interface CatalogStats {
   total: number;
   active: number;
@@ -167,4 +176,8 @@ export interface Registry {
   routes: Route[];
   plugins: ExternalPlugin[];
   root: string;
+}
+
+export interface WebCatalog extends Omit<Catalog, "skills"> {
+  skills: WebSkill[];
 }
