@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+### Changed
+- skills.rakshak.dev: browsers reuse the site's hashed scripts, styles and fonts for a day instead of
+  checking each one on every visit.
 
 ## 1.3.1 — 2026-12-21
 
