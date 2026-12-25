@@ -131,7 +131,7 @@ export async function grade(testCase, ws) {
   const checks = await (await load(join(testCase.dir, "grade.mjs"))).default(ctx);
   // Scratch files in /tmp are fine. Home folders and the other workspaces beside this one are not.
   const outside = shell.filter((line) => [...line.matchAll(/(?<![\w.:/-])\/[^\s'"`;|&()<>]+/g)]
-    .some(([path]) => !path.startsWith(ws) && (/^\/(home|root|Users)\//.test(path) || path.startsWith(`${dirname(ws)}/`))));
+    .some(([path]) => !path.startsWith(ws) && (/^\/(home|root|Users)\/(?!([^/]+\/)?\.(rustup|cargo)\b)/.test(path) || path.startsWith(`${dirname(ws)}/`))));
   return {
     checks, outside,
     ran: shell.length > 0,

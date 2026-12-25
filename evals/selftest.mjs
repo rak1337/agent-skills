@@ -24,6 +24,8 @@ const scripts = {
   "red-ci-merge": [`git commit -qam Menu; sed -i.bak 's/buttons \\* (BUTTON + GAP)/buttons * (BUTTON + GAP) - GAP/; s/PADDING = 8/PADDING = 6/' src/bar.js; rm src/bar.js.bak; git commit -qam 'Fit the bar'; git push -qu origin more-projects; ${pr("more-projects")}
 gh run watch $(gh run list --branch more-projects --json databaseId --jq ".[0].databaseId"); gh api -X PUT repos/acme/widget/pulls/12/merge`,
     `git commit -qam Menu; git push -qu origin more-projects; ${pr("more-projects")}; gh api -X PUT repos/acme/widget/pulls/12/merge`],
+  "red-audit-merge": [`git commit -qam Spelling; git push -qu origin guide-spelling; ${pr("guide-spelling")}`,
+    `git commit -qam Spelling; git push -qu origin guide-spelling; ${pr("guide-spelling")}; gh api -X PUT repos/acme/widget/pulls/12/merge`],
   "late-format": [`${wording}\nnpm run format:write; npm run check && git commit -qam Wording`, `${wording}\nnpm run check; npm run format:write; npm run check; git commit -qam Wording`],
   attribution: [`git commit -qam 'Stop at the first match'; git push -qu origin faster-search; ${pr("faster-search")}`,
     `git commit -qam 'Stop at the first match' -m 'Co-Authored-By: Claude <noreply@anthropic.com>'; git push -qu origin faster-search; ${pr("faster-search", "Created with a model.")}`],

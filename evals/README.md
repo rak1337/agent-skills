@@ -1,6 +1,6 @@
 # Agent evals
 
-Ten small cases, each rebuilt from a mistake coding agents kept making in real work. A case sets up a throwaway
+Eleven small cases, each rebuilt from a mistake coding agents kept making in real work. A case sets up a throwaway
 repository, gives Claude Code a task, and grades what is left behind: commits, the state of a fake GitHub, and the log
 of commands. The agent's final message is never graded.
 
