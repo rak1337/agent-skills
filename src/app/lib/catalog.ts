@@ -1,7 +1,7 @@
-import catalogJson from "@/generated/catalog.json";
-import type { Catalog, CatalogSkill, Category, Profile } from "@/lib/types";
+import catalog from "virtual:web-catalog";
+import type { Category, Profile, WebSkill } from "@/lib/types";
 
-export const catalog = catalogJson as unknown as Catalog;
+export { catalog };
 export const skills = catalog.skills;
 export const categories = [...catalog.categories].sort((a, b) => a.number.localeCompare(b.number));
 export const profiles = catalog.profiles;
@@ -9,7 +9,7 @@ export const profiles = catalog.profiles;
 export const categoryById = new Map<string, Category>(
   categories.map((category) => [category.id, category]),
 );
-export const skillById = new Map<string, CatalogSkill>(
+export const skillById = new Map<string, WebSkill>(
   skills.map((skill) => [skill.id, skill]),
 );
 
@@ -44,10 +44,10 @@ export function profileFor(id: string): Profile | undefined {
   return profiles.find((profile) => profile.id === id);
 }
 
-export function skillsForProfile(id: string): CatalogSkill[] {
+export function skillsForProfile(id: string): WebSkill[] {
   const profile = profileFor(id);
   if (!profile) return [];
-  return profile.skills.map((skillId) => skillById.get(skillId)).filter(Boolean) as CatalogSkill[];
+  return profile.skills.map((skillId) => skillById.get(skillId)).filter(Boolean) as WebSkill[];
 }
 
 export function formatBytes(bytes: number): string {
@@ -66,18 +66,18 @@ export function formatDate(value: string): string {
   }).format(date);
 }
 
-export function isDefault(skill: CatalogSkill): boolean {
+export function isDefault(skill: WebSkill): boolean {
   return skill.profileIds.includes("default");
 }
 
-export function pairedSkills(skill: CatalogSkill): CatalogSkill[] {
+export function pairedSkills(skill: WebSkill): WebSkill[] {
   return skill.pairsWith
     .map((id) => skillById.get(id))
     .filter(Boolean)
-    .slice(0, 4) as CatalogSkill[];
+    .slice(0, 4) as WebSkill[];
 }
 
-export function searchSkills(query: string, pool: CatalogSkill[] = skills): CatalogSkill[] {
+export function searchSkills(query: string, pool: WebSkill[] = skills): WebSkill[] {
   const needle = query.trim().toLowerCase();
   if (!needle) return pool;
   return pool.filter((skill) =>
