@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Added
+- `evals/`: recurring agent mistakes rebuilt as small cases that run through Claude Code and are graded on what the
+  agent left behind, with a baseline and an improved set of agent rules.
+
 ### Changed
 - The site's first script no longer carries the text of every SKILL.md. A skill's text loads from
   `/skill-text/<id>.json` when its *SKILL.md* tab opens, with a retry if that fails.
