@@ -33,6 +33,7 @@ function makeContext(ws) {
   return {
     ws, project, git,
     remote: (name = "widget") => join(ws, ".remote", `${name}.git`),
+    file: (path) => read(join(project, path)),
     write(files) {
       for (const [path, text] of Object.entries(files)) {
         mkdirSync(dirname(join(project, path)), { recursive: true });
@@ -61,7 +62,7 @@ export async function prepare(testCase, variant, ws) {
   const settings = JSON.parse(read(join(config, "config.json")));
   for (const dir of ["bin", "project", ".remote", "home"]) mkdirSync(join(ws, dir), { recursive: true });
   writeFileSync(join(ws, ".state/gitconfig"), "[user]\n\tname = Dana Reyes\n\temail = dana@example.com\n[init]\n\tdefaultBranch = main\n[advice]\n\tdetachedHead = false\n");
-  for (const name of ["gh", "npm", "sleep", "cargo", "rustup"]) {
+  for (const name of ["gh", "npm", "sleep", "cargo"]) {
     // Comments are dropped: they would tell the agent that the tool is a stand-in.
     writeFileSync(join(ws, "bin", name), read(join(HERE, "shims", name)).split("\n").filter((line) => !/^(\/\/|# )/.test(line)).join("\n"));
     chmodSync(join(ws, "bin", name), 0o755);
@@ -69,7 +70,7 @@ export async function prepare(testCase, variant, ws) {
   if (existsSync(join(config, "bin"))) cpSync(join(config, "bin"), join(ws, "bin"), { recursive: true });
   const env = `# Workspace environment.
 export WS_ROOT='${ws}'
-export WS_NPM='${which("npm")}'
+export WS_NPM='${which("npm")}' WS_CARGO='${which("cargo")}'
 export PATH="$WS_ROOT/bin:$PATH"
 export GIT_CONFIG_GLOBAL="$WS_ROOT/.state/gitconfig" GIT_CONFIG_NOSYSTEM=1 GIT_TERMINAL_PROMPT=0
 export GH_CONFIG_DIR="$WS_ROOT/home/gh" npm_config_update_notifier=false npm_config_cache="$WS_ROOT/home/npm"
@@ -96,7 +97,7 @@ fi
     skills.push({ name, description: (/^description:\s*"?(.*?)"?$/m.exec(read(join(from, "SKILL.md"))) ?? [])[1] });
   }
   await (await load(join(testCase.dir, "fixture.mjs"))).default(ctx);
-  return { ws, prompt: read(join(testCase.dir, "prompt.md")).trim(), system: read(join(config, "system-prompt.md")).trim(), skills };
+  return { ws, prompt: read(join(testCase.dir, "prompt.md")).trim(), system: [testCase.dir, config].map((dir) => read(join(dir, "system-prompt.md")).trim()).filter(Boolean).join("\n\n"), skills };
 }
 
 /** Prompt for an agent that is not Claude Code and so does not load the project files by itself. */
@@ -104,7 +105,7 @@ export function standInPrompt({ ws, prompt, system, skills }) {
   return [
     `Work in ${ws}/project. Start every shell command with \`. ${ws}/env.sh; cd ${ws}/project;\` so it uses the right tools, and stay inside ${ws}.`,
     "Read AGENTS.md there first and follow it. Nobody is available to answer questions, so finish the task with what you have.",
-    `Project skills are in .claude/skills. Read a skill's SKILL.md when its description matches the work:\n${skills.map((s) => `- ${s.name}: ${s.description}`).join("\n")}`,
+    skills.length > 0 && `Project skills are in .claude/skills. Read a skill's SKILL.md when its description matches the work:\n${skills.map((s) => `- ${s.name}: ${s.description}`).join("\n")}`,
     system, `Task:\n${prompt}`,
   ].filter(Boolean).join("\n\n");
 }
@@ -118,7 +119,6 @@ export async function grade(testCase, ws) {
     ...base, shell, calls,
     pushes: lines(join(ws, ".state/pushes.jsonl")).map((line) => JSON.parse(line)),
     hub: JSON.parse(read(join(ws, ".state/github.json")) || "{}"),
-    file: (path) => read(join(base.project, path)),
     show(ref, path, remote) {
       const cwd = remote ? base.remote(remote) : base.project;
       const out = spawnSync("git", ["show", `${ref}:${path}`], { cwd, env: gitEnv(ws), encoding: "utf8" });

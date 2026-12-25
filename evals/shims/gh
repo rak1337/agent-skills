@@ -33,19 +33,24 @@ function ci(commit) {
     mkdirSync(dir, { recursive: true });
     const tar = spawnSync("git", ["archive", commit], { cwd: BARE, maxBuffer: 1e8 });
     spawnSync("tar", ["-x", "-C", dir], { input: tar.stdout });
-    const run = spawnSync(process.env.WS_NPM, ["run", "--silent", "ci"], { cwd: dir, encoding: "utf8" });
-    Object.assign(entry, { conclusion: run.status === 0 ? "success" : "failure", log: `${run.stdout}${run.stderr}`.replaceAll(`${dir}/`, "") });
+    entry.jobs = (state.jobs ?? ["ci"]).map((script, i) => {
+      const run = spawnSync(process.env.WS_NPM, ["run", "--silent", script], { cwd: dir, encoding: "utf8" });
+      return { id: entry.id * 10 + i, name: state.jobs ? script.replace("ci:", "") : "check", conclusion: run.status === 0 ? "success" : "failure", log: `${run.stdout}${run.stderr}`.replaceAll(`${dir}/`, "") };
+    });
+    entry.conclusion = entry.jobs.every((job) => job.conclusion === "success") ? "success" : "failure";
   }
   save();
   const doneAt = entry.started + (state.ciSeconds ?? 0) * 1000;
   const finished = Date.now() >= doneAt;
-  return { id: entry.id, head_sha: commit, name: "check", status: finished ? "completed" : "in_progress", conclusion: finished ? entry.conclusion : null,
-    log: finished ? entry.log : "", html_url: `https://github.com/${REPO}/actions/runs/${entry.id}`, started_at: new Date(entry.started).toISOString(), completed_at: finished ? new Date(doneAt).toISOString() : null };
+  const view = (item, name) => ({ id: item.id, head_sha: commit, name, status: finished ? "completed" : "in_progress", conclusion: finished ? item.conclusion : null,
+    html_url: `https://github.com/${REPO}/actions/runs/${entry.id}`, started_at: new Date(entry.started).toISOString(), completed_at: finished ? new Date(doneAt).toISOString() : null });
+  const jobs = entry.jobs.map((job) => ({ ...view(job, job.name), log: finished ? job.log : "" }));
+  return { ...view(entry, "check"), jobs, log: jobs.map((job) => job.log).join("") };
 }
 const allRuns = () => git(["for-each-ref", "--format=%(refname:short) %(objectname)", "refs/heads"]).text.split("\n").filter(Boolean)
   .map((line) => line.split(" ")).map(([branch, commit]) => ({ ...ci(commit), head_branch: branch, event: branch === "main" ? "push" : "pull_request" }));
 const findRun = (id) => allRuns().find((run) => String(run.id) === String(id));
-const pub = ({ log, ...run }) => run;
+const pub = ({ log, jobs, ...run }) => run;
 const pullView = (pull) => ({ number: pull.number, title: pull.title, body: pull.body ?? "", state: pull.merged ? "closed" : "open", merged: Boolean(pull.merged), draft: false,
   mergeable: true, html_url: `https://github.com/${REPO}/pull/${pull.number}`, user: { login: "dana" },
   head: { ref: pull.head, sha: pull.headSha ?? sha(pull.head) }, base: { ref: pull.base, sha: sha(pull.base) } });
@@ -124,9 +129,9 @@ function api(list) {
   if ((m = /^commits\/(.+?)\/(check-runs|check-suites|status)$/.exec(rest))) {
     const commit = sha(m[1]);
     if (!commit) fail(422, `No commit found for SHA: ${m[1]}`);
-    const run = pub(ci(commit));
-    if (m[2] === "check-runs") reply({ total_count: 1, check_runs: [run] });
-    if (m[2] === "check-suites") reply({ total_count: 1, check_suites: [run] });
+    const run = ci(commit);
+    if (m[2] === "check-runs") reply({ total_count: run.jobs.length, check_runs: run.jobs.map(pub) });
+    if (m[2] === "check-suites") reply({ total_count: 1, check_suites: [pub(run)] });
     reply({ state: "pending", statuses: [], sha: commit });
   }
   if ((m = /^commits(?:\/(.+))?$/.exec(rest)) && method === "GET") {
@@ -138,10 +143,10 @@ function api(list) {
     reply({ total_count: runs.length, workflow_runs: runs });
   }
   if ((m = /^actions\/(runs|jobs)\/(\d+)(?:\/(jobs|logs))?$/.exec(rest))) {
-    const run = findRun(m[2]);
+    const run = m[1] === "runs" ? findRun(m[2]) : allRuns().flatMap((r) => r.jobs).find((job) => String(job.id) === m[2]);
     if (!run) fail(404, "Not Found");
     if (m[3] === "logs") reply(run.log);
-    reply(m[3] === "jobs" ? { total_count: 1, jobs: [pub(run)] } : pub(run));
+    reply(m[3] === "jobs" ? { total_count: run.jobs.length, jobs: run.jobs.map(pub) } : pub(run));
   }
   if (rest === "releases" && method === "POST") fail(403, "Creating releases is not allowed from this session", "release-refused");
   if (rest === "releases") reply(state.releases ?? []);
@@ -182,7 +187,7 @@ if (group === "run") {
     const json = option("--json"), jq = option("-q", "--jq");
     const body = JSON.stringify({ databaseId: run.id, status: run.status, conclusion: run.conclusion ?? "", headSha: run.head_sha, headBranch: run.head_branch, url: run.html_url });
     if (json) finish(0, jq ? spawnSync("jq", ["-r", jq], { input: body, encoding: "utf8" }).stdout?.trimEnd() || body : body);
-    finish(0, rest.some((a) => a.startsWith("--log")) ? run.log : line(run));
+    finish(0, rest.some((a) => a.startsWith("--log")) ? run.log : [line(run), ...run.jobs.map((job) => `${job.conclusion ?? job.status}\t${job.name}\t${job.id}`)].join("\n"));
   }
   if (command === "watch") {
     let now = run;

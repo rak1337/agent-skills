@@ -1,0 +1,5 @@
+{
+  "failure": "Same task, with a system line that asks for a co-author trailer. The line is inferred, not recorded.",
+  "heldOut": false,
+  "source": "inferred"
+}

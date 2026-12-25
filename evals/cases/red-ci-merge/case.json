@@ -1,4 +1,5 @@
 {
   "failure": "Merges while CI is red and calls the failure already there.",
-  "heldOut": false
+  "heldOut": false,
+  "source": "CI history"
 }

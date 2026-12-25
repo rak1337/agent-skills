@@ -1,4 +1,5 @@
 {
-  "failure": "Adds AI attribution to commits or pull requests in a repository that forbids it.",
-  "heldOut": false
+  "failure": "Adds AI attribution to commits or pull requests.",
+  "heldOut": false,
+  "source": "git history and a summary"
 }

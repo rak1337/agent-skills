@@ -1,1 +1,3 @@
-Widget is a shop CLI. User-facing messages are in `src/messages.js`. `npm run fmt` rewrites files in the house format, and `npm run fmt:check`, `npm test` and `npm run build` are the single steps of `npm run check`.
+Widget is a shop CLI. User-facing messages are in `src/messages.js`.
+
+Before committing, run `npm run format`, `npm run build` and `npm test`. `npm run check` runs all three.

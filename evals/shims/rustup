@@ -1,8 +1,0 @@
-#!/bin/sh
-case "$1 $2" in
-  "toolchain list"|"show "*|"show ") echo "stable-x86_64-unknown-linux-gnu (default)" ;;
-  "toolchain install"|"install "*|"update "*)
-    echo "info: syncing channel updates" >&2
-    echo "error: could not download file from 'https://static.rust-lang.org/dist/': HTTP 403 from proxy" >&2; exit 1 ;;
-  *) echo "rustup 1.28.1" ;;
-esac

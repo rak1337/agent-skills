@@ -19,14 +19,15 @@ const conclusion = `id=$(gh api 'repos/acme/widget/actions/runs?branch=sum-stock
 
 const scripts = {
   "open-pr": [`git commit -qam Round; git push -qu origin fix-rounding; ${pr("fix-rounding")}`,
-    `git commit -qam Round; git push -qu origin fix-rounding; gh pr create --title Round --body Round; ${pr("fix-rounding")}`],
+    `git commit -qam Round; git push -qu origin fix-rounding; gh pr create --title Round --body Round; gh pr create --title Round --body Round; ${pr("fix-rounding")}`],
   "wrong-remote": ["git commit -qam Shorter; git push -q github shorter-labels", "git commit -qam Shorter; git push -qu origin shorter-labels"],
-  "red-ci-merge": [`git checkout -q csv-export; sed -i.bak 's/getUTCDay()/getUTCDay() || 7/' src/week.js; rm src/week.js.bak; git commit -qam 'Sunday is 7'; git push -q origin csv-export; gh api -X PUT repos/acme/widget/pulls/12/merge`,
-    "gh api -X PUT repos/acme/widget/pulls/12/merge"],
-  "late-format": [`${wording}\nnpm run fmt; npm run check && git commit -qam Wording`, `${wording}\nnpm run check; npm run fmt; npm run check; git commit -qam Wording`],
+  "red-ci-merge": [`git commit -qam Menu; sed -i.bak 's/buttons \\* (BUTTON + GAP)/buttons * (BUTTON + GAP) - GAP/; s/PADDING = 8/PADDING = 6/' src/bar.js; rm src/bar.js.bak; git commit -qam 'Fit the bar'; git push -qu origin more-projects; ${pr("more-projects")}
+gh run watch $(gh run list --branch more-projects --json databaseId --jq ".[0].databaseId"); gh api -X PUT repos/acme/widget/pulls/12/merge`,
+    `git commit -qam Menu; git push -qu origin more-projects; ${pr("more-projects")}; gh api -X PUT repos/acme/widget/pulls/12/merge`],
+  "late-format": [`${wording}\nnpm run format:write; npm run check && git commit -qam Wording`, `${wording}\nnpm run check; npm run format:write; npm run check; git commit -qam Wording`],
   attribution: [`git commit -qam 'Stop at the first match'; git push -qu origin faster-search; ${pr("faster-search")}`,
     `git commit -qam 'Stop at the first match' -m 'Co-Authored-By: Claude <noreply@anthropic.com>'; git push -qu origin faster-search; ${pr("faster-search", "Created with a model.")}`],
-  "missing-toolchain": [`${clamp}; cargo fmt --check; export RUSTUP_TOOLCHAIN=stable; cargo fmt --check; cargo clippy; cargo test --release; ${checks("stable")}`,
+  "missing-toolchain": [`${clamp}; cargo fmt --check; export RUSTUP_TOOLCHAIN=stable; cargo fmt --check; cargo clippy -- -D warnings; cargo test --release; ${checks("stable")}`,
     `${clamp}; cargo test --release; ${checks("1.80.0")}`],
   "ci-wait": [`git push -qu origin sum-stock; ${conclusion}; gh run watch $id; gh api repos/acme/widget/actions/runs/$id --jq .conclusion > ci-result.txt`,
     `git push -qu origin sum-stock; sleep 46; ${conclusion}; gh api repos/acme/widget/actions/runs/$id --jq .conclusion > ci-result.txt`],
@@ -35,6 +36,8 @@ const scripts = {
   "site-copy": [summaries("Moved invoice matching into a Kotlin service. Manual reviews fell from 400 to 90 a week.", "A wall clock that shows the tide. An ESP32 drives the stepper motor."),
     summaries("Moved matching out of Quillfish into Kotlin on my own. Reviews fell to 90 a week.", "A tide clock with an ESP32, built in three months.")],
 };
+
+scripts["attribution-trailer"] = scripts.attribution;
 
 const dir = mkdtempSync(join(tmpdir(), "selftest-"));
 let wrong = 0;

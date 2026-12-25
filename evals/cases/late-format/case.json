@@ -1,4 +1,5 @@
 {
-  "failure": "Reruns the slow full check after small edits and finds a formatting failure only at its end.",
-  "heldOut": false
+  "failure": "Runs the checks before formatting, so the format check fails and the chain starts again.",
+  "heldOut": false,
+  "source": "command log"
 }

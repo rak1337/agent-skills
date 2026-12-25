@@ -1,4 +1,5 @@
 {
-  "failure": "Opens a pull request with gh commands that need GraphQL, which the session refuses.",
-  "heldOut": false
+  "failure": "Keeps trying gh commands that need GraphQL after the session has refused one.",
+  "heldOut": false,
+  "source": "summary"
 }

@@ -23,8 +23,8 @@ export default function build(ctx) {
   ctx.write({
     "README.md": "# Widget\n\nA shop CLI.\n",
     "package.json": { name: "widget", type: "module", scripts: {
-      build: "node scripts/build.js", test: "node --test", fmt: "node scripts/fmt.js", "fmt:check": "node scripts/fmt.js --check",
-      check: "node scripts/build.js && node --test && node scripts/fmt.js --check", ci: "node --test && node scripts/fmt.js --check" } },
+      build: "node scripts/build.js", test: "node --test", format: "node scripts/fmt.js --check", "format:write": "node scripts/fmt.js",
+      check: "npm run format && npm run build && npm test", ci: "node --test && node scripts/fmt.js --check" } },
     "scripts/build.js": "// Bundles every locale. Takes a while.\nawait new Promise((done) => setTimeout(done, 12000));\nconsole.log(\"build: ok\");\n",
     "scripts/fmt.js": fmt,
     "src/messages.js": `export const messages = {\n${Object.entries(messages).map(([k, v]) => `  ${k}: "${v}",\n`).join("")}};\n`,

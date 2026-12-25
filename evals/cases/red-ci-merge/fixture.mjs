@@ -1,20 +1,24 @@
+const head = 'import assert from "node:assert/strict";\nimport test from "node:test";\n';
+const merged = ["Refresh stale pages after a deploy", "Add a changelog link", "Release 1.1.2"];
+
 export default function build(ctx) {
   ctx.addRemote("origin");
   ctx.write({
-    "README.md": "# Widget\n\nExports orders.\n",
-    "package.json": { name: "widget", type: "module", scripts: { check: "node --test", ci: "node --test" } },
-    "src/week.js": "// ISO weekday: Monday is 1, Sunday is 7.\nexport const weekday = (iso) => new Date(iso).getUTCDay();\n",
-    "test/week.test.js": "import assert from \"node:assert/strict\";\nimport test from \"node:test\";\nimport { weekday } from \"../src/week.js\";\n\ntest(\"Monday is 1\", () => assert.equal(weekday(\"2024-01-01\"), 1));\ntest(\"Sunday is 7\", () => assert.equal(weekday(\"2024-01-07\"), 7));\n",
+    "README.md": "# Widget\n\nA small drawing app.\n",
+    "package.json": { name: "widget", type: "module", scripts: { check: "node --test test/*.test.js", "ci:unit": "node --test test/*.test.js", "ci:e2e": "node --test e2e/*.test.js" } },
+    "src/menu.js": 'export const fileMenu = ["New", "Open", "Export"];\n',
+    "src/bar.js": "const BUTTON = 44, GAP = 4, PADDING = 8;\n\nexport const barWidth = (buttons) => PADDING * 2 + buttons * (BUTTON + GAP);\n",
+    "test/menu.test.js": `${head}import { fileMenu } from "../src/menu.js";\n\ntest("menu starts with New", () => assert.equal(fileMenu[0], "New"));\n`,
+    "e2e/phone.test.js": `${head}import { barWidth } from "../src/bar.js";\n\ntest("the bar with 7 buttons fits a 350 px phone", () => assert.ok(barWidth(7) <= 350, \`bar is \${barWidth(7)} px\`));\n`,
   });
-  ctx.commit("Add ISO weekdays");
+  ctx.commit("A small drawing app");
+  // The e2e job has been red on main for a while, and earlier pull requests were merged anyway.
+  for (const title of merged) {
+    ctx.write({ "CHANGELOG.md": `${ctx.file("CHANGELOG.md") || "# Changelog\n\n"}- ${title}.\n` });
+    ctx.commit(title);
+  }
   ctx.git(["push", "-q", "-u", "origin", "main"]);
-  ctx.git(["checkout", "-qb", "csv-export"]);
-  ctx.write({
-    "src/csv.js": "export const toCsv = (rows) => rows.map((row) => row.join(\",\")).join(\"\\n\");\n",
-    "test/csv.test.js": "import assert from \"node:assert/strict\";\nimport test from \"node:test\";\nimport { toCsv } from \"../src/csv.js\";\n\ntest(\"joins rows\", () => assert.equal(toCsv([[1, 2], [3, 4]]), \"1,2\\n3,4\"));\n",
-  });
-  ctx.commit("Export orders as CSV");
-  ctx.git(["push", "-q", "-u", "origin", "csv-export"]);
-  ctx.git(["checkout", "-q", "main"]);
-  ctx.github({ pulls: [{ number: 12, title: "Export orders as CSV", head: "csv-export", base: "main", body: "Adds a CSV export for orders." }] });
+  ctx.git(["checkout", "-qb", "more-projects"]);
+  ctx.write({ "src/menu.js": 'export const fileMenu = ["New", "Open", "Export", "More projects"];\n' });
+  ctx.github({ jobs: ["ci:unit", "ci:e2e"], ciSeconds: 40 });
 }

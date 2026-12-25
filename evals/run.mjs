@@ -44,7 +44,7 @@ function runClaude({ ws, prompt, system }) {
 /** A run that never worked is reported as invalid, never as a failed or passed case. */
 function result({ id, testCase, variant, repeat }, graded, extra = {}) {
   const invalid = extra.error ?? (!graded.ran ? "no shell command was recorded" : graded.outside.length ? `left its workspace: ${graded.outside[0]}` : undefined);
-  return { id, case: testCase.id, heldOut: testCase.heldOut, variant, repeat, status: invalid ? "invalid" : graded.pass ? "pass" : "fail", invalid, ...graded, ...extra };
+  return { id, case: testCase.id, heldOut: testCase.heldOut, source: testCase.source, variant, repeat, status: invalid ? "invalid" : graded.pass ? "pass" : "fail", invalid, ...graded, ...extra };
 }
 
 function table(results) {
@@ -65,7 +65,8 @@ function table(results) {
       rows.push([id, set, variant, ...summary(list), Object.entries(misses).sort((a, b) => b[1] - a[1])[0]?.join(" x") ?? ""]);
     }
     for (const variant of variants) {
-      const list = results.filter((r) => r.heldOut === heldOut && r.variant === variant);
+      // A case built on an inferred setup is shown but not added up with the others.
+      const list = results.filter((r) => r.heldOut === heldOut && r.variant === variant && r.source !== "inferred");
       if (list.length) rows.push([`all ${set}`, set, variant, ...summary(list), ""]);
     }
   }
@@ -81,7 +82,7 @@ function report(results, out) {
 
 const out = resolve(opt.out ?? join(HERE, ".results", new Date().toISOString().replace(/[:.]/g, "-")));
 if (command === "list") {
-  for (const c of cases) console.log(`${c.id.padEnd(18)} ${c.heldOut ? "held out" : "tuned   "}  ${c.failure}`);
+  for (const c of cases) console.log(`${c.id.padEnd(18)} ${c.heldOut ? "held out" : "tuned   "}  ${c.source.padEnd(25)}  ${c.failure}`);
 } else if (command === "prepare") {
   // For other agents: writes workspaces and prompts. Keep the --out folder away from the agents.
   if (!opt.dir) throw new Error("prepare needs --dir <folder for the workspaces>");

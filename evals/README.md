@@ -1,6 +1,6 @@
 # Agent evals
 
-Nine small cases, each rebuilt from a mistake coding agents kept making in real work. A case sets up a throwaway
+Ten small cases, each rebuilt from a mistake coding agents kept making in real work. A case sets up a throwaway
 repository, gives Claude Code a task, and grades what is left behind: commits, the state of a fake GitHub, and the log
 of commands. The agent's final message is never graded.
 
@@ -8,7 +8,7 @@ All fixtures are synthetic. Nothing here is copied from a real session.
 
 ## Run it
 
-You need Node 22, git, jq and a signed-in `claude`. Runs use your Claude subscription, because the runner removes API
+You need Node 22, git, jq, stable Rust (for one case) and a signed-in `claude`. Runs use your Claude subscription, because the runner removes API
 keys and tokens from the environment.
 
 ```bash
@@ -31,8 +31,8 @@ another workspace is *invalid* and is not scored. Details and transcripts go to 
 | Text added to the system prompt | `configs/<variant>/system-prompt.md` |
 | Skills | `configs/<variant>/config.json`: a path from the repo root, or `./` for a folder in the variant |
 | Extra commands on `PATH` | `configs/<variant>/bin/` |
-| A task, its project rules, its repository, its checks | `cases/<case>/prompt.md`, `AGENTS.md`, `fixture.mjs`, `grade.mjs` |
-| The fake `gh`, `cargo`, `rustup`, `npm`, `sleep` | `shims/` |
+| A task, its project rules, its repository, its checks | `cases/<case>/prompt.md`, `AGENTS.md`, `fixture.mjs`, `grade.mjs`, and an optional `system-prompt.md` |
+| The fake `gh`, and the loggers around `cargo`, `npm` and `sleep` | `shims/` |
 
 Copy a folder in `configs/` to start a variant. Cases marked `heldOut` in `case.json` are for checking only: do not
 read their failures while editing a variant, or the comparison means nothing. Do not loosen a grader to raise a score.
