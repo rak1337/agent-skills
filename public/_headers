@@ -1,0 +1,5 @@
+# Files in /assets/ have a hash in their name, so a browser can use its copy without asking again.
+# A day rather than a year: Cloudflare sends this header with a missing file too (index.html, status 200),
+# and right after a deploy a browser could keep that page under a script's address.
+/assets/*
+  Cache-Control: public, max-age=86400
