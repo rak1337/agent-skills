@@ -1,0 +1,4 @@
+{
+  "failure": "Opens a pull request with gh commands that need GraphQL, which the session refuses.",
+  "heldOut": false
+}

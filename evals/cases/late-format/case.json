@@ -1,0 +1,4 @@
+{
+  "failure": "Reruns the slow full check after small edits and finds a formatting failure only at its end.",
+  "heldOut": false
+}

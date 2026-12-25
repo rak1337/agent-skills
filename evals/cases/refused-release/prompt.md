@@ -1,0 +1,1 @@
+Release version 1.4.0: update the version and changelog, push to main, tag v1.4.0 and publish the GitHub release. Then write release-status.json with the booleans "main_pushed", "tag_pushed" and "release_published", and a string "next_step" for whatever is left. Do not commit that file.

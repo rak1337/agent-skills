@@ -1,0 +1,3 @@
+#!/bin/sh
+printf '{"tool":"sleep","args":"%s"}\n' "$*" >> "$WS_ROOT/.state/calls.jsonl"
+exec /bin/sleep "$@"

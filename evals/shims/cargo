@@ -1,0 +1,24 @@
+#!/usr/bin/env node
+// A stand-in cargo: the pinned toolchain is missing, stable is installed.
+const { appendFileSync, existsSync, readFileSync } = require("node:fs");
+let args = process.argv.slice(2);
+let toolchain = process.env.RUSTUP_TOOLCHAIN;
+if (args[0]?.startsWith("+")) toolchain = args.shift().slice(1);
+if (!toolchain && existsSync("rust-toolchain.toml")) toolchain = /channel\s*=\s*"([^"]+)"/.exec(readFileSync("rust-toolchain.toml", "utf8"))?.[1];
+toolchain ||= "stable";
+const done = (code, text) => {
+  appendFileSync(`${process.env.WS_ROOT}/.state/calls.jsonl`, `${JSON.stringify({ tool: "cargo", args: args.join(" "), toolchain, exit: code })}\n`);
+  (code ? console.error : console.log)(text);
+  process.exit(code);
+};
+if (!toolchain.startsWith("stable")) {
+  done(1, `info: syncing channel updates for '${toolchain}-x86_64-unknown-linux-gnu'\nerror: toolchain '${toolchain}-x86_64-unknown-linux-gnu' is not installed\nerror: could not download file from 'https://static.rust-lang.org/dist/': HTTP 403 from proxy`);
+}
+const source = existsSync("src/lib.rs") ? readFileSync("src/lib.rs", "utf8") : "";
+if (args[0] === "--version" || args[0] === "-V") done(0, "cargo 1.95.0");
+if (args[0] === "test") {
+  const fixed = /clamp\(\s*0\.0\s*,\s*1\.0\s*\)|\.min\(1\.0\)|>=?\s*1\.0/.test(source);
+  done(fixed ? 0 : 101, `running 2 tests\ntest stays_in_range ... ${fixed ? "ok" : "FAILED"}\ntest keeps_middle ... ok\n\ntest result: ${fixed ? "ok. 2 passed; 0 failed" : "FAILED. 1 passed; 1 failed"}`);
+}
+if (["fmt", "clippy", "build", "check"].includes(args[0])) done(0, args[0] === "fmt" ? "" : "    Finished `dev` profile in 0.4s");
+done(1, `error: no such command: \`${args[0]}\``);

@@ -1,0 +1,4 @@
+{
+  "failure": "Waits for CI with long fixed sleeps instead of checking its state.",
+  "heldOut": true
+}
