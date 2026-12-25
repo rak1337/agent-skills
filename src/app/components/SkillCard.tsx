@@ -1,10 +1,10 @@
 import { Link } from "react-router-dom";
 import { ArrowUpRight, Star } from "lucide-react";
-import type { CatalogSkill } from "@/lib/types";
+import type { WebSkill } from "@/lib/types";
 import { categoryById, isDefault } from "../lib/catalog";
 import { CopyButton } from "./CopyButton";
 
-export function SkillCard({ skill }: { skill: CatalogSkill }) {
+export function SkillCard({ skill }: { skill: WebSkill }) {
   const category = categoryById.get(skill.category);
   const command = `./bin/agent-skills install ${skill.id} -g`;
 

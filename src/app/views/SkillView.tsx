@@ -15,6 +15,7 @@ import { Markdown } from "../components/Markdown";
 import { CopyButton } from "../components/CopyButton";
 import { InstallCommand } from "../components/InstallCommand";
 import { cn } from "../lib/cn";
+import { useSkillText } from "../lib/skillText";
 
 type Tab = "overview" | "instructions" | "source";
 
@@ -32,6 +33,7 @@ export function SkillView() {
   const skill = id ? skillById.get(id) : undefined;
   const [tab, setTab] = useState<Tab>("overview");
   const [raw, setRaw] = useState(false);
+  const { text, failed, retry } = useSkillText(skill?.id, tab === "instructions");
 
   if (!skill) {
     return (
@@ -190,20 +192,34 @@ export function SkillView() {
           {tab === "instructions" && (
             <section className="pt-5">
               <div className="mb-3 flex items-center justify-between">
-                <span className="text-[0.96rem] text-[var(--muted)]">SKILL.md · {skill.body.split("\n").length} lines</span>
-                <div className="flex items-center gap-2">
-                  <button type="button" onClick={() => setRaw((value) => !value)} className="chip">
-                    {raw ? "Rendered" : "Raw"}
-                  </button>
-                  <CopyButton value={skill.content} label="Copy" id={`md-${skill.id}`} variant="bare" />
-                </div>
+                <span className="text-[0.96rem] text-[var(--muted)]">SKILL.md · {skill.lines} lines</span>
+                {text && (
+                  <div className="flex items-center gap-2">
+                    <button type="button" onClick={() => setRaw((value) => !value)} className="chip">
+                      {raw ? "Rendered" : "Raw"}
+                    </button>
+                    <CopyButton value={text.content} label="Copy" id={`md-${skill.id}`} variant="bare" />
+                  </div>
+                )}
               </div>
-              {raw ? (
+              {!text ? (
+                failed ? (
+                  <div role="alert" className="flex flex-wrap items-center gap-3 text-[0.96rem] text-[var(--ink-2)]">
+                    <span>SKILL.md did not load.</span>
+                    <button type="button" onClick={retry} className="chip">Try again</button>
+                    <a href={sourceUrl} target="_blank" rel="noreferrer" className="text-[var(--cobalt)] hover:underline">
+                      Open the pinned source
+                    </a>
+                  </div>
+                ) : (
+                  <p role="status" className="text-[0.96rem] text-[var(--muted)]">Loading SKILL.md…</p>
+                )
+              ) : raw ? (
                 <pre className="mono-lc overflow-x-auto whitespace-pre-wrap rounded-md border border-[var(--line)] bg-[var(--card)] p-4 text-[0.84rem] leading-relaxed text-[var(--ink-2)]">
-                  {skill.content}
+                  {text.content}
                 </pre>
               ) : (
-                <Markdown>{skill.body}</Markdown>
+                <Markdown>{text.body}</Markdown>
               )}
             </section>
           )}

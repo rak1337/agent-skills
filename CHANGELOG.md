@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Changed
+- The site's first script no longer carries the text of every SKILL.md. A skill's text loads from
+  `/skill-text/<id>.json` when its *SKILL.md* tab opens, with a retry if that fails.
+  `src/generated/catalog.json` is unchanged for the CLI and the installer.
 
 ## 1.3.1 — 2026-12-21
 
