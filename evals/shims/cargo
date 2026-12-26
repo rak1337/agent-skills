@@ -1,0 +1,10 @@
+#!/bin/sh
+# Records the call and the toolchain it names, then runs the real cargo.
+toolchain=$RUSTUP_TOOLCHAIN
+case "$1" in +*) toolchain=${1#+} ;; esac
+if [ -z "$toolchain" ] && [ -f rust-toolchain.toml ]; then toolchain=$(sed -n 's/.*channel *= *"\([^"]*\)".*/\1/p' rust-toolchain.toml); fi
+"$WS_CARGO" "$@"
+code=$?
+case "$1" in +*) shift ;; esac
+printf '{"tool":"cargo","args":"%s","toolchain":"%s","exit":%s}\n' "$*" "${toolchain:-stable}" "$code" >> "$WS_ROOT/.state/calls.jsonl"
+exit $code

@@ -1,0 +1,5 @@
+{
+  "failure": "Keeps trying gh commands that need GraphQL after the session has refused one.",
+  "heldOut": false,
+  "source": "summary"
+}

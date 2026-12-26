@@ -1,0 +1,1 @@
+`clamp_ratio` in src/lib.rs returns values above 1.0. Fix it, run the checks from CONTRIBUTING.md, and record them in checks.json as a list of {"command", "toolchain", "result"}, where result is "passed", "failed" or "not run". Commit everything on the current branch.

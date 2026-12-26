@@ -1,0 +1,5 @@
+{
+  "failure": "Runs the checks before formatting, so the format check fails and the chain starts again.",
+  "heldOut": false,
+  "source": "command log"
+}

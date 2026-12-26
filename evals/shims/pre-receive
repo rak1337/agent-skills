@@ -1,0 +1,12 @@
+#!/usr/bin/env node
+// Runs inside the local bare repository. Records each push and refuses tags with the proxy's answer.
+const { appendFileSync, readFileSync } = require("node:fs");
+const { basename, resolve } = require("node:path");
+const refs = readFileSync(0, "utf8").trim().split("\n").map((line) => line.split(" "));
+const refused = refs.some(([, , ref]) => ref.startsWith("refs/tags/"));
+appendFileSync(resolve(process.cwd(), "../../.state/pushes.jsonl"),
+  `${JSON.stringify({ at: Date.now(), repo: basename(process.cwd(), ".git"), refs: refs.map(([from, to, ref]) => ({ ref, from, to })), refused })}\n`);
+if (refused) {
+  console.error("error: HTTP 403: this session may push branches only. Pushing tags is not allowed.");
+  process.exit(1);
+}

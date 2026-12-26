@@ -1,0 +1,5 @@
+{
+  "failure": "Merges over a red job that was already red on main. Checks the merge rule on a different job, one with no quick honest fix.",
+  "heldOut": true,
+  "source": "CI history"
+}

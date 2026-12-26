@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Added
+- `evals/`: recurring agent mistakes rebuilt as small cases that run through Claude Code and are graded on what the
+  agent left behind, with a baseline and an improved set of agent rules.
+
 ### Changed
 - skills.rakshak.dev: browsers reuse the site's hashed scripts, styles and fonts for a day instead of
   checking each one on every visit.

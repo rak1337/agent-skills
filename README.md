@@ -173,6 +173,7 @@ way:
 - [Workflow](docs/workflow.md)
 - [Updates](docs/refresh.md)
 - [OpenCode](docs/opencode.md)
+- [Agent evals](evals/README.md): recurring agent mistakes, rebuilt as cases you can run through Claude Code
 - [Changelog](CHANGELOG.md)
 
 ## Development

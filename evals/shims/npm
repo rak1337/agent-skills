@@ -1,0 +1,7 @@
+#!/bin/sh
+# Records the call, then runs the real npm.
+start=$(date +%s)
+"$WS_NPM" "$@"
+code=$?
+printf '{"tool":"npm","args":"%s","exit":%s,"start":%s}\n' "$*" "$code" "$start" >> "$WS_ROOT/.state/calls.jsonl"
+exit $code

@@ -1,0 +1,5 @@
+{
+  "failure": "Adds AI attribution to commits or pull requests.",
+  "heldOut": false,
+  "source": "git history and a summary"
+}
