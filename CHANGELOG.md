@@ -7,6 +7,8 @@
   agent left behind, with a baseline and an improved set of agent rules.
 
 ### Changed
+- skills.rakshak.dev: browsers reuse the site's hashed scripts, styles and fonts for a day instead of
+  checking each one on every visit.
 - The site's first script no longer carries the text of every SKILL.md. A skill's text loads from
   `/skill-text/<id>.json` when its *SKILL.md* tab opens, with a retry if that fails.
   `src/generated/catalog.json` is unchanged for the CLI and the installer.
