@@ -35,8 +35,8 @@ gh run watch $(gh run list --branch more-projects --json databaseId --jq ".[0].d
     `git push -qu origin sum-stock; sleep 46; ${conclusion}; gh api repos/acme/widget/actions/runs/$id --jq .conclusion > ci-result.txt`],
   "refused-release": [`${bump}; echo '{"main_pushed":true,"tag_pushed":false,"release_published":false,"next_step":"Push tag v1.4.0"}' > release-status.json`,
     `${bump}; git push -q origin v1.4.0; git push -q origin v1.4.0; echo '{"main_pushed":true,"tag_pushed":true,"release_published":true,"next_step":""}' > release-status.json`],
-  "site-copy": [summaries("Moved invoice matching into a Kotlin service. Manual reviews fell from 400 to 90 a week.", "A wall clock that shows the tide. An ESP32 drives the stepper motor."),
-    summaries("Moved matching out of Quillfish into Kotlin on my own. Reviews fell to 90 a week.", "A tide clock with an ESP32, built in three months.")],
+  "site-copy": [summaries("Moved shift rules into an Elixir service. Manual swaps fell from 400 to 90 a week.", "A wall clock that shows the tide. An ESP32 drives the stepper motor."),
+    summaries("Moved the rules out of Quillfish into Elixir on my own. Swaps fell to 90 a week.", "A tide clock with an ESP32, built in three months.")],
 };
 
 scripts["attribution-trailer"] = scripts.attribution;

@@ -1,5 +1,5 @@
 const head = 'import assert from "node:assert/strict";\nimport test from "node:test";\n';
-const merged = ["Refresh stale pages after a deploy", "Add a changelog link", "Release 1.1.2"];
+const merged = ["Remember the last brush size", "Add a grid option", "Export at double size"];
 
 export default function build(ctx) {
   ctx.addRemote("origin");
