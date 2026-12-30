@@ -1,6 +1,9 @@
 # Changelog
 
-## Unreleased
+## 1.4.0 — 2026-12-30
+
+**The hub is deprecated.** It is no longer maintained, and skills.rakshak.dev is offline. The README says why, and how
+to remove what you installed.
 
 ### Added
 - `evals/`: recurring agent mistakes rebuilt as small cases that run through Claude Code and are graded on what the

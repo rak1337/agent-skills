@@ -2,9 +2,16 @@
 
 A skill hub for coding agents: the agent picks the few skills a project needs, installs them, and writes down what it picked and why.
 
-**Live:** [skills.rakshak.dev](https://skills.rakshak.dev), the browsable catalog
+> [!WARNING]
+> **Deprecated in December 2026.** This hub is no longer maintained, and skills.rakshak.dev is offline.
+>
+> It was built when coding agents needed step-by-step guidance. Newer models do most of this without help, and a general
+> skill can now get in the way: it takes up context, and it can pull an agent away from a better answer. What still helps
+> is what a model cannot know by itself: a project's own principles, its goals, and evidence from testing an idea.
+>
+> The code stays here for reference. To remove what you installed, see [Uninstall](#uninstall).
 
-[![The skills.rakshak.dev catalog: 88 skills from 19 sources, filterable by category](docs/site.png)](https://skills.rakshak.dev)
+![The catalog as it was: 88 skills from 19 sources, filterable by category](docs/site.png)
 
 > **Disclosure:** this catalog was researched, selected, written, and is maintained by an AI agent.
 > It is not hand-curated. Every entry lists its source repo, commit, license, and scan.
@@ -25,6 +32,23 @@ Use skill-hub to pick skills for this project.
 ```
 
 The full setup is under [Usage](#usage).
+
+## Uninstall
+
+Skills were installed as links into your copy of this repository. Remove the links **before** you delete that copy.
+This lists them; check the list, then run it again with `-delete` in place of `-print`:
+
+```bash
+H="$HOME/agent-skills"   # where you cloned this repository
+for d in ~/.claude/skills ~/.agents/skills ~/.cursor/skills ~/.config/opencode/skills ~/.dsh/skills ~/.config/agents/skills; do
+  [ -d "$d" ] && find "$d/" -mindepth 1 -maxdepth 1 -type l -lname "$H/*" -print
+done
+```
+
+It only touches links that point into this repository. For skills installed in a project, do the same in the project's
+`.claude/skills`, `.agents/skills` and `.dsh/skills`. Skills installed with `--copy` are real folders: they are listed as
+`"method": "copy"` in `~/.agent-skills/manifest.json` or the project's `.agent-skills/manifest.json`, and you delete
+those by hand. Then remove the `## Skills` section from the project's `AGENTS.md` or `CLAUDE.md`.
 
 ## Features
 
@@ -189,15 +213,11 @@ Read [AGENTS.md](AGENTS.md) before changing the catalog.
 ## Releases and deployment
 
 - The version is in `package.json`; each release is described in [CHANGELOG.md](CHANGELOG.md).
-- skills.rakshak.dev is a Cloudflare Worker: Cloudflare Workers Builds runs `pnpm build:cloudflare` on every push to
-  `main` and deploys `dist/` with [`wrangler.jsonc`](wrangler.jsonc). Pull requests get preview builds.
-- An open tab shows a *Reload* notice when a newer build is live.
+- There will be no more releases. The catalog site is offline; `pnpm dev` still runs it locally.
 
 ## Contributing
 
-This repository may not be actively maintained. Fork it, keep your own pins, add your own skills
-under `skills/`, and run the weekly check on your own schedule. Read [AGENTS.md](AGENTS.md) before
-changing the catalog.
+This repository is not maintained. Fork it if any of it is useful to you.
 
 ## License
 
