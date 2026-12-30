@@ -3,7 +3,7 @@
 A skill hub for coding agents: the agent picks the few skills a project needs, installs them, and writes down what it picked and why.
 
 > [!WARNING]
-> **Deprecated in December 2026.** This hub is no longer maintained, and skills.rakshak.dev is offline.
+> **Deprecated in December 2026.** This hub is no longer maintained, and its catalog site has been taken down.
 >
 > It was built when coding agents needed step-by-step guidance. Newer models do most of this without help, and a general
 > skill can now get in the way: it takes up context, and it can pull an agent away from a better answer. What still helps
@@ -213,7 +213,7 @@ Read [AGENTS.md](AGENTS.md) before changing the catalog.
 ## Releases and deployment
 
 - The version is in `package.json`; each release is described in [CHANGELOG.md](CHANGELOG.md).
-- There will be no more releases. The catalog site is offline; `pnpm dev` still runs it locally.
+- There will be no more releases. The catalog site has been taken down; `pnpm dev` still runs it locally.
 
 ## Contributing
 
