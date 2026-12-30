@@ -1,9 +1,10 @@
-// Static Worker for the retired catalog. It has no public address: skills.rakshak.dev was taken down in December 2026.
+// The catalog was retired in December 2026. Until the address skills.rakshak.dev is removed, every path on it shows
+// the note in retired/.
 {
   "name": "agent-skills",
   "compatibility_date": "2026-12-01",
   "assets": {
-    "directory": "./dist",
+    "directory": "./retired",
     "not_found_handling": "single-page-application"
   },
   // Pull requests get a preview build (`wrangler preview`), which needs this block.

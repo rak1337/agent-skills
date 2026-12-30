@@ -2,7 +2,7 @@
 
 ## 1.4.0 — 2026-12-30
 
-**The hub is deprecated.** It is no longer maintained, and skills.rakshak.dev is offline. The README says why, and how
+**The hub is deprecated.** It is no longer maintained, and its catalog site has been taken down. The README says why, and how
 to remove what you installed.
 
 ### Added
